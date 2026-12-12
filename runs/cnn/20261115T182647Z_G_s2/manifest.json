@@ -1,0 +1,137 @@
+{
+ "stage": "cnn",
+ "run_id": "20261115T182647Z_G_s2",
+ "group": "20261115T182647Z",
+ "model": "G",
+ "seed": 2,
+ "tag": "",
+ "status": "complete",
+ "created_utc": "2026-11-15T20:07:06+00:00",
+ "gold_run": "20261114T020630Z",
+ "gold_images_sha256": "3d43940217aa1454a9b95135832d4d641859a56fdc5587d8c3c92e38be4a7bdd",
+ "gold_index_sha256": "050dddc5ad27fd00ffbac9807e815f3d4c4e9245899952ca85174b448064a536",
+ "config_file": "configs/model.toml",
+ "config_sha256": "4ab8aff932fc9259a7614e9b4be7b5595ee49e2614aead716faadb0fe4fa0b56",
+ "config": {
+  "paths": {
+   "gold_dir": "data/gold",
+   "runs_dir": "runs/cnn",
+   "baseline_dir": "runs/baseline",
+   "report_dir": "docs/results",
+   "figures_dir": "docs/figures"
+  },
+  "models": {
+   "A": {
+    "roles": [
+     "train"
+    ],
+    "note": "the two main tracks (generated_track, mountain_track)"
+   },
+   "B": {
+    "roles": [
+     "train",
+     "train_extra"
+    ],
+    "note": "all five training tracks, every kept frame"
+   },
+   "C": {
+    "roles": [
+     "train",
+     "train_extra"
+    ],
+    "match_train_frames_of": "A",
+    "note": "all five training tracks, cut down to A's training-frame count, equal per track"
+   },
+   "G": {
+    "roles": [
+     "train",
+     "train_extra"
+    ],
+    "arch": "gru",
+    "seq_len": 10,
+    "gru_hidden": 64,
+    "max_gap_s": 0.1,
+    "note": "B's five tracks and frames, CNN + GRU over the last 10 frames (0.5 s)"
+   }
+  },
+  "data": {
+   "label_shift": 6,
+   "crop_top": 40,
+   "gpu_data_max_gb": 6.0,
+   "train_eval_frames": 5000
+  },
+  "augment": {
+   "flip_prob": 0.0,
+   "brightness": [
+    0.7,
+    1.3
+   ],
+   "contrast": [
+    0.8,
+    1.2
+   ]
+  },
+  "net": {
+   "dropout": 0.3
+  },
+  "train": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "batch_size": 256,
+   "max_epochs": 40,
+   "optimizer": "adamw",
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "loss": "mse",
+   "lr_patience": 2,
+   "lr_factor": 0.5,
+   "early_stop_patience": 6,
+   "overfit_frames": 256,
+   "overfit_steps": 300
+  },
+  "eval": {
+   "turn_threshold": 0.3,
+   "steer_bins": [
+    -1.0,
+    -0.5,
+    -0.2,
+    -0.05,
+    0.05,
+    0.2,
+    0.5,
+    1.0
+   ],
+   "brightness_probe": [
+    0.5,
+    0.7,
+    1.0,
+    1.3,
+    1.5
+   ],
+   "bootstrap_reps": 2000
+  }
+ },
+ "config_overrides": [],
+ "code_sha256": {
+  "hijacksim/model/net.py": "aee603c3e53e8c48483dbf1297a410dbe8ccb10ef7ede1c6e7af6c851a0ba818",
+  "hijacksim/model/data.py": "8a8948b93a55b555b03c9e424d526c08c2617923bef867f302b54cfb7233192e",
+  "hijacksim/model/train.py": "0046aa3e081babad591171001e07c3e59d6551a2af30760e29a7bb8caaf09231"
+ },
+ "git_commit": "a5aa448874d318d6482ae25a4d3aeeae0d019c7d",
+ "python": "3.11.9",
+ "torch": "2.14.1+cu130",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "device": "NVIDIA GeForce RTX 5070",
+ "best_epoch": 5,
+ "val_mae": 0.07563794404268265,
+ "outputs": {
+  "model_best.pt": "0eff5bf63e823d701915c1c34102bfa817debf03cc031fdadbe4848c76a2e5d4",
+  "model_last.pt": "0125b625f4ff46b4f2d6ae51fe2187ce1b2059af0771f5ee6ad9166ddb261d40",
+  "history.csv": "c98ff329de7d064b4135f23bafc096b42814b7d2bb95e635a0c808f019e27789",
+  "predictions_val.csv.gz": "1b9c254c816b680f721e587b66ef541bd73851b8afc47493fbb14694257d7a18",
+  "metrics.json": "97d72cdd1843918c3c963cb4babe3f675cabf5c4a6a36a56e89b2a25c171d674"
+ }
+}

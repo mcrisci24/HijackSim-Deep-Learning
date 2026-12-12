@@ -1,0 +1,45 @@
+[project]
+name = "hijacksim"
+version = "0.1.0"
+description = "Behaviour-cloned driving CNN in the Donkey simulator, attacked with an adversarial road pattern and defended."
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    # I pin torch to the CUDA 13.0 build because the RTX 5070 (Blackwell, compute 12.0) needs CUDA 12.8+.
+    "torch==2.14.1",
+    "torchvision==0.29.1",
+    "gymnasium",
+    # I take gym-donkeycar from GitHub: the PyPI 1.0.13 build is from 2019 and doesn't work with sim v25.10.06.
+    "gym-donkeycar",
+    "numpy",
+    "pillow",
+    "opencv-python",
+    # I pin pandas 2.3.3 because Windows Application Control blocked a newer pandas DLL on the laptop.
+    "pandas==2.3.3",
+    "matplotlib",
+    # I read the gamepad through pygame (SDL2), which maps Xbox and PlayStation pads to the same buttons.
+    "pygame",
+    "scikit-learn>=1.9.1",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+# This is a project folder, not a library, so uv shouldn't try to build/install it as a package.
+package = false
+environments = ["sys_platform == 'win32'"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+torchvision = { index = "pytorch-cu130" }
+gym-donkeycar = { git = "https://github.com/tawnkramer/gym-donkeycar" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.pytest.ini_options]
+# Tests live in tests/. Without this, a bare `pytest` also collects hijacksim/evaluate/test_run.py
+# (the frozen test runner, named for "the test set") and fails on its test_drive_cfg helper.
+testpaths = ["tests"]

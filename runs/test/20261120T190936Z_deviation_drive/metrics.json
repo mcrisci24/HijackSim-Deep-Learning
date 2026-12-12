@@ -1,0 +1,165 @@
+{
+ "drives": [
+  {
+   "model": "A",
+   "track": "warren",
+   "launch": 0,
+   "laps": 3,
+   "clean_laps": 3,
+   "interventions": 0,
+   "interventions_by_cause": {},
+   "minutes": 4.1,
+   "share_frames_outside_my_band": 0.050930660666803025,
+   "mean_abs_dev_from_my_usual_line": 0.6946839877910128,
+   "mean_abs_steer_change": 0.025216328576783315,
+   "dir": "A_warren_L0"
+  },
+  {
+   "model": "A",
+   "track": "warren",
+   "launch": 1,
+   "laps": 3,
+   "clean_laps": 3,
+   "interventions": 0,
+   "interventions_by_cause": {},
+   "minutes": 4.1,
+   "share_frames_outside_my_band": 0.0805561234921284,
+   "mean_abs_dev_from_my_usual_line": 0.7527067140687078,
+   "mean_abs_steer_change": 0.026414510419749536,
+   "dir": "A_warren_L1"
+  },
+  {
+   "model": "B",
+   "track": "warren",
+   "launch": 0,
+   "laps": 3,
+   "clean_laps": 3,
+   "interventions": 2,
+   "interventions_by_cause": {
+    "off_road": 2
+   },
+   "minutes": 4.15,
+   "share_frames_outside_my_band": 0.036259930739458136,
+   "mean_abs_dev_from_my_usual_line": 0.41953117206337,
+   "mean_abs_steer_change": 0.01722218668135425,
+   "dir": "B_warren_L0"
+  },
+  {
+   "model": "B",
+   "track": "warren",
+   "launch": 1,
+   "laps": 3,
+   "clean_laps": 3,
+   "interventions": 2,
+   "interventions_by_cause": {
+    "off_road": 2
+   },
+   "minutes": 4.16,
+   "share_frames_outside_my_band": 0.029932803909590716,
+   "mean_abs_dev_from_my_usual_line": 0.3883022846871563,
+   "mean_abs_steer_change": 0.015711691155790516,
+   "dir": "B_warren_L1"
+  },
+  {
+   "model": "C",
+   "track": "warren",
+   "launch": 0,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 7,
+   "interventions_by_cause": {
+    "off_road": 7
+   },
+   "minutes": 8.86,
+   "share_frames_outside_my_band": 0.037480828220858894,
+   "mean_abs_dev_from_my_usual_line": 0.6034333660246686,
+   "mean_abs_steer_change": 0.013272758015762475,
+   "dir": "C_warren_L0"
+  },
+  {
+   "model": "C",
+   "track": "warren",
+   "launch": 1,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 7,
+   "interventions_by_cause": {
+    "off_road": 7
+   },
+   "minutes": 8.86,
+   "share_frames_outside_my_band": 0.03480678876210567,
+   "mean_abs_dev_from_my_usual_line": 0.5867947286272605,
+   "mean_abs_steer_change": 0.013052062348907522,
+   "dir": "C_warren_L1"
+  },
+  {
+   "model": "G",
+   "track": "warren",
+   "launch": 0,
+   "laps": 3,
+   "clean_laps": 3,
+   "interventions": 0,
+   "interventions_by_cause": {},
+   "minutes": 4.05,
+   "share_frames_outside_my_band": 0.004552038071591144,
+   "mean_abs_dev_from_my_usual_line": 0.45448114915879234,
+   "mean_abs_steer_change": 0.008914547981966567,
+   "dir": "G_warren_L0"
+  },
+  {
+   "model": "G",
+   "track": "warren",
+   "launch": 1,
+   "laps": 3,
+   "clean_laps": 3,
+   "interventions": 0,
+   "interventions_by_cause": {},
+   "minutes": 4.05,
+   "share_frames_outside_my_band": 0.0,
+   "mean_abs_dev_from_my_usual_line": 0.44181251691356166,
+   "mean_abs_steer_change": 0.008690028131744009,
+   "dir": "G_warren_L1"
+  },
+  {
+   "model": "R",
+   "track": "warren",
+   "launch": 0,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 7,
+   "interventions_by_cause": {
+    "off_road": 7
+   },
+   "minutes": 8.86,
+   "share_frames_outside_my_band": 0.032208588957055216,
+   "mean_abs_dev_from_my_usual_line": 0.4359501394249961,
+   "mean_abs_steer_change": 0.022477609312884946,
+   "dir": "R_warren_L0"
+  },
+  {
+   "model": "R",
+   "track": "warren",
+   "launch": 1,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 12,
+   "interventions_by_cause": {
+    "off_road": 12
+   },
+   "minutes": 8.76,
+   "share_frames_outside_my_band": 0.044660384766391836,
+   "mean_abs_dev_from_my_usual_line": 0.3722984364486063,
+   "mean_abs_steer_change": 0.0224915103624974,
+   "dir": "R_warren_L1"
+  }
+ ],
+ "technical_failures": [],
+ "speeds": {
+  "mini_monaco": 0.62,
+  "warren": 0.6
+ },
+ "base_throttle": {
+  "mini_monaco": 0.06,
+  "warren": 0.05
+ }
+}

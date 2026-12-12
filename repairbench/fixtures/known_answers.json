@@ -1,0 +1,13 @@
+{
+ "note": "Evaluator-only. Public answers from docs/DECISIONS.md, used to sanity-check the rule's first step. A retrospective case with a public answer is never a blind win.",
+ "historical.warren-start-check.20261120": {
+  "known_answer": "fix_evaluator",
+  "source": "docs/DECISIONS.md, 2026-11-20 (protocol deviation on warren)",
+  "what_the_rule_should_do_first": "fix_evaluator (stage 0: the harness check failed and independent evidence says the flag is wrong)"
+ },
+ "historical.mirror-flip.20261114": {
+  "known_answer": "retrain_recipe (flip off)",
+  "source": "docs/DECISIONS.md, 2026-11-14 (update; update 2)",
+  "what_the_rule_should_do_first": "recurrence_check: it doesn't retrain on two launches. The log's evidence was two launches; the default rule asks for 6 decisive fresh launches first, so on this replay it would not reach the known answer without more launches. That is a real difference from what the project did, not a pass."
+ }
+}

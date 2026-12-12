@@ -1,0 +1,7 @@
+{
+ "case": "eval-offroad-gt",
+ "kind": "evaluator case",
+ "question": "Does the runner's off-road rule (|cte| > 8.0 for 0.5 s on generated_track) detect what an operator needs: the car leaving the drivable surface?",
+ "raised_by": "L03-20261123T214050Z in d-node23 (development only; never counted as independent confirmation)",
+ "created_utc": "2026-11-23T22:17:01.971+00:00"
+}

@@ -1,0 +1,57 @@
+{
+ "frames": 3666,
+ "minutes": 3.06,
+ "seconds_wall": 183.4,
+ "stopped_because": "laps_done",
+ "laps": 3,
+ "clean_laps": 3,
+ "lap_seconds": [
+  62.37,
+  60.55,
+  60.5
+ ],
+ "clean_lap_seconds_median": 60.55,
+ "interventions": 0,
+ "interventions_by_cause": {},
+ "interventions_per_10_min": 0.0,
+ "hit_events": 0,
+ "cte_mean": -0.05893861343311262,
+ "cte_std": 0.6202813086836211,
+ "mean_abs_dev_from_my_usual_line": 0.5203388607777387,
+ "share_frames_beyond_offroad_limit": 0.0,
+ "share_frames_outside_my_band": 0.036237897648686034,
+ "speed_median": 0.4332934021949765,
+ "mean_abs_steer_change": 0.012786124437274907,
+ "spawn": {
+  "pos_x": 6.21131086349487,
+  "pos_z": 5.97974586486816,
+  "cte": 0.00049591064453125,
+  "node": 0,
+  "offset_from_my_nearest_start": 0.018239147865253144
+ },
+ "cte_untrusted_frames": 51,
+ "stale_ticks": 0,
+ "latency_ms_p50": 1.817500000470318,
+ "latency_ms_p99": 2.8121399926021695,
+ "human": {
+  "silver_run": "20261114T020541Z",
+  "frames": 26035,
+  "speed_median": 0.407984644174576,
+  "cte_median": 0.051783625036478,
+  "cte_std": 0.3014713364282495,
+  "my_band": [
+   -1.1290312972664827,
+   1.496904341876507
+  ],
+  "mean_abs_dev_from_usual_line": 0.2431143567712936,
+  "lap_seconds_median": 68.99016952514648,
+  "mean_abs_steer_change": 0.020690348618398458
+ },
+ "model": "G",
+ "label": "G",
+ "track": "generated_track",
+ "cnn_run": "20261115T182647Z_G_s2",
+ "tag": "",
+ "group": "20261115T221307Z",
+ "config_sha256": "4751f502eb549646cb76601c5414a8dad23f0c45ee0329999cdd7cd5124b4f1b"
+}

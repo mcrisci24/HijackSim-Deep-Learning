@@ -1,0 +1,540 @@
+{
+ "gold_run": "20261114T020630Z",
+ "frames_by_track": {
+  "circuit_launch": 5309,
+  "generated_roads": 5397,
+  "generated_track": 4717,
+  "mountain_track": 5867,
+  "warehouse": 5313
+ },
+ "models": {
+  "A": {
+   "0": {
+    "run_id": "20261114T161843Z_A_s0",
+    "all": {
+     "n": 26603,
+     "mae": 0.1452953964471817,
+     "rmse": 0.24110020697116852,
+     "r2": 0.497633695602417,
+     "mae_turns": 0.3077036440372467,
+     "turn_direction_agree": 0.9240670914055389
+    },
+    "by_track": {
+     "circuit_launch": {
+      "n": 5309,
+      "mae": 0.31432703137397766,
+      "rmse": 0.4250001013278961,
+      "r2": 0.31059515476226807,
+      "mae_turns": 0.5017985701560974,
+      "turn_direction_agree": 0.8320143884892086,
+      "seen_in_training": false
+     },
+     "generated_roads": {
+      "n": 5397,
+      "mae": 0.08756160736083984,
+      "rmse": 0.1233179122209549,
+      "r2": 0.6204215288162231,
+      "mae_turns": 0.16618557274341583,
+      "turn_direction_agree": 0.9779005524861878,
+      "seen_in_training": false
+     },
+     "generated_track": {
+      "n": 4717,
+      "mae": 0.07971316576004028,
+      "rmse": 0.12741710245609283,
+      "r2": 0.8714157342910767,
+      "mae_turns": 0.13092587888240814,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     },
+     "mountain_track": {
+      "n": 5867,
+      "mae": 0.07780330628156662,
+      "rmse": 0.1127266138792038,
+      "r2": 0.7723501920700073,
+      "mae_turns": 0.11471652239561081,
+      "turn_direction_agree": 0.9992932862190813,
+      "seen_in_training": true
+     },
+     "warehouse": {
+      "n": 5313,
+      "mae": 0.1677926629781723,
+      "rmse": 0.2582232356071472,
+      "r2": 0.20422834157943726,
+      "mae_turns": 0.3936011791229248,
+      "turn_direction_agree": 0.91941982272361,
+      "seen_in_training": false
+     }
+    }
+   },
+   "1": {
+    "run_id": "20261114T161843Z_A_s1",
+    "all": {
+     "n": 26603,
+     "mae": 0.14589494466781616,
+     "rmse": 0.25000858306884766,
+     "r2": 0.4598241448402405,
+     "mae_turns": 0.3230458199977875,
+     "turn_direction_agree": 0.8872708360421272
+    },
+    "by_track": {
+     "circuit_launch": {
+      "n": 5309,
+      "mae": 0.32750874757766724,
+      "rmse": 0.4519231617450714,
+      "r2": 0.2204831838607788,
+      "mae_turns": 0.5340715050697327,
+      "turn_direction_agree": 0.7381294964028777,
+      "seen_in_training": false
+     },
+     "generated_roads": {
+      "n": 5397,
+      "mae": 0.08546588569879532,
+      "rmse": 0.13136401772499084,
+      "r2": 0.5692729353904724,
+      "mae_turns": 0.17937785387039185,
+      "turn_direction_agree": 0.9475138121546961,
+      "seen_in_training": false
+     },
+     "generated_track": {
+      "n": 4717,
+      "mae": 0.08096984028816223,
+      "rmse": 0.12700791656970978,
+      "r2": 0.8722402453422546,
+      "mae_turns": 0.13467535376548767,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     },
+     "mountain_track": {
+      "n": 5867,
+      "mae": 0.07740627974271774,
+      "rmse": 0.11296174675226212,
+      "r2": 0.7713994979858398,
+      "mae_turns": 0.1260899156332016,
+      "turn_direction_agree": 0.9985865724381625,
+      "seen_in_training": true
+     },
+     "warehouse": {
+      "n": 5313,
+      "mae": 0.15907444059848785,
+      "rmse": 0.2508903741836548,
+      "r2": 0.24878233671188354,
+      "mae_turns": 0.3910976052284241,
+      "turn_direction_agree": 0.9202256244963739,
+      "seen_in_training": false
+     }
+    }
+   },
+   "2": {
+    "run_id": "20261114T161843Z_A_s2",
+    "all": {
+     "n": 26603,
+     "mae": 0.15203818678855896,
+     "rmse": 0.25357669591903687,
+     "r2": 0.44429534673690796,
+     "mae_turns": 0.3357366919517517,
+     "turn_direction_agree": 0.8598361721492653
+    },
+    "by_track": {
+     "circuit_launch": {
+      "n": 5309,
+      "mae": 0.3314826488494873,
+      "rmse": 0.4383234977722168,
+      "r2": 0.2666931748390198,
+      "mae_turns": 0.522028923034668,
+      "turn_direction_agree": 0.762589928057554,
+      "seen_in_training": false
+     },
+     "generated_roads": {
+      "n": 5397,
+      "mae": 0.0907074585556984,
+      "rmse": 0.13076892495155334,
+      "r2": 0.57316654920578,
+      "mae_turns": 0.16442720592021942,
+      "turn_direction_agree": 0.9544198895027625,
+      "seen_in_training": false
+     },
+     "generated_track": {
+      "n": 4717,
+      "mae": 0.07879990339279175,
+      "rmse": 0.12421846389770508,
+      "r2": 0.8777905702590942,
+      "mae_turns": 0.134286567568779,
+      "turn_direction_agree": 0.9986936642717178,
+      "seen_in_training": true
+     },
+     "mountain_track": {
+      "n": 5867,
+      "mae": 0.07728809863328934,
+      "rmse": 0.11346320807933807,
+      "r2": 0.7693653702735901,
+      "mae_turns": 0.12801486253738403,
+      "turn_direction_agree": 0.9992932862190813,
+      "seen_in_training": true
+     },
+     "warehouse": {
+      "n": 5313,
+      "mae": 0.18259625136852264,
+      "rmse": 0.29102635383605957,
+      "r2": -0.010793447494506836,
+      "mae_turns": 0.5037319660186768,
+      "turn_direction_agree": 0.6921837228041902,
+      "seen_in_training": false
+     }
+    }
+   }
+  },
+  "B": {
+   "0": {
+    "run_id": "20261114T162059Z_B_s0",
+    "all": {
+     "n": 26603,
+     "mae": 0.07683858275413513,
+     "rmse": 0.12226111441850662,
+     "r2": 0.870818018913269,
+     "mae_turns": 0.11782777309417725,
+     "turn_direction_agree": 0.9986997789624236
+    },
+    "by_track": {
+     "circuit_launch": {
+      "n": 5309,
+      "mae": 0.10395228862762451,
+      "rmse": 0.16629067063331604,
+      "r2": 0.8944563865661621,
+      "mae_turns": 0.10711070895195007,
+      "turn_direction_agree": 0.9982014388489209,
+      "seen_in_training": true
+     },
+     "generated_roads": {
+      "n": 5397,
+      "mae": 0.06298165768384933,
+      "rmse": 0.09314384311437607,
+      "r2": 0.7834503054618835,
+      "mae_turns": 0.1281428039073944,
+      "turn_direction_agree": 0.9972375690607734,
+      "seen_in_training": true
+     },
+     "generated_track": {
+      "n": 4717,
+      "mae": 0.08067360520362854,
+      "rmse": 0.12917228043079376,
+      "r2": 0.867848813533783,
+      "mae_turns": 0.13675110042095184,
+      "turn_direction_agree": 0.999346832135859,
+      "seen_in_training": true
+     },
+     "mountain_track": {
+      "n": 5867,
+      "mae": 0.07971015572547913,
+      "rmse": 0.11302492767572403,
+      "r2": 0.7711437344551086,
+      "mae_turns": 0.1270342618227005,
+      "turn_direction_agree": 0.9992932862190813,
+      "seen_in_training": true
+     },
+     "warehouse": {
+      "n": 5313,
+      "mae": 0.05724549666047096,
+      "rmse": 0.09736880660057068,
+      "r2": 0.8868544697761536,
+      "mae_turns": 0.10197490453720093,
+      "turn_direction_agree": 0.9991941982272361,
+      "seen_in_training": true
+     }
+    }
+   },
+   "1": {
+    "run_id": "20261114T162059Z_B_s1",
+    "all": {
+     "n": 26603,
+     "mae": 0.07588829845190048,
+     "rmse": 0.1204666867852211,
+     "r2": 0.8745821714401245,
+     "mae_turns": 0.1182018518447876,
+     "turn_direction_agree": 0.9986997789624236
+    },
+    "by_track": {
+     "circuit_launch": {
+      "n": 5309,
+      "mae": 0.10504093766212463,
+      "rmse": 0.16444386541843414,
+      "r2": 0.8967876434326172,
+      "mae_turns": 0.1102047935128212,
+      "turn_direction_agree": 0.9978417266187051,
+      "seen_in_training": true
+     },
+     "generated_roads": {
+      "n": 5397,
+      "mae": 0.06266521662473679,
+      "rmse": 0.09232206642627716,
+      "r2": 0.7872545719146729,
+      "mae_turns": 0.13276422023773193,
+      "turn_direction_agree": 0.9972375690607734,
+      "seen_in_training": true
+     },
+     "generated_track": {
+      "n": 4717,
+      "mae": 0.07958561182022095,
+      "rmse": 0.12444054335355759,
+      "r2": 0.8773531913757324,
+      "mae_turns": 0.1401294767856598,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     },
+     "mountain_track": {
+      "n": 5867,
+      "mae": 0.07681438326835632,
+      "rmse": 0.1113545373082161,
+      "r2": 0.7778582572937012,
+      "mae_turns": 0.11989008635282516,
+      "turn_direction_agree": 0.9985865724381625,
+      "seen_in_training": true
+     },
+     "warehouse": {
+      "n": 5313,
+      "mae": 0.05588453263044357,
+      "rmse": 0.09769462794065475,
+      "r2": 0.8860959410667419,
+      "mae_turns": 0.09864398837089539,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     }
+    }
+   },
+   "2": {
+    "run_id": "20261114T162059Z_B_s2",
+    "all": {
+     "n": 26603,
+     "mae": 0.07632375508546829,
+     "rmse": 0.12255539745092392,
+     "r2": 0.8701953887939453,
+     "mae_turns": 0.11506815254688263,
+     "turn_direction_agree": 0.9986997789624236
+    },
+    "by_track": {
+     "circuit_launch": {
+      "n": 5309,
+      "mae": 0.10691682249307632,
+      "rmse": 0.16823367774486542,
+      "r2": 0.8919755220413208,
+      "mae_turns": 0.10940442234277725,
+      "turn_direction_agree": 0.9978417266187051,
+      "seen_in_training": true
+     },
+     "generated_roads": {
+      "n": 5397,
+      "mae": 0.06117336452007294,
+      "rmse": 0.09142465144395828,
+      "r2": 0.7913703918457031,
+      "mae_turns": 0.11958000808954239,
+      "turn_direction_agree": 0.9972375690607734,
+      "seen_in_training": true
+     },
+     "generated_track": {
+      "n": 4717,
+      "mae": 0.07964375615119934,
+      "rmse": 0.12684279680252075,
+      "r2": 0.8725721836090088,
+      "mae_turns": 0.13125768303871155,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     },
+     "mountain_track": {
+      "n": 5867,
+      "mae": 0.07657870650291443,
+      "rmse": 0.11213307082653046,
+      "r2": 0.7747412323951721,
+      "mae_turns": 0.12113507091999054,
+      "turn_direction_agree": 0.9985865724381625,
+      "seen_in_training": true
+     },
+     "warehouse": {
+      "n": 5313,
+      "mae": 0.05791452154517174,
+      "rmse": 0.10131869465112686,
+      "r2": 0.8774884939193726,
+      "mae_turns": 0.09823304414749146,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     }
+    }
+   }
+  },
+  "C": {
+   "0": {
+    "run_id": "20261114T162549Z_C_s0",
+    "all": {
+     "n": 26603,
+     "mae": 0.07649378478527069,
+     "rmse": 0.12059158086776733,
+     "r2": 0.8743219971656799,
+     "mae_turns": 0.1160348430275917,
+     "turn_direction_agree": 0.9986997789624236
+    },
+    "by_track": {
+     "circuit_launch": {
+      "n": 5309,
+      "mae": 0.10504910349845886,
+      "rmse": 0.16312022507190704,
+      "r2": 0.8984425067901611,
+      "mae_turns": 0.11201968044042587,
+      "turn_direction_agree": 0.9982014388489209,
+      "seen_in_training": true
+     },
+     "generated_roads": {
+      "n": 5397,
+      "mae": 0.06178121641278267,
+      "rmse": 0.09134924411773682,
+      "r2": 0.7917144298553467,
+      "mae_turns": 0.11908924579620361,
+      "turn_direction_agree": 0.994475138121547,
+      "seen_in_training": true
+     },
+     "generated_track": {
+      "n": 4717,
+      "mae": 0.08068015426397324,
+      "rmse": 0.12527698278427124,
+      "r2": 0.8756988644599915,
+      "mae_turns": 0.13179153203964233,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     },
+     "mountain_track": {
+      "n": 5867,
+      "mae": 0.07884851843118668,
+      "rmse": 0.11271487921476364,
+      "r2": 0.7723975777626038,
+      "mae_turns": 0.1218094676733017,
+      "turn_direction_agree": 0.9992932862190813,
+      "seen_in_training": true
+     },
+     "warehouse": {
+      "n": 5313,
+      "mae": 0.056588102132081985,
+      "rmse": 0.09893285483121872,
+      "r2": 0.8831902742385864,
+      "mae_turns": 0.09722428768873215,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     }
+    }
+   },
+   "1": {
+    "run_id": "20261114T162549Z_C_s1",
+    "all": {
+     "n": 26603,
+     "mae": 0.07665964961051941,
+     "rmse": 0.12106792628765106,
+     "r2": 0.8733271360397339,
+     "mae_turns": 0.11867200583219528,
+     "turn_direction_agree": 0.9990898452736965
+    },
+    "by_track": {
+     "circuit_launch": {
+      "n": 5309,
+      "mae": 0.10514562577009201,
+      "rmse": 0.16328167915344238,
+      "r2": 0.898241400718689,
+      "mae_turns": 0.11242787539958954,
+      "turn_direction_agree": 0.9989208633093525,
+      "seen_in_training": true
+     },
+     "generated_roads": {
+      "n": 5397,
+      "mae": 0.06255257874727249,
+      "rmse": 0.09203208237886429,
+      "r2": 0.7885888814926147,
+      "mae_turns": 0.13037928938865662,
+      "turn_direction_agree": 0.9972375690607734,
+      "seen_in_training": true
+     },
+     "generated_track": {
+      "n": 4717,
+      "mae": 0.08164943754673004,
+      "rmse": 0.12694494426250458,
+      "r2": 0.8723669052124023,
+      "mae_turns": 0.14078985154628754,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     },
+     "mountain_track": {
+      "n": 5867,
+      "mae": 0.07805795967578888,
+      "rmse": 0.11370017379522324,
+      "r2": 0.768401026725769,
+      "mae_turns": 0.12290968745946884,
+      "turn_direction_agree": 0.9985865724381625,
+      "seen_in_training": true
+     },
+     "warehouse": {
+      "n": 5313,
+      "mae": 0.05655103176832199,
+      "rmse": 0.09779771417379379,
+      "r2": 0.8858554363250732,
+      "mae_turns": 0.09371144324541092,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     }
+    }
+   },
+   "2": {
+    "run_id": "20261114T162549Z_C_s2",
+    "all": {
+     "n": 26603,
+     "mae": 0.07745130360126495,
+     "rmse": 0.12244092673063278,
+     "r2": 0.870437741279602,
+     "mae_turns": 0.11819937825202942,
+     "turn_direction_agree": 0.998569756858666
+    },
+    "by_track": {
+     "circuit_launch": {
+      "n": 5309,
+      "mae": 0.10623637586832047,
+      "rmse": 0.1657673865556717,
+      "r2": 0.8951195478439331,
+      "mae_turns": 0.10975102335214615,
+      "turn_direction_agree": 0.9967625899280576,
+      "seen_in_training": true
+     },
+     "generated_roads": {
+      "n": 5397,
+      "mae": 0.06305628269910812,
+      "rmse": 0.09258649498224258,
+      "r2": 0.786034107208252,
+      "mae_turns": 0.12666372954845428,
+      "turn_direction_agree": 0.9972375690607734,
+      "seen_in_training": true
+     },
+     "generated_track": {
+      "n": 4717,
+      "mae": 0.08186966180801392,
+      "rmse": 0.12822794914245605,
+      "r2": 0.8697739839553833,
+      "mae_turns": 0.13853923976421356,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     },
+     "mountain_track": {
+      "n": 5867,
+      "mae": 0.08021163195371628,
+      "rmse": 0.11568509787321091,
+      "r2": 0.7602441906929016,
+      "mae_turns": 0.12792210280895233,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     },
+     "warehouse": {
+      "n": 5313,
+      "mae": 0.05633959546685219,
+      "rmse": 0.09758969396352768,
+      "r2": 0.8863404989242554,
+      "mae_turns": 0.0960078239440918,
+      "turn_direction_agree": 1.0,
+      "seen_in_training": true
+     }
+    }
+   }
+  }
+ }
+}

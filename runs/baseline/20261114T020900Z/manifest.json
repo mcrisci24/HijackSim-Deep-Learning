@@ -1,0 +1,59 @@
+{
+ "stage": "baseline",
+ "run_id": "20261114T020900Z",
+ "status": "complete",
+ "created_utc": "2026-11-14T02:09:22+00:00",
+ "gold_run": "20261114T020630Z",
+ "gold_images_sha256": "3d43940217aa1454a9b95135832d4d641859a56fdc5587d8c3c92e38be4a7bdd",
+ "gold_index_sha256": "050dddc5ad27fd00ffbac9807e815f3d4c4e9245899952ca85174b448064a536",
+ "config_file": "configs/baseline.toml",
+ "config_sha256": "7e935085718d08cd8e020cbe7eac23be108099a9086cbb952ccad072be6595db",
+ "config": {
+  "paths": {
+   "gold_dir": "data/gold",
+   "runs_dir": "runs/baseline",
+   "report_dir": "docs/results",
+   "figures_dir": "docs/figures"
+  },
+  "data": {
+   "roles": [
+    "train"
+   ],
+   "shifts": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ]
+  },
+  "model": {
+   "max_iter": 300,
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 31,
+   "l2_regularization": 1.0,
+   "random_state": 0,
+   "ridge_alpha": 1.0
+  }
+ },
+ "code_sha256": {
+  "hijacksim/baseline/features.py": "70bb2342960dd5a3d2704da0b4cdfb544260b837c4759b3766d07ac7b02874aa",
+  "hijacksim/baseline/train.py": "4757e60ad3d3ba83874d43f1a14a3af614b34d9c2bf33a69e54eaa163f327d16"
+ },
+ "git_commit": "cad16892926660b01988dded5ce894db396fc3dd",
+ "python": "3.11.9",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "sklearn": "1.9.1",
+ "numpy": "2.4.6",
+ "frames": {
+  "train": 46805,
+  "val": 10584
+ },
+ "best_shift": 6,
+ "val_mae": 0.08547923718292286,
+ "outputs": {
+  "model.pkl": "7d09cf0d5d2cf162ee45270a57e5a2a2d43a5d6494a30d3cf32ef35f6251be3e",
+  "predictions_val.csv.gz": "5bcd647bfc392ef904cb22621905bf767c0626e83fc34182ca556976825d0a8c",
+  "metrics.json": "39a095777380bf36e6e197132f892cce3ec97a649f0a19947a77fd045dafa3ad"
+ }
+}

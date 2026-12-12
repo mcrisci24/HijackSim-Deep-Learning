@@ -1,0 +1,9 @@
+{
+ "decision_maker": "fixture-team",
+ "version": "1",
+ "chosen_action": "targeted_demos",
+ "rationale": "FIXTURE: a synthetic outside submission made from the challenge packet alone, to exercise the blind-challenge path.",
+ "expected_benefit": "More examples of the bend.",
+ "abstention_condition": "none",
+ "blind": true
+}

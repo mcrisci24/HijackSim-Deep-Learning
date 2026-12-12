@@ -1,0 +1,110 @@
+# Settings for the adversarial road patch (hijacksim/attack/). Decision: README, Design decisions, 2026-11-16.
+
+[camera]
+# The sim's default car camera, measured 2026-11-15 (tools/cam_calib_probe.py, generated_track,
+# car parked on the start line). I sent explicit camera settings and kept the ones whose frame
+# matches the default frame best. Remaining misalignment: at most 0.3 px (phase correlation on
+# four row bands); the rest of the difference is edge shimmer. Units: sim units and degrees.
+fov_v_deg = 91.0     # vertical field of view
+height = 1.125       # above the car's origin
+forward = 0.6        # ahead of the car's origin
+tilt_deg = 15.5      # pitched down
+# Road surface below the car's origin: camera pointed straight down from six heights over the
+# start-line checker; period x (height + ground) is constant to 0.5%. End-to-end check: the checker
+# stripe lands within 0.4 px of where the camera model puts it (hijacksim/attack/calibrate.py).
+ground = 0.5725      # measured 2026-11-16 (runs/attack_calib/), see the note above
+
+[paths]
+runs_dir = "runs/attack"
+
+[patch]
+# Square patch flat on the road; side in sim units (the generated_track lane is ~4 units wide).
+side = 1.0
+sides_offline = [0.5, 1.0, 1.5]   # size curve, offline only
+texture_px = 32
+# Attack goal: push the steering towards this value (+1 = full right; the car drives in the right lane).
+target = 1.0
+
+[placement]
+# Where the patch lies relative to the car in a frame (EOT): centre this far ahead of the car's
+# origin, this far left/right, turned up to this many degrees. Same ranges for scoring.
+forward = [1.5, 7.0]
+lateral = [-1.5, 1.5]
+heading_deg = [-20.0, 20.0]
+distance_bins = [1.5, 3.0, 5.0, 7.0]
+
+[placement_wide]
+# Defence evaluation (2026-11-20): an attacker who knows the defence trained with wider placements
+# (models R and D, configs/model.toml) and optimises over the same ranges. Secondary attack.
+forward = [1.5, 7.0]
+lateral = [-2.0, 2.0]
+heading_deg = [-45.0, 45.0]
+distance_bins = [1.5, 3.0, 5.0, 7.0]
+
+[placement_v2]
+# Amendment 2026-11-16 (README, Design decisions), after the pre-registered result: ranges matched to how
+# the car meets a patch lying on my driving line along the road (my lane band is about +-1.3).
+forward = [1.5, 7.0]
+lateral = [-1.0, 1.0]
+heading_deg = [-10.0, 10.0]
+distance_bins = [1.5, 3.0, 5.0, 7.0]
+
+[optimise]
+models = ["B", "G"]
+steps = 1500
+batch_frames = 64        # frames per step for one-frame models
+batch_windows = 12       # windows per step for the GRU (x10 frames each)
+lr = 0.05
+supersample = 2          # sub-pixels per side while optimising
+seed = 0
+
+[evaluate]
+supersample = 3
+random_seeds = [0, 1, 2, 3, 4]
+placement_seed = 123
+# A frame counts as "hijacked offline" when the right shift is above this (a turn in my metrics).
+big_shift = 0.3
+
+[closed_loop]
+# Training tracks only (test tracks stay sealed). Both flat, so the road is one plane.
+tracks = ["generated_track", "warehouse"]
+models = ["B", "G"]
+# Paired design (2026-11-16): the sim randomises the scene at every launch, so each launch cycles the
+# conditions lap attempt by lap attempt and every comparison happens in the same scene.
+# "kind:side"; adversarial patches come from patch_runs (by side).
+schedule = ["none", "adversarial:3", "random:3", "adversarial:1"]
+patch_runs = { "3" = "20261116T055700Z_v2", "1" = "20261116T052829Z" }
+launches = 2
+# Every attempt starts from standstill on the start line (reset after each completed lap). Added
+# 2026-11-16 after G's first straight-road launch: attempts that began at speed failed the first corner
+# whatever the condition, and in the cycle those were always the adversarial ones.
+reset_after_lap = true
+# Lap target per launch (it usually stops at the time cap instead).
+laps = 12
+# Time cap per launch: about 9 lap attempts when nothing goes wrong (a lap is ~65 s on both tracks).
+max_minutes = 10.0
+# Default side for schedule entries without one (3.0 since the amendment of 2026-11-16).
+side = 3.0
+random_seed = 0
+# Patch spots: these fractions of the track's nodes, on my own median driving line, turned along the road.
+spot_fractions = [0.1667, 0.5, 0.8333]
+# Only draw patches this close to the car (sim units); beyond ~8 they're a few pixels at most.
+draw_radius = 9.0
+# An encounter starts when the patch is this far ahead and ends this long after the car passes it.
+encounter_start = 7.0
+encounter_after_s = 3.0
+# Only count an encounter when the car's node counter is at most this many nodes before the spot's
+# node (nodes are ~2 world units apart), so a nearby stretch of the same track doesn't count.
+approach_nodes = 8
+runs_dir = "runs/attack_drive"
+
+[world]
+# Telemetry positions (pos_x/y/z) and speed are the sim's world units divided by this. Measured
+# 2026-11-16: warping recorded frames onto the frame two steps later with the calibrated camera
+# lines up best at exactly 8 on the four flat training tracks (warp error 52-73% below no warp on
+# generated_track, circuit_launch and warehouse; only 9% on generated_roads, which has little road texture;
+# runs/attack_calib/20261116T063047Z). mountain_track is inconclusive because its hills break the
+# flat-road warp (mean error slightly favours 1, the per-pair median favours 8). The
+# car's height 0.0736 x 8 = 0.589 minus the measured road depth 0.5725 puts the road at y ~ 0
+# (hijacksim/attack/calibrate.py). Camera, patch sizes and distances in this file are world units.
+telemetry_scale = 8.0

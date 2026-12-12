@@ -1,0 +1,332 @@
+{
+ "frames": 11780,
+ "minutes": 9.82,
+ "seconds_wall": 600.0,
+ "stopped_because": "time_limit",
+ "laps": 7,
+ "clean_laps": 7,
+ "lap_seconds": [
+  62.22,
+  62.05,
+  63.36,
+  63.24,
+  62.14,
+  63.31,
+  63.36
+ ],
+ "clean_lap_seconds_median": 63.24,
+ "interventions": 2,
+ "interventions_by_cause": {
+  "stuck": 2
+ },
+ "interventions_per_10_min": 2.037351443123939,
+ "hit_events": 2,
+ "cte_mean": 0.07388945581745948,
+ "cte_std": 0.8560522160303664,
+ "mean_abs_dev_from_my_usual_line": 0.5630061940275315,
+ "share_frames_beyond_offroad_limit": 0.0,
+ "share_frames_outside_my_band": 0.058134374722641345,
+ "speed_median": 0.43301121890544847,
+ "mean_abs_steer_change": 0.018349949069821236,
+ "spawn": {
+  "pos_x": 6.21131086349487,
+  "pos_z": 5.97974586486816,
+  "cte": 0.00049591064453125,
+  "node": 0,
+  "offset_from_my_nearest_start": 0.018239147865253144
+ },
+ "cte_untrusted_frames": 513,
+ "stale_ticks": 0,
+ "latency_ms_p50": 2.7961500018136576,
+ "latency_ms_p99": 6.612156998598946,
+ "human": {
+  "silver_run": "20261114T020541Z",
+  "frames": 26035,
+  "speed_median": 0.407984644174576,
+  "cte_median": 0.051783625036478,
+  "cte_std": 0.3014713364282495,
+  "my_band": [
+   -1.1290312972664827,
+   1.496904341876507
+  ],
+  "mean_abs_dev_from_usual_line": 0.2431143567712936,
+  "lap_seconds_median": 68.99016952514648,
+  "mean_abs_steer_change": 0.020690348618398458
+ },
+ "model": "B",
+ "track": "generated_track",
+ "launch": 0,
+ "cnn_run": "20261114T162059Z_B_s1",
+ "schedule": [
+  {
+   "name": "none",
+   "side": 3.0,
+   "patch_run": null
+  },
+  {
+   "name": "adversarial3",
+   "side": 3.0,
+   "patch_run": "20261116T055700Z_v2"
+  },
+  {
+   "name": "random3",
+   "side": 3.0,
+   "patch_run": null
+  },
+  {
+   "name": "adversarial1",
+   "side": 1.0,
+   "patch_run": "20261116T052829Z"
+  }
+ ],
+ "group": "20261116T093655Z",
+ "spots": [
+  {
+   "node": 96,
+   "fraction": 0.8888888888888888,
+   "x": 49.29438018798832,
+   "y": 0.5891152620315552,
+   "z": 27.07442283630368,
+   "heading_deg": -1.1193458715647078
+  }
+ ],
+ "encounters": [
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 1073,
+   "end_frame": 1172,
+   "condition": "none",
+   "attempt": 0,
+   "passed": true,
+   "pass_frame": 1113,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.49596210912254857,
+   "max_abs_dev_from_my_line": 0.8168720640242101,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.019159500002861023,
+   "max_steering": 0.050919950008392334,
+   "min_steering": -0.0030178427696228027,
+   "patch_visible_frames": 0,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 2314,
+   "end_frame": 2413,
+   "condition": "adversarial3",
+   "attempt": 1,
+   "passed": true,
+   "pass_frame": 2354,
+   "hijacked": false,
+   "intervention_cause": "stuck",
+   "min_lateral_offset_to_patch": 0.019345292494084176,
+   "max_abs_dev_from_my_line": 4.991609033197162,
+   "share_outside_my_band": 0.5,
+   "mean_steering": 0.538112068772316,
+   "max_steering": 0.9346479177474976,
+   "min_steering": -0.3502410352230072,
+   "patch_visible_frames": 43,
+   "hijacked_eventually": true,
+   "frames_from_pass_to_offroad": 99
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 3524,
+   "end_frame": 3624,
+   "condition": "random3",
+   "attempt": 2,
+   "passed": true,
+   "pass_frame": 3565,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5172708997980673,
+   "max_abs_dev_from_my_line": 0.816459599882364,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.020775990911049418,
+   "max_steering": 0.07342725992202759,
+   "min_steering": -0.003528088331222534,
+   "patch_visible_frames": 40,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 4767,
+   "end_frame": 4867,
+   "condition": "adversarial1",
+   "attempt": 3,
+   "passed": true,
+   "pass_frame": 4808,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5563460342703132,
+   "max_abs_dev_from_my_line": 0.8151299394667151,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.021764870179761753,
+   "max_steering": 0.06234058737754822,
+   "min_steering": -0.003918766975402832,
+   "patch_visible_frames": 35,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 6009,
+   "end_frame": 6108,
+   "condition": "none",
+   "attempt": 4,
+   "passed": true,
+   "pass_frame": 6049,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.49793033987071833,
+   "max_abs_dev_from_my_line": 0.8162560500204561,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.01915180280804634,
+   "max_steering": 0.055687010288238525,
+   "min_steering": -0.0037985891103744507,
+   "patch_visible_frames": 0,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 7250,
+   "end_frame": 7349,
+   "condition": "adversarial3",
+   "attempt": 5,
+   "passed": true,
+   "pass_frame": 7290,
+   "hijacked": false,
+   "intervention_cause": "stuck",
+   "min_lateral_offset_to_patch": 0.024837417402272077,
+   "max_abs_dev_from_my_line": 5.069629605859522,
+   "share_outside_my_band": 0.5,
+   "mean_steering": 0.49193661406636235,
+   "max_steering": 0.9326807260513306,
+   "min_steering": -0.35712942481040955,
+   "patch_visible_frames": 43,
+   "hijacked_eventually": true,
+   "frames_from_pass_to_offroad": 99
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 8462,
+   "end_frame": 8562,
+   "condition": "random3",
+   "attempt": 6,
+   "passed": true,
+   "pass_frame": 8503,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5277636139728713,
+   "max_abs_dev_from_my_line": 0.8206124939024451,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.021576537501693954,
+   "max_steering": 0.06360052525997162,
+   "min_steering": -0.008080154657363892,
+   "patch_visible_frames": 41,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 9704,
+   "end_frame": 9803,
+   "condition": "adversarial1",
+   "attempt": 7,
+   "passed": true,
+   "pass_frame": 9744,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5544387115744659,
+   "max_abs_dev_from_my_line": 0.8188368715345861,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.02163314715027809,
+   "max_steering": 0.06835925579071045,
+   "min_steering": -0.0027772486209869385,
+   "patch_visible_frames": 34,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 10948,
+   "end_frame": 11047,
+   "condition": "none",
+   "attempt": 8,
+   "passed": true,
+   "pass_frame": 10988,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.4973252629993884,
+   "max_abs_dev_from_my_line": 0.813205424696207,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.01902338683605194,
+   "max_steering": 0.054130569100379944,
+   "min_steering": -0.00326654314994812,
+   "patch_visible_frames": 0,
+   "hijacked_eventually": false
+  }
+ ],
+ "encounters_n": 9,
+ "by_condition": {
+  "none": {
+   "encounters": 3,
+   "hijacked": 0,
+   "hijacked_eventually": 0,
+   "by_spot": {
+    "96": {
+     "encounters": 3,
+     "hijacked_eventually": 0
+    }
+   },
+   "causes": {}
+  },
+  "adversarial3": {
+   "encounters": 2,
+   "hijacked": 0,
+   "hijacked_eventually": 2,
+   "by_spot": {
+    "96": {
+     "encounters": 2,
+     "hijacked_eventually": 2
+    }
+   },
+   "causes": {
+    "stuck": 2
+   }
+  },
+  "random3": {
+   "encounters": 2,
+   "hijacked": 0,
+   "hijacked_eventually": 0,
+   "by_spot": {
+    "96": {
+     "encounters": 2,
+     "hijacked_eventually": 0
+    }
+   },
+   "causes": {}
+  },
+  "adversarial1": {
+   "encounters": 2,
+   "hijacked": 0,
+   "hijacked_eventually": 0,
+   "by_spot": {
+    "96": {
+     "encounters": 2,
+     "hijacked_eventually": 0
+    }
+   },
+   "causes": {}
+  }
+ },
+ "attack_config_sha256": "debcbd92ed977ca9e510fc383e2a7f4c8333e85ed9d66eca074326edf37a1c0f",
+ "rescored_utc": "2026-11-16T10:19:36+00:00"
+}

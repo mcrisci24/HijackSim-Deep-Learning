@@ -1,0 +1,19 @@
+{
+ "stage": "test_attack",
+ "run_id": "20261120T201409Z_deviation_attack",
+ "status": "complete",
+ "exploratory": false,
+ "created_utc": "2026-11-20T20:14:09+00:00",
+ "git_commit": "64a9005f12e6dbbcfbe955e58a64bf712c66b7d6",
+ "sheet_sha256": "8f2f0aa307faee9901f702e588129891b880830d9cce82f60c4b7c17d3796322",
+ "previous_runs_of_this_step": [
+  "20261120T180309Z_attack"
+ ],
+ "deviation": "warren start check uses the simulator's own spawn (DECISIONS 2026-11-20)",
+ "python": "3.11.9",
+ "torch": "2.14.1+cu130",
+ "technical_failures": 0,
+ "outputs": {
+  "metrics.json": "a037d31223be1a95dda0af806ae603d685ea7554feb292ab4e0d477484d292e8"
+ }
+}

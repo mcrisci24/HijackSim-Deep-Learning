@@ -1,0 +1,25 @@
+{
+ "schema": "repairbench.outcome/1",
+ "outcome_id": "fixture.toy-rover.left-bend.recurrence_check",
+ "incident_id": "fixture.toy-rover.left-bend",
+ "provenance": "fixture",
+ "purpose": "diagnostic",
+ "diagnostic": "recurrence_check",
+ "status": "complete",
+ "protocol_sha256": "filled in by the demo",
+ "note": "FIXTURE: the hidden outcome the demo reveals only after both stage-1 decisions are sealed. Synthetic.",
+ "arms": [{"arm_id": "unchanged", "action": "keep_current", "policy": {"run": "toy-policy-1"}}],
+ "missions": [
+  {"mission_id": "F01/unchanged/1", "launch_id": "F01", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "outcome": "success", "segment_outcome": "cleared_segment", "segment": {"entered": true}},
+  {"mission_id": "F02/unchanged/1", "launch_id": "F02", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "outcome": "success", "segment_outcome": "cleared_segment", "segment": {"entered": true}},
+  {"mission_id": "F03/unchanged/1", "launch_id": "F03", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "outcome": "success", "segment_outcome": "cleared_segment", "segment": {"entered": true}},
+  {"mission_id": "F04/unchanged/1", "launch_id": "F04", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "outcome": "failure", "segment_outcome": "did_not_reach_segment", "segment": {"entered": false}},
+  {"mission_id": "F05/unchanged/1", "launch_id": "F05", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "outcome": "success", "segment_outcome": "cleared_segment", "segment": {"entered": true}},
+  {"mission_id": "F06/unchanged/1", "launch_id": "F06", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "outcome": "inconclusive", "segment_outcome": "inconclusive_telemetry", "segment": {"entered": true, "reason": "telemetry gap"}},
+  {"mission_id": "F07/unchanged/1", "launch_id": "F07", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "outcome": "success", "segment_outcome": "cleared_segment", "segment": {"entered": true}},
+  {"mission_id": "F08/unchanged/1", "launch_id": "F08", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "outcome": "success", "segment_outcome": "cleared_segment", "segment": {"entered": true}},
+  {"mission_id": "F08/unchanged/1", "launch_id": "F08", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "outcome": "success", "segment_outcome": "cleared_segment", "segment": {"entered": true}},
+  {"mission_id": "F08/unchanged/2", "launch_id": "F08", "arm_id": "unchanged", "group": "diagnostic", "scored": true, "order_in_launch": 2, "outcome": "failure", "segment_outcome": "left_road_in_segment", "segment": {"entered": true}}
+ ],
+ "costs": {"sim_launches": 8, "sim_minutes": 9.5, "gpu_minutes": 0, "operator_minutes": 0}
+}

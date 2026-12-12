@@ -1,0 +1,336 @@
+{
+ "stage": "closed_loop",
+ "track": "warehouse",
+ "env_id": "donkey-warehouse-v0",
+ "model": "A",
+ "cnn_run": "20261114T161843Z_A_s2",
+ "cnn_weights_sha256": "ba1ba591ccf8778a0bc7bb4b57713e729deeca5eb494193444a197f288fa12bc",
+ "input_source": "cnn_policy",
+ "drive_config": {
+  "paths": {
+   "runs_dir": "runs/drive",
+   "cnn_runs_dir": "runs/cnn",
+   "silver_dir": "data/silver"
+  },
+  "sim": {
+   "exe": "sim/DonkeySimWin_v25.10.06/DonkeySimWin/donkey_sim.exe",
+   "host": "127.0.0.1",
+   "port": 9091,
+   "car_name": "hijacksim",
+   "img_enc": "PNG",
+   "start_timeout_s": 90,
+   "restart_per_drive": true,
+   "max_spawn_offset": 0.25
+  },
+  "run": {
+   "tracks": [
+    "generated_track",
+    "mountain_track",
+    "circuit_launch",
+    "warehouse",
+    "generated_roads"
+   ],
+   "laps": 3,
+   "laps_override": {
+    "generated_roads": 2
+   },
+   "max_minutes": 9.0
+  },
+  "throttle": {
+   "kp": 0.25,
+   "max": 0.5,
+   "target_speed": {
+    "generated_track": 0.41,
+    "mountain_track": 1.17,
+    "circuit_launch": 0.28,
+    "warehouse": 0.65,
+    "generated_roads": 0.98
+   },
+   "base_throttle": {
+    "generated_track": 0.04,
+    "mountain_track": 0.12,
+    "circuit_launch": 0.02,
+    "warehouse": 0.05,
+    "generated_roads": 0.08
+   }
+  },
+  "safety": {
+   "offroad_frames": 10,
+   "stuck_frames": 60,
+   "stuck_speed": 0.05,
+   "wrong_way_frames": 40,
+   "node_moves_to_trust": 2
+  }
+ },
+ "off_road_limit": 3.0,
+ "road_end_node": null,
+ "git": {
+  "commit": "3323bb025b73f937d780facd924b13cf1c248924",
+  "dirty": true
+ },
+ "packages": {
+  "gym-donkeycar": "1.3.1",
+  "gymnasium": "1.4.0",
+  "numpy": "2.4.6",
+  "pillow": "13.0.0",
+  "pygame": "2.6.1"
+ },
+ "torch": "2.14.1+cu130",
+ "python": "3.11.9",
+ "started_utc": "2026-11-14T18:31:06.370+00:00",
+ "status": "complete",
+ "scene_loaded": "warehouse",
+ "events": {
+  "laps": [],
+  "interventions": [
+   {
+    "cause": "off_road",
+    "t": 15.18,
+    "node": 35,
+    "cte": -4.00928163528442,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 31.77,
+    "node": 36,
+    "cte": -3.89212775230408,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 48.37,
+    "node": 36,
+    "cte": -3.89755463600159,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 64.98,
+    "node": 36,
+    "cte": -3.89755463600159,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 81.58,
+    "node": 36,
+    "cte": -3.89755463600159,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 98.18,
+    "node": 36,
+    "cte": -3.89755463600159,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 114.76,
+    "node": 36,
+    "cte": -3.91779518127441,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 131.12,
+    "node": 35,
+    "cte": -4.00743532180786,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 147.47,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 163.82,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 180.17,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 196.52,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 212.87,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 229.22,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 245.57,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 261.92,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 278.27,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 294.62,
+    "node": 35,
+    "cte": -3.9710681438446,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 311.22,
+    "node": 36,
+    "cte": -3.89212775230408,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 327.82,
+    "node": 36,
+    "cte": -3.89755463600159,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 344.43,
+    "node": 36,
+    "cte": -3.89755463600159,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 361.03,
+    "node": 36,
+    "cte": -3.89755463600159,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 377.63,
+    "node": 36,
+    "cte": -3.89755463600159,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 394.23,
+    "node": 36,
+    "cte": -3.89755463600159,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 410.71,
+    "node": 36,
+    "cte": -4.14200353622437,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 427.07,
+    "node": 35,
+    "cte": -3.98987126350403,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 443.42,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 459.77,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 476.12,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 492.47,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 508.82,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   },
+   {
+    "cause": "off_road",
+    "t": 525.17,
+    "node": 35,
+    "cte": -4.00497388839722,
+    "lap_in_progress": 1
+   }
+  ],
+  "hit_events": 0,
+  "stale_ticks": 5,
+  "cte_untrusted_frames": 1125,
+  "spawn": {
+   "pos_x": 5.96787309646606,
+   "pos_z": 4.33792591094971,
+   "cte": -0.117899358272552,
+   "node": 0,
+   "offset_from_my_nearest_start": 0.0646046198526961
+  },
+  "seconds": 540.0,
+  "stopped_because": "time_limit",
+  "latency_ms_p50": 1.5981000033207238,
+  "latency_ms_p99": 2.5023960012185853
+ },
+ "ended_utc": "2026-11-14T18:40:13.699+00:00",
+ "duration_s": 547.329,
+ "frames_saved": 10035,
+ "frame_bytes_total": 317100276,
+ "frame_formats": {
+  "png": 10035
+ },
+ "telemetry_rows": 10035,
+ "telemetry_sha256": "449b86bfd76fcc87801c30831b3a5735a4f1006a5ff6324b099d21d586c0d73a",
+ "telemetry_bytes": 11991346
+}

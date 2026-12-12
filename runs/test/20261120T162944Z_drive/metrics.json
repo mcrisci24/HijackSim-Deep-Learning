@@ -1,0 +1,250 @@
+{
+ "drives": [
+  {
+   "model": "A",
+   "track": "mini_monaco",
+   "launch": 0,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 16,
+   "interventions_by_cause": {
+    "stuck": 16
+   },
+   "minutes": 8.68,
+   "share_frames_outside_my_band": 0.16902813809618839,
+   "mean_abs_dev_from_my_usual_line": 0.714389621787335,
+   "mean_abs_steer_change": 0.022822755165645303,
+   "dir": "A_mini_monaco_L0"
+  },
+  {
+   "model": "A",
+   "track": "mini_monaco",
+   "launch": 1,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 16,
+   "interventions_by_cause": {
+    "stuck": 16
+   },
+   "minutes": 8.68,
+   "share_frames_outside_my_band": 0.08987531172069825,
+   "mean_abs_dev_from_my_usual_line": 0.4864929335491922,
+   "mean_abs_steer_change": 0.01898608357645661,
+   "dir": "A_mini_monaco_L1"
+  },
+  {
+   "model": "B",
+   "track": "mini_monaco",
+   "launch": 0,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 16,
+   "interventions_by_cause": {
+    "stuck": 16
+   },
+   "minutes": 8.68,
+   "share_frames_outside_my_band": 0.09037406483790524,
+   "mean_abs_dev_from_my_usual_line": 0.5439047522794594,
+   "mean_abs_steer_change": 0.014710944860887068,
+   "dir": "B_mini_monaco_L0"
+  },
+  {
+   "model": "B",
+   "track": "mini_monaco",
+   "launch": 1,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 15,
+   "interventions_by_cause": {
+    "stuck": 15
+   },
+   "minutes": 8.7,
+   "share_frames_outside_my_band": 0.13501439491710512,
+   "mean_abs_dev_from_my_usual_line": 0.6881661292645944,
+   "mean_abs_steer_change": 0.016430653558796388,
+   "dir": "B_mini_monaco_L1"
+  },
+  {
+   "model": "C",
+   "track": "mini_monaco",
+   "launch": 0,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 16,
+   "interventions_by_cause": {
+    "stuck": 16
+   },
+   "minutes": 8.68,
+   "share_frames_outside_my_band": 0.09535208458009176,
+   "mean_abs_dev_from_my_usual_line": 0.5893730848831467,
+   "mean_abs_steer_change": 0.017203935013962026,
+   "dir": "C_mini_monaco_L0"
+  },
+  {
+   "model": "C",
+   "track": "mini_monaco",
+   "launch": 1,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 17,
+   "interventions_by_cause": {
+    "stuck": 17
+   },
+   "minutes": 8.66,
+   "share_frames_outside_my_band": 0.42303066746843054,
+   "mean_abs_dev_from_my_usual_line": 1.2497322976433884,
+   "mean_abs_steer_change": 0.029303274948922552,
+   "dir": "C_mini_monaco_L1"
+  },
+  {
+   "model": "G",
+   "track": "mini_monaco",
+   "launch": 0,
+   "laps": 3,
+   "clean_laps": 3,
+   "interventions": 0,
+   "interventions_by_cause": {},
+   "minutes": 5.16,
+   "share_frames_outside_my_band": 0.1305123216601816,
+   "mean_abs_dev_from_my_usual_line": 0.6331952643277551,
+   "mean_abs_steer_change": 0.012198754642992138,
+   "dir": "G_mini_monaco_L0"
+  },
+  {
+   "model": "G",
+   "track": "mini_monaco",
+   "launch": 1,
+   "laps": 3,
+   "clean_laps": 3,
+   "interventions": 0,
+   "interventions_by_cause": {},
+   "minutes": 5.11,
+   "share_frames_outside_my_band": 0.0685648829978727,
+   "mean_abs_dev_from_my_usual_line": 0.48731992348350994,
+   "mean_abs_steer_change": 0.013759366038337686,
+   "dir": "G_mini_monaco_L1"
+  },
+  {
+   "model": "R",
+   "track": "mini_monaco",
+   "launch": 0,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 15,
+   "interventions_by_cause": {
+    "stuck": 15
+   },
+   "minutes": 8.7,
+   "share_frames_outside_my_band": 0.09550282934577584,
+   "mean_abs_dev_from_my_usual_line": 0.5257017320085058,
+   "mean_abs_steer_change": 0.029132227046937235,
+   "dir": "R_mini_monaco_L0"
+  },
+  {
+   "model": "R",
+   "track": "mini_monaco",
+   "launch": 1,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 15,
+   "interventions_by_cause": {
+    "stuck": 15
+   },
+   "minutes": 8.7,
+   "share_frames_outside_my_band": 0.159733942221781,
+   "mean_abs_dev_from_my_usual_line": 0.6991598972151851,
+   "mean_abs_steer_change": 0.02732573187265767,
+   "dir": "R_mini_monaco_L1"
+  }
+ ],
+ "technical_failures": [
+  {
+   "drive": "A_warren_L0",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "A_warren_L0_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "A_warren_L1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "A_warren_L1_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "B_warren_L0",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "B_warren_L0_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "B_warren_L1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "B_warren_L1_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "C_warren_L0",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "C_warren_L0_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "C_warren_L1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "C_warren_L1_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "G_warren_L0",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "G_warren_L0_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "G_warren_L1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "G_warren_L1_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "R_warren_L0",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "R_warren_L0_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "R_warren_L1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "R_warren_L1_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  }
+ ],
+ "speeds": {
+  "mini_monaco": 0.62,
+  "warren": 0.6
+ },
+ "base_throttle": {
+  "mini_monaco": 0.06,
+  "warren": 0.05
+ }
+}

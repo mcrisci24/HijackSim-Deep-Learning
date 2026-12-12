@@ -1,0 +1,86 @@
+{
+ "stage": "bronze",
+ "session_id": "20261113T221056Z",
+ "track": "generated_roads",
+ "env_id": "donkey-generated-roads-v0",
+ "track_role": "train_extra",
+ "input_source": "human_gamepad",
+ "controller": "Controller (Xbox One For Windows)",
+ "note": "",
+ "sim": {
+  "version": "v25.10.06",
+  "zip_sha256": "75bad63a38aa6467b35d99ac4fe0590858b35c2a454ab0a13ffb008e092180a5",
+  "exe_sha256": "e23fe4bfb402233a949be9fadfb54dda82529ce6f3e3ae4f51962d1aef01ce3b",
+  "img_enc_requested": "PNG",
+  "settings_note": "sim menu settings (randomLight etc.) are not readable over the API; defaults assumed unless the note says otherwise",
+  "scene_loaded": "generated_road"
+ },
+ "controls": {
+  "steer_deadzone": 0.05,
+  "max_throttle": 0.5,
+  "max_reverse": 0.3,
+  "invert_steering": false
+ },
+ "label_pairing": "each row = the newest frame at the moment the command was read, plus that command; human reaction delay is NOT corrected here (Silver can shift labels using t_frame_recv / t_control_sent)",
+ "git": {
+  "commit": "39b2a0a28ded87a065e08d8de64e46fc88dcaa38",
+  "dirty": true
+ },
+ "code_sha256": {
+  "hijacksim/bronze/record.py": "55e25b460b9078db6f89abb9d0abe5fcd41cf1ba885950ad46a4c7459f60a821",
+  "hijacksim/bronze/inputs.py": "35af94c686c36f39c8170d684c948f57bab5b11fb9a8d531371f395d8d9b6b74",
+  "hijacksim/bronze/session.py": "a0c3e1e95120bb7dc3b0fcd7a020028ba9af30ae32ce9750a224f897541fe39e",
+  "hijacksim/sim.py": "3005b1e023ee74d71be58f44493f8f8981925e557fd17ddc3cee587d8dbe79f8",
+  "configs/record.toml": "664a08b493e502194e4968684a2a3b82b919b8e667fe1818d9f3c5364cf1b9d0",
+  "configs/track_roles.toml": "d116521c15b442ac9aa69806e6562e060a84addb19537e0af6b3d11defe3d2bd"
+ },
+ "packages": {
+  "gym-donkeycar": "1.3.1",
+  "gymnasium": "1.4.0",
+  "numpy": "2.4.6",
+  "pillow": "13.0.0",
+  "pygame": "2.6.1"
+ },
+ "python": "3.11.9",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "started_utc": "2026-11-13T22:10:56.758+00:00",
+ "status": "recovered",
+ "stop_reason": "recorder_died",
+ "error": null,
+ "ended_utc": null,
+ "last_frame_utc": "2026-11-13T22:27:59.308+00:00",
+ "frames_saved": 6827,
+ "frame_bytes_total": 191200374,
+ "frame_formats": {
+  "png": 6827
+ },
+ "telemetry_rows": 6827,
+ "telemetry_sha256": "ccaaef1d90ace502c173c473af36896f4c0c547a3f0c5cedd51e30c02d1a9bde",
+ "telemetry_bytes": 8422244,
+ "stats": {
+  "recording_segments": 2,
+  "resets": 2
+ },
+ "recovery": {
+  "recovered_utc": "2026-11-14T01:25:42+00:00",
+  "tool": "hijacksim/bronze/recover.py",
+  "tool_sha256": "c821964c63b78d973feae8152e54cc56f4e03a59dbdfd1977c0806c5d5522ad0",
+  "original_manifest": {
+   "file": "manifest.recording.json",
+   "sha256": "e9f2d266cea729fe3f8f7fd5c2fdec83d9770fd7d8963697e042716d7351a8e9"
+  },
+  "rows_verified": 6827,
+  "orphan_frames": [
+   "frames/006827.png",
+   "frames/006828.png",
+   "frames/006829.png",
+   "frames/006830.png",
+   "frames/006831.png",
+   "frames/006832.png",
+   "frames/006833.png",
+   "frames/006834.png"
+  ],
+  "scene_loaded_source": "record.log",
+  "note": "recorder process died before closing; every telemetry row was checked against its frame file (size and sha256). Orphan frames have no row and are not used."
+ }
+}

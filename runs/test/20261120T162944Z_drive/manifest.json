@@ -1,0 +1,16 @@
+{
+ "stage": "test_drive",
+ "run_id": "20261120T162944Z_drive",
+ "status": "complete",
+ "exploratory": false,
+ "created_utc": "2026-11-20T16:29:44+00:00",
+ "git_commit": "fbd3ed5e28dc0c1a8053c5de6fa174dae0fec6cb",
+ "sheet_sha256": "8f2f0aa307faee9901f702e588129891b880830d9cce82f60c4b7c17d3796322",
+ "previous_runs_of_this_step": [],
+ "python": "3.11.9",
+ "torch": "2.14.1+cu130",
+ "technical_failures": 20,
+ "outputs": {
+  "metrics.json": "590f2e14ff8077d7da9e99e2b76d9bbc7e846c39ee81543f520be4c46da828c7"
+ }
+}

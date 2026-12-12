@@ -1,0 +1,36 @@
+# Settings for the Gold step (hijacksim/gold/build.py).
+# Gold turns one Silver run into model-ready data: a train/validation split by whole laps,
+# shifted steering labels, and every kept image packed into one uint8 array.
+
+[paths]
+silver_dir = "data/silver"
+gold_dir = "data/gold"
+report_dir = "docs/data_quality"
+figures_dir = "docs/figures"
+
+[split]
+# Only these roles go into Gold. Test tracks never do: they are sealed for the final test.
+roles = ["train", "train_extra"]
+# Validation = every `val_every`-th complete lap, starting at lap `val_offset`, in every
+# session. That spreads validation over early and late driving instead of one block.
+val_every = 5
+val_offset = 3
+# A session needs this many complete laps to be split by lap. Otherwise (e.g. a road that
+# doesn't loop) I split it by blocks of `block_seconds` of driving with the same rule.
+min_complete_laps = 3
+block_seconds = 60.0
+# Training frames this close (in frames) to a validation frame are left out of training.
+# Neighbouring frames are nearly identical, so without this gap validation would partly
+# be testing on training images. 20 frames = 1 s.
+purge_frames = 20
+
+[labels]
+# Human reaction delay: the command that answers what's in a frame comes a little later.
+# I store the steering command k frames later for k = 0..max_shift (0 to 0.4 s) so the
+# training step can pick the shift on validation laps. A shift never crosses a pause.
+max_shift = 8
+
+[images]
+# Every kept image as uint8, shape (N, 120, 160, 3), rows in the same order as index.csv.gz.
+height = 120
+width = 160

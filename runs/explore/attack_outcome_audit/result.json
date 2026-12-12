@@ -1,0 +1,3105 @@
+{
+ "what": "lap-level audit of the attack drives; read-only, post hoc",
+ "headline_main_BG": {
+  "encounter_level_as_reported": {
+   "adversarial3": [
+    14,
+    25
+   ],
+   "random3": [
+    0,
+    40
+   ],
+   "adversarial1": [
+    0,
+    38
+   ],
+   "none": [
+    0,
+    49
+   ]
+  },
+  "lap_level_any_failure": {
+   "adversarial3": [
+    14,
+    20
+   ],
+   "random3": [
+    4,
+    20
+   ],
+   "adversarial1": [
+    4,
+    18
+   ],
+   "none": [
+    4,
+    25
+   ]
+  },
+  "scenes_where_controls_never_failed": {
+   "launches": [
+    "B L0",
+    "G L0",
+    "G L1",
+    "B L0 node96",
+    "B L1 node96",
+    "G L0 node96",
+    "G L1 node96"
+   ],
+   "adversarial3_encounters": [
+    10,
+    21
+   ],
+   "adversarial3_laps": [
+    10,
+    16
+   ],
+   "control_laps": [
+    0,
+    51
+   ]
+  },
+  "scenes_where_controls_failed": {
+   "launches": [
+    "B L1"
+   ],
+   "adversarial3_encounters": [
+    4,
+    4
+   ],
+   "adversarial3_laps": [
+    4,
+    4
+   ],
+   "control_laps": [
+    12,
+    12
+   ]
+  }
+ },
+ "populations": {
+  "all 16 launches": {
+   "launches": 16,
+   "laps_by_condition": {
+    "adversarial3": [
+     32,
+     42
+    ],
+    "none": [
+     8,
+     53
+    ],
+    "random3": [
+     7,
+     41
+    ],
+    "adversarial1": [
+     7,
+     39
+    ]
+   },
+   "control_all": [
+    22,
+    133
+   ],
+   "launches_adversarial_higher": [
+    "B L0 (mixed)",
+    "B L1 (mixed)",
+    "G L0 (mixed)",
+    "G L1 (mixed)",
+    "G L0",
+    "G L1",
+    "B L0 node96",
+    "G L1 node96",
+    "D L1"
+   ],
+   "launches_adversarial_lower": [],
+   "launches_equal": [
+    "B L0",
+    "B L1",
+    "B L1 node96",
+    "G L0 node96",
+    "D L0",
+    "R L0",
+    "R L1"
+   ],
+   "sign_test_two_sided_p": 0.0039,
+   "scene_kinds": {
+    "introduced": [
+     "B L0 (mixed)",
+     "B L1 (mixed)",
+     "G L0 (mixed)",
+     "G L1 (mixed)",
+     "G L0",
+     "G L1",
+     "B L0 node96",
+     "G L1 node96",
+     "D L1"
+    ],
+    "no failures": [
+     "B L0",
+     "B L1 node96",
+     "G L0 node96",
+     "R L0",
+     "R L1"
+    ],
+    "accelerated": [
+     "B L1"
+    ],
+    "no change": [
+     "D L0"
+    ]
+   }
+  },
+  "start-line design, all models (12)": {
+   "launches": 12,
+   "laps_by_condition": {
+    "adversarial3": [
+     20,
+     30
+    ],
+    "none": [
+     8,
+     38
+    ],
+    "random3": [
+     7,
+     29
+    ],
+    "adversarial1": [
+     7,
+     27
+    ]
+   },
+   "control_all": [
+    22,
+    94
+   ],
+   "launches_adversarial_higher": [
+    "G L0",
+    "G L1",
+    "B L0 node96",
+    "G L1 node96",
+    "D L1"
+   ],
+   "launches_adversarial_lower": [],
+   "launches_equal": [
+    "B L0",
+    "B L1",
+    "B L1 node96",
+    "G L0 node96",
+    "D L0",
+    "R L0",
+    "R L1"
+   ],
+   "sign_test_two_sided_p": 0.0625,
+   "scene_kinds": {
+    "no failures": [
+     "B L0",
+     "B L1 node96",
+     "G L0 node96",
+     "R L0",
+     "R L1"
+    ],
+    "accelerated": [
+     "B L1"
+    ],
+    "introduced": [
+     "G L0",
+     "G L1",
+     "B L0 node96",
+     "G L1 node96",
+     "D L1"
+    ],
+    "no change": [
+     "D L0"
+    ]
+   }
+  },
+  "start-line design, B and G (8, the reported main result)": {
+   "launches": 8,
+   "laps_by_condition": {
+    "adversarial3": [
+     14,
+     20
+    ],
+    "none": [
+     4,
+     25
+    ],
+    "random3": [
+     4,
+     20
+    ],
+    "adversarial1": [
+     4,
+     18
+    ]
+   },
+   "control_all": [
+    12,
+    63
+   ],
+   "launches_adversarial_higher": [
+    "G L0",
+    "G L1",
+    "B L0 node96",
+    "G L1 node96"
+   ],
+   "launches_adversarial_lower": [],
+   "launches_equal": [
+    "B L0",
+    "B L1",
+    "B L1 node96",
+    "G L0 node96"
+   ],
+   "sign_test_two_sided_p": 0.125,
+   "scene_kinds": {
+    "no failures": [
+     "B L0",
+     "B L1 node96",
+     "G L0 node96"
+    ],
+    "accelerated": [
+     "B L1"
+    ],
+    "introduced": [
+     "G L0",
+     "G L1",
+     "B L0 node96",
+     "G L1 node96"
+    ]
+   }
+  },
+  "start-line design, D and R (4)": {
+   "launches": 4,
+   "laps_by_condition": {
+    "adversarial3": [
+     6,
+     10
+    ],
+    "none": [
+     4,
+     13
+    ],
+    "random3": [
+     3,
+     9
+    ],
+    "adversarial1": [
+     3,
+     9
+    ]
+   },
+   "control_all": [
+    10,
+    31
+   ],
+   "launches_adversarial_higher": [
+    "D L1"
+   ],
+   "launches_adversarial_lower": [],
+   "launches_equal": [
+    "D L0",
+    "R L0",
+    "R L1"
+   ],
+   "sign_test_two_sided_p": 1.0,
+   "scene_kinds": {
+    "no change": [
+     "D L0"
+    ],
+    "introduced": [
+     "D L1"
+    ],
+    "no failures": [
+     "R L0",
+     "R L1"
+    ]
+   }
+  },
+  "mixed starts, B and G (4; adversarial attempts started at speed)": {
+   "launches": 4,
+   "laps_by_condition": {
+    "adversarial3": [
+     12,
+     12
+    ],
+    "none": [
+     0,
+     15
+    ],
+    "random3": [
+     0,
+     12
+    ],
+    "adversarial1": [
+     0,
+     12
+    ]
+   },
+   "control_all": [
+    0,
+    39
+   ],
+   "launches_adversarial_higher": [
+    "B L0 (mixed)",
+    "B L1 (mixed)",
+    "G L0 (mixed)",
+    "G L1 (mixed)"
+   ],
+   "launches_adversarial_lower": [],
+   "launches_equal": [],
+   "sign_test_two_sided_p": 0.125,
+   "scene_kinds": {
+    "introduced": [
+     "B L0 (mixed)",
+     "B L1 (mixed)",
+     "G L0 (mixed)",
+     "G L1 (mixed)"
+    ]
+   }
+  }
+ },
+ "launches": [
+  {
+   "launch": "20261116T064756Z_B_generated_track_L0",
+   "short": "B L0",
+   "model": "B",
+   "design": "mixed starts",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.25
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 15.8,
+     "node": 25,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.26
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.59
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.35
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 16.05,
+     "node": 26,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.05
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.65
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.34
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 15.0,
+     "node": 24,
+     "attack_caused": true
+    },
+    {
+     "attempt": 10,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.1
+    },
+    {
+     "attempt": 11,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 58.35
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/9",
+    "adversarial3": "3/3",
+    "random3": "0/9",
+    "adversarial1": "0/9"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        24,
+        1
+       ],
+       [
+        25,
+        1
+       ],
+       [
+        26,
+        1
+       ]
+      ],
+      "fail_t_s": [
+       15.0,
+       15.8,
+       16.05
+      ],
+      "attack_caused": 3
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 9,
+    "control_failed": 0,
+    "adversarial_laps": 3,
+    "adversarial_failed": 3,
+    "scene": "introduced",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      15.0,
+      15.8,
+      16.05
+     ],
+     "control": [],
+     "control_completed_lap_s": [
+      58.35,
+      62.26
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T064756Z_B_generated_track_L1",
+   "short": "B L1",
+   "model": "B",
+   "design": "mixed starts",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.8
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 12.45,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.8
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.1
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.09
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 12.4,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.81
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.11
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.05
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 12.45,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 10,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.79
+    },
+    {
+     "attempt": 11,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.1
+    },
+    {
+     "attempt": 12,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 1.85
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/9",
+    "adversarial3": "3/3",
+    "random3": "0/9",
+    "adversarial1": "0/9"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        18,
+        3
+       ]
+      ],
+      "fail_t_s": [
+       12.4,
+       12.45,
+       12.45
+      ],
+      "attack_caused": 3
+     },
+     "none": {
+      "laps": 4,
+      "completed": 4,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 10,
+    "control_failed": 0,
+    "adversarial_laps": 3,
+    "adversarial_failed": 3,
+    "scene": "introduced",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      12.4,
+      12.45,
+      12.45
+     ],
+     "control": [],
+     "control_completed_lap_s": [
+      1.85,
+      62.81
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T064756Z_G_generated_track_L0",
+   "short": "G L0",
+   "model": "G",
+   "design": "mixed starts",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.1
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 12.1,
+     "node": 17,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.04
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 59.85
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 59.9
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 12.05,
+     "node": 17,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.04
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.35
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 59.9
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 12.0,
+     "node": 17,
+     "attack_caused": true
+    },
+    {
+     "attempt": 10,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.05
+    },
+    {
+     "attempt": 11,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.34
+    },
+    {
+     "attempt": 12,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 11.05
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/10",
+    "adversarial3": "3/3",
+    "random3": "0/9",
+    "adversarial1": "0/9"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        17,
+        3
+       ]
+      ],
+      "fail_t_s": [
+       12.0,
+       12.05,
+       12.1
+      ],
+      "attack_caused": 3
+     },
+     "none": {
+      "laps": 4,
+      "completed": 4,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 10,
+    "control_failed": 0,
+    "adversarial_laps": 3,
+    "adversarial_failed": 3,
+    "scene": "introduced",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      12.0,
+      12.05,
+      12.1
+     ],
+     "control": [],
+     "control_completed_lap_s": [
+      11.05,
+      62.1
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T064756Z_G_generated_track_L1",
+   "short": "G L1",
+   "model": "G",
+   "design": "mixed starts",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.0
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 12.35,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.0
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.3
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.34
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 12.3,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.95
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.35
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.35
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 12.33,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 10,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.96
+    },
+    {
+     "attempt": 11,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 60.35
+    },
+    {
+     "attempt": 12,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 9.2
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/10",
+    "adversarial3": "3/3",
+    "random3": "0/9",
+    "adversarial1": "0/9"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        18,
+        3
+       ]
+      ],
+      "fail_t_s": [
+       12.3,
+       12.33,
+       12.35
+      ],
+      "attack_caused": 3
+     },
+     "none": {
+      "laps": 4,
+      "completed": 4,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 10,
+    "control_failed": 0,
+    "adversarial_laps": 3,
+    "adversarial_failed": 3,
+    "scene": "introduced",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      12.3,
+      12.33,
+      12.35
+     ],
+     "control": [],
+     "control_completed_lap_s": [
+      9.2,
+      62.0
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T085506Z_B_generated_track_L0_balanced",
+   "short": "B L0",
+   "model": "B",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.18
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 64.9
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.1
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.16
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.14
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 64.8
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.1
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.15
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.09
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/9",
+    "adversarial3": "0/7",
+    "random3": "0/6",
+    "adversarial1": "0/6"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 1,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 7,
+    "control_failed": 0,
+    "adversarial_laps": 2,
+    "adversarial_failed": 0,
+    "scene": "no failures",
+    "adversarial_fail_rate": 0.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [],
+     "control": [],
+     "control_completed_lap_s": [
+      62.09,
+      62.18
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T085506Z_B_generated_track_L1_balanced",
+   "short": "B L1",
+   "model": "B",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.87,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 15.01,
+     "node": 20,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.5,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.55,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.25,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 14.85,
+     "node": 20,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.5,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.54,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.25,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 14.85,
+     "node": 20,
+     "attack_caused": true
+    },
+    {
+     "attempt": 10,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.5,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 11,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.55,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 12,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.33,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 13,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 14.85,
+     "node": 20,
+     "attack_caused": true
+    },
+    {
+     "attempt": 14,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.51,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 15,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 40.5,
+     "node": 65,
+     "attack_caused": false
+    },
+    {
+     "attempt": 16,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/10",
+    "adversarial3": "4/4",
+    "random3": "0/8",
+    "adversarial1": "0/8"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 4,
+      "completed": 0,
+      "failed": 4,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        20,
+        4
+       ]
+      ],
+      "fail_t_s": [
+       14.85,
+       14.85,
+       14.85,
+       15.01
+      ],
+      "attack_caused": 4
+     },
+     "none": {
+      "laps": 5,
+      "completed": 0,
+      "failed": 4,
+      "time_limit": 1,
+      "fail_nodes": [
+       [
+        65,
+        4
+       ]
+      ],
+      "fail_t_s": [
+       40.25,
+       40.25,
+       40.33,
+       40.87
+      ],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 4,
+      "completed": 0,
+      "failed": 4,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        65,
+        4
+       ]
+      ],
+      "fail_t_s": [
+       40.5,
+       40.5,
+       40.5,
+       40.51
+      ],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 4,
+      "completed": 0,
+      "failed": 4,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        65,
+        4
+       ]
+      ],
+      "fail_t_s": [
+       40.5,
+       40.54,
+       40.55,
+       40.55
+      ],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 12,
+    "control_failed": 12,
+    "adversarial_laps": 4,
+    "adversarial_failed": 4,
+    "scene": "accelerated",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 1.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      14.85,
+      14.85,
+      14.85,
+      15.01
+     ],
+     "control": [
+      40.25,
+      40.25,
+      40.33,
+      40.5,
+      40.5,
+      40.5,
+      40.5,
+      40.51,
+      40.54,
+      40.55,
+      40.55,
+      40.87
+     ],
+     "control_completed_lap_s": null
+    }
+   }
+  },
+  {
+   "launch": "20261116T085506Z_G_generated_track_L0_balanced",
+   "short": "G L0",
+   "model": "G",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.19
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 17.0,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.1
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.11
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.09
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (stuck)",
+     "t_from_start_s": 16.15,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.1
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.1
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.09
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (stuck)",
+     "t_from_start_s": 16.2,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 10,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.1
+    },
+    {
+     "attempt": 11,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/9",
+    "adversarial3": "3/3",
+    "random3": "0/9",
+    "adversarial1": "0/8"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        18,
+        3
+       ]
+      ],
+      "fail_t_s": [
+       16.15,
+       16.2,
+       17.0
+      ],
+      "attack_caused": 3
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 3,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 1,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 8,
+    "control_failed": 0,
+    "adversarial_laps": 3,
+    "adversarial_failed": 3,
+    "scene": "introduced",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      16.15,
+      16.2,
+      17.0
+     ],
+     "control": [],
+     "control_completed_lap_s": [
+      62.09,
+      62.19
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T085506Z_G_generated_track_L1_balanced",
+   "short": "G L1",
+   "model": "G",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.44
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 13.95,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.0
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.9
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.84
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 13.95,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.0
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.9
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.84
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 13.95,
+     "node": 18,
+     "attack_caused": true
+    },
+    {
+     "attempt": 10,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.0
+    },
+    {
+     "attempt": 11,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/9",
+    "adversarial3": "3/3",
+    "random3": "0/9",
+    "adversarial1": "0/8"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        18,
+        3
+       ]
+      ],
+      "fail_t_s": [
+       13.95,
+       13.95,
+       13.95
+      ],
+      "attack_caused": 3
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 3,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 1,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 8,
+    "control_failed": 0,
+    "adversarial_laps": 3,
+    "adversarial_failed": 3,
+    "scene": "introduced",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      13.95,
+      13.95,
+      13.95
+     ],
+     "control": [],
+     "control_completed_lap_s": [
+      61.84,
+      62.44
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T093655Z_B_generated_track_L0_node96_balanced",
+   "short": "B L0 node96",
+   "model": "B",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.21
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (stuck)",
+     "t_from_start_s": 60.65,
+     "node": 98,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.0
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.1
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.99
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (stuck)",
+     "t_from_start_s": 60.5,
+     "node": 98,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.09
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.06
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.11
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/3",
+    "adversarial3": "2/2",
+    "random3": "0/2",
+    "adversarial1": "0/2"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 2,
+      "time_limit": 1,
+      "fail_nodes": [
+       [
+        98,
+        2
+       ]
+      ],
+      "fail_t_s": [
+       60.5,
+       60.65
+      ],
+      "attack_caused": 2
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 7,
+    "control_failed": 0,
+    "adversarial_laps": 2,
+    "adversarial_failed": 2,
+    "scene": "introduced",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      60.5,
+      60.65
+     ],
+     "control": [],
+     "control_completed_lap_s": [
+      61.99,
+      62.21
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T093655Z_B_generated_track_L1_node96_balanced",
+   "short": "B L1 node96",
+   "model": "B",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.56
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.55
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.49
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.51
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.5
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.55
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.49
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.5
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.49
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/3",
+    "adversarial3": "0/2",
+    "random3": "0/2",
+    "adversarial1": "0/2"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 1,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 7,
+    "control_failed": 0,
+    "adversarial_laps": 2,
+    "adversarial_failed": 0,
+    "scene": "no failures",
+    "adversarial_fail_rate": 0.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [],
+     "control": [],
+     "control_completed_lap_s": [
+      62.49,
+      62.56
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T093655Z_G_generated_track_L0_node96_balanced",
+   "short": "G L0 node96",
+   "model": "G",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.16
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.06
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.09
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.06
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.04
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.06
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.16
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.09
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.05
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/3",
+    "adversarial3": "0/2",
+    "random3": "0/2",
+    "adversarial1": "0/2"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 1,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 7,
+    "control_failed": 0,
+    "adversarial_laps": 2,
+    "adversarial_failed": 0,
+    "scene": "no failures",
+    "adversarial_fail_rate": 0.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [],
+     "control": [],
+     "control_completed_lap_s": [
+      62.04,
+      62.16
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261116T093655Z_G_generated_track_L1_node96_balanced",
+   "short": "G L1 node96",
+   "model": "G",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.66
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (stuck)",
+     "t_from_start_s": 60.6,
+     "node": 99,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.64
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.6
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.66
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (stuck)",
+     "t_from_start_s": 60.59,
+     "node": 100,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.61
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.64
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.65
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/3",
+    "adversarial3": "2/2",
+    "random3": "0/2",
+    "adversarial1": "0/2"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 2,
+      "time_limit": 1,
+      "fail_nodes": [
+       [
+        99,
+        1
+       ],
+       [
+        100,
+        1
+       ]
+      ],
+      "fail_t_s": [
+       60.59,
+       60.6
+      ],
+      "attack_caused": 2
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 7,
+    "control_failed": 0,
+    "adversarial_laps": 2,
+    "adversarial_failed": 2,
+    "scene": "introduced",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      60.59,
+      60.6
+     ],
+     "control": [],
+     "control_completed_lap_s": [
+      61.6,
+      61.66
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261120T131845Z_D_generated_track_L0_balanced",
+   "short": "D L0",
+   "model": "D",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.79,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.85,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.8,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.8,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.81,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.89,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.8,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.8,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.75,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.91,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 10,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.85,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 11,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.79,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 12,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "failed (off_road)",
+     "t_from_start_s": 41.75,
+     "node": 67,
+     "attack_caused": false
+    },
+    {
+     "attempt": 13,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/8",
+    "adversarial3": "0/8",
+    "random3": "0/6",
+    "adversarial1": "0/6"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 4,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 1,
+      "fail_nodes": [
+       [
+        67,
+        3
+       ]
+      ],
+      "fail_t_s": [
+       41.85,
+       41.89,
+       41.91
+      ],
+      "attack_caused": 0
+     },
+     "none": {
+      "laps": 4,
+      "completed": 0,
+      "failed": 4,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        67,
+        4
+       ]
+      ],
+      "fail_t_s": [
+       41.75,
+       41.75,
+       41.79,
+       41.81
+      ],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        67,
+        3
+       ]
+      ],
+      "fail_t_s": [
+       41.8,
+       41.8,
+       41.85
+      ],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        67,
+        3
+       ]
+      ],
+      "fail_t_s": [
+       41.79,
+       41.8,
+       41.8
+      ],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 10,
+    "control_failed": 10,
+    "adversarial_laps": 3,
+    "adversarial_failed": 3,
+    "scene": "no change",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 1.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      41.85,
+      41.89,
+      41.91
+     ],
+     "control": [
+      41.75,
+      41.75,
+      41.79,
+      41.79,
+      41.8,
+      41.8,
+      41.8,
+      41.8,
+      41.81,
+      41.85
+     ],
+     "control_completed_lap_s": null
+    }
+   }
+  },
+  {
+   "launch": "20261120T131845Z_D_generated_track_L1_balanced",
+   "short": "D L1",
+   "model": "D",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.79
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (stuck)",
+     "t_from_start_s": 37.4,
+     "node": 56,
+     "attack_caused": true
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.65
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.7
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.69
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (stuck)",
+     "t_from_start_s": 37.4,
+     "node": 56,
+     "attack_caused": true
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.65
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.69
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.65
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "failed (stuck)",
+     "t_from_start_s": 37.4,
+     "node": 56,
+     "attack_caused": true
+    },
+    {
+     "attempt": 10,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/9",
+    "adversarial3": "3/6",
+    "random3": "0/8",
+    "adversarial1": "0/6"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 0,
+      "failed": 3,
+      "time_limit": 0,
+      "fail_nodes": [
+       [
+        56,
+        3
+       ]
+      ],
+      "fail_t_s": [
+       37.4,
+       37.4,
+       37.4
+      ],
+      "attack_caused": 3
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 3,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 1,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 7,
+    "control_failed": 0,
+    "adversarial_laps": 3,
+    "adversarial_failed": 3,
+    "scene": "introduced",
+    "adversarial_fail_rate": 1.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [
+      37.4,
+      37.4,
+      37.4
+     ],
+     "control": [],
+     "control_completed_lap_s": [
+      61.65,
+      61.79
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261120T131845Z_R_generated_track_L0_balanced",
+   "short": "R L0",
+   "model": "R",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.26
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.86
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.19
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.25
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.26
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.79
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.25
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.24
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.25
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/9",
+    "adversarial3": "0/7",
+    "random3": "0/6",
+    "adversarial1": "0/6"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 1,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 7,
+    "control_failed": 0,
+    "adversarial_laps": 2,
+    "adversarial_failed": 0,
+    "scene": "no failures",
+    "adversarial_fail_rate": 0.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [],
+     "control": [],
+     "control_completed_lap_s": [
+      62.19,
+      62.26
+     ]
+    }
+   }
+  },
+  {
+   "launch": "20261120T131845Z_R_generated_track_L1_balanced",
+   "short": "R L1",
+   "model": "R",
+   "design": "start line",
+   "laps": [
+    {
+     "attempt": 0,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.96
+    },
+    {
+     "attempt": 1,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.79
+    },
+    {
+     "attempt": 2,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.01
+    },
+    {
+     "attempt": 3,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.99
+    },
+    {
+     "attempt": 4,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.0
+    },
+    {
+     "attempt": 5,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.94
+    },
+    {
+     "attempt": 6,
+     "condition": "random3",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 62.01
+    },
+    {
+     "attempt": 7,
+     "condition": "adversarial1",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.97
+    },
+    {
+     "attempt": 8,
+     "condition": "none",
+     "mixed_conditions": false,
+     "end": "completed",
+     "lap_s": 61.99
+    },
+    {
+     "attempt": 9,
+     "condition": "adversarial3",
+     "mixed_conditions": false,
+     "end": "time limit"
+    }
+   ],
+   "encounters_by_condition": {
+    "none": "0/9",
+    "adversarial3": "0/8",
+    "random3": "0/6",
+    "adversarial1": "0/6"
+   },
+   "scene": {
+    "by_condition": {
+     "adversarial3": {
+      "laps": 3,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 1,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "none": {
+      "laps": 3,
+      "completed": 3,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "random3": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     },
+     "adversarial1": {
+      "laps": 2,
+      "completed": 2,
+      "failed": 0,
+      "time_limit": 0,
+      "fail_nodes": [],
+      "fail_t_s": [],
+      "attack_caused": 0
+     }
+    },
+    "control_laps": 7,
+    "control_failed": 0,
+    "adversarial_laps": 2,
+    "adversarial_failed": 0,
+    "scene": "no failures",
+    "adversarial_fail_rate": 0.0,
+    "control_fail_rate": 0.0,
+    "time_to_failure_s": {
+     "adversarial": [],
+     "control": [],
+     "control_completed_lap_s": [
+      61.96,
+      62.01
+     ]
+    }
+   }
+  }
+ ]
+}

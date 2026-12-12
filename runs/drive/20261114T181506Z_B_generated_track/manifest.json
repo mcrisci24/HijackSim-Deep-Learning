@@ -1,0 +1,130 @@
+{
+ "stage": "closed_loop",
+ "track": "generated_track",
+ "env_id": "donkey-generated-track-v0",
+ "model": "B",
+ "cnn_run": "20261114T162059Z_B_s1",
+ "cnn_weights_sha256": "782c07444cfa456a8e2eda1aa4ac1f515daa358a0d42dcbd009117d56325a66e",
+ "input_source": "cnn_policy",
+ "drive_config": {
+  "paths": {
+   "runs_dir": "runs/drive",
+   "cnn_runs_dir": "runs/cnn",
+   "silver_dir": "data/silver"
+  },
+  "sim": {
+   "exe": "sim/DonkeySimWin_v25.10.06/DonkeySimWin/donkey_sim.exe",
+   "host": "127.0.0.1",
+   "port": 9091,
+   "car_name": "hijacksim",
+   "img_enc": "PNG",
+   "start_timeout_s": 90,
+   "restart_per_drive": true,
+   "max_spawn_offset": 0.25
+  },
+  "run": {
+   "tracks": [
+    "generated_track",
+    "mountain_track",
+    "circuit_launch",
+    "warehouse",
+    "generated_roads"
+   ],
+   "laps": 3,
+   "laps_override": {
+    "generated_roads": 2
+   },
+   "max_minutes": 9.0
+  },
+  "throttle": {
+   "kp": 0.25,
+   "max": 0.5,
+   "target_speed": {
+    "generated_track": 0.41,
+    "mountain_track": 1.17,
+    "circuit_launch": 0.28,
+    "warehouse": 0.65,
+    "generated_roads": 0.98
+   },
+   "base_throttle": {
+    "generated_track": 0.04,
+    "mountain_track": 0.12,
+    "circuit_launch": 0.02,
+    "warehouse": 0.05,
+    "generated_roads": 0.08
+   }
+  },
+  "safety": {
+   "offroad_frames": 10,
+   "stuck_frames": 60,
+   "stuck_speed": 0.05,
+   "wrong_way_frames": 40,
+   "node_moves_to_trust": 2
+  }
+ },
+ "off_road_limit": 8.0,
+ "road_end_node": null,
+ "git": {
+  "commit": "3323bb025b73f937d780facd924b13cf1c248924",
+  "dirty": true
+ },
+ "packages": {
+  "gym-donkeycar": "1.3.1",
+  "gymnasium": "1.4.0",
+  "numpy": "2.4.6",
+  "pillow": "13.0.0",
+  "pygame": "2.6.1"
+ },
+ "torch": "2.14.1+cu130",
+ "python": "3.11.9",
+ "started_utc": "2026-11-14T18:49:19.542+00:00",
+ "status": "complete",
+ "scene_loaded": "generated_track",
+ "events": {
+  "laps": [
+   {
+    "lap": 1,
+    "seconds": 62.32,
+    "clean": true,
+    "reset_index": 0
+   },
+   {
+    "lap": 2,
+    "seconds": 60.7,
+    "clean": true,
+    "reset_index": 0
+   },
+   {
+    "lap": 3,
+    "seconds": 61.15,
+    "clean": true,
+    "reset_index": 0
+   }
+  ],
+  "interventions": [],
+  "hit_events": 0,
+  "stale_ticks": 1,
+  "cte_untrusted_frames": 51,
+  "spawn": {
+   "pos_x": 6.21131086349487,
+   "pos_z": 5.97974586486816,
+   "cte": 0.00049591064453125,
+   "node": 0,
+   "offset_from_my_nearest_start": 0.018239147865253144
+  },
+  "seconds": 184.2,
+  "stopped_because": "laps_done",
+  "latency_ms_p50": 1.5348500019172207,
+  "latency_ms_p99": 2.4238219956896505
+ },
+ "ended_utc": "2026-11-14T18:52:31.025+00:00",
+ "duration_s": 191.483,
+ "frames_saved": 3684,
+ "frame_bytes_total": 145103549,
+ "frame_formats": {
+  "png": 3684
+ },
+ "telemetry_rows": 3684,
+ "telemetry_sha256": "83101459b76576e06e4ccf3c6a12524f1c7a852a6d1ab8fccba8c58da5ec8c3e",
+ "telemetry_bytes": 4412821
+}

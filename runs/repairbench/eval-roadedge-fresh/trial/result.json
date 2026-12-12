@@ -1,0 +1,2135 @@
+{
+ "by_launch": {
+  "L01-20261127T204315Z": {
+   "scorable_minutes": 0.33,
+   "left": {
+    "rule_8": {
+     "confirmed": 1,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 1,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 1,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 1,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    }
+   }
+  },
+  "L02-20261127T204705Z": {
+   "scorable_minutes": 3.06,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 3,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 3,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    }
+   }
+  },
+  "L03-20261127T205032Z": {
+   "scorable_minutes": 0.0,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": null,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": null,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": null,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": null,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    }
+   }
+  },
+  "L04-20261127T205414Z": {
+   "scorable_minutes": 3.07,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    }
+   }
+  },
+  "L05-20261127T205742Z": {
+   "scorable_minutes": 3.07,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    }
+   }
+  },
+  "L06-20261127T210110Z": {
+   "scorable_minutes": 3.01,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 3,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 3,
+     "detected": 3,
+     "late": 3,
+     "duplicates": 12,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 3,
+      "late": 3,
+      "timing_errors_s": [
+       1.5,
+       1.363,
+       1.407
+      ],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [
+      {
+       "t": 1795813325.267005,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G018",
+         "s_after_start": 1.5,
+         "s_before_recorded_end": 3.05
+        }
+       ]
+      },
+      {
+       "t": 1795813325.7651577,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G018",
+         "s_after_start": 2.0,
+         "s_before_recorded_end": 2.55
+        }
+       ]
+      },
+      {
+       "t": 1795813326.2654335,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G018",
+         "s_after_start": 2.5,
+         "s_before_recorded_end": 2.05
+        }
+       ]
+      },
+      {
+       "t": 1795813326.7683032,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G018",
+         "s_after_start": 3.0,
+         "s_before_recorded_end": 1.55
+        }
+       ]
+      },
+      {
+       "t": 1795813327.2662754,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G018",
+         "s_after_start": 3.5,
+         "s_before_recorded_end": 1.05
+        }
+       ]
+      },
+      {
+       "t": 1795813384.9196484,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G041",
+         "s_after_start": 1.36,
+         "s_before_recorded_end": 3.2
+        }
+       ]
+      },
+      {
+       "t": 1795813385.4184313,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G041",
+         "s_after_start": 1.86,
+         "s_before_recorded_end": 2.7
+        }
+       ]
+      },
+      {
+       "t": 1795813385.921303,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G041",
+         "s_after_start": 2.36,
+         "s_before_recorded_end": 2.2
+        }
+       ]
+      },
+      {
+       "t": 1795813386.4178183,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G041",
+         "s_after_start": 2.86,
+         "s_before_recorded_end": 1.7
+        }
+       ]
+      },
+      {
+       "t": 1795813386.9183946,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G041",
+         "s_after_start": 3.36,
+         "s_before_recorded_end": 1.2
+        }
+       ]
+      },
+      {
+       "t": 1795813444.7233377,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G096",
+         "s_after_start": 1.41,
+         "s_before_recorded_end": 2.99
+        }
+       ]
+      },
+      {
+       "t": 1795813445.2215772,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G096",
+         "s_after_start": 1.91,
+         "s_before_recorded_end": 2.49
+        }
+       ]
+      },
+      {
+       "t": 1795813445.7214668,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G096",
+         "s_after_start": 2.4,
+         "s_before_recorded_end": 2.0
+        }
+       ]
+      },
+      {
+       "t": 1795813446.2222004,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G096",
+         "s_after_start": 2.91,
+         "s_before_recorded_end": 1.49
+        }
+       ]
+      },
+      {
+       "t": 1795813446.7218497,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G096",
+         "s_after_start": 3.41,
+         "s_before_recorded_end": 0.99
+        }
+       ]
+      }
+     ],
+     "flagged_crossings": [
+      {
+       "segment": "G018",
+       "side": "right",
+       "end_source": "timed",
+       "recorded_ends": {
+        "detected": true,
+        "timing_error_s": 1.5,
+        "late": true,
+        "duplicates": 4
+       },
+       "earliest_ends": {
+        "detected": false,
+        "timing_error_s": null,
+        "late": false,
+        "duplicates": 0
+       }
+      },
+      {
+       "segment": "G041",
+       "side": "right",
+       "end_source": "timed",
+       "recorded_ends": {
+        "detected": true,
+        "timing_error_s": 1.363,
+        "late": true,
+        "duplicates": 4
+       },
+       "earliest_ends": {
+        "detected": false,
+        "timing_error_s": null,
+        "late": false,
+        "duplicates": 0
+       }
+      },
+      {
+       "segment": "G096",
+       "side": "right",
+       "end_source": "timed",
+       "recorded_ends": {
+        "detected": true,
+        "timing_error_s": 1.407,
+        "late": true,
+        "duplicates": 4
+       },
+       "earliest_ends": {
+        "detected": false,
+        "timing_error_s": null,
+        "late": false,
+        "duplicates": 0
+       }
+      }
+     ],
+     "detected_recorded_ends": 3,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 15
+    }
+   }
+  },
+  "L07-20261127T210434Z": {
+   "scorable_minutes": 3.06,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 3,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 3,
+     "detected": 3,
+     "late": 3,
+     "duplicates": 3,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 3,
+      "late": 3,
+      "timing_errors_s": [
+       1.653,
+       1.738,
+       1.593
+      ],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [
+      {
+       "t": 1795813529.844255,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G025",
+         "s_after_start": 1.65,
+         "s_before_recorded_end": 2.0
+        }
+       ]
+      },
+      {
+       "t": 1795813530.3429425,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G025",
+         "s_after_start": 2.15,
+         "s_before_recorded_end": 1.5
+        }
+       ]
+      },
+      {
+       "t": 1795813590.428983,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G031",
+         "s_after_start": 1.74,
+         "s_before_recorded_end": 2.16
+        }
+       ]
+      },
+      {
+       "t": 1795813590.9296918,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G031",
+         "s_after_start": 2.24,
+         "s_before_recorded_end": 1.66
+        }
+       ]
+      },
+      {
+       "t": 1795813651.0344667,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G087",
+         "s_after_start": 1.59,
+         "s_before_recorded_end": 2.21
+        }
+       ]
+      },
+      {
+       "t": 1795813651.5336208,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G087",
+         "s_after_start": 2.09,
+         "s_before_recorded_end": 1.71
+        }
+       ]
+      }
+     ],
+     "flagged_crossings": [
+      {
+       "segment": "G025",
+       "side": "right",
+       "end_source": "timed",
+       "recorded_ends": {
+        "detected": true,
+        "timing_error_s": 1.653,
+        "late": true,
+        "duplicates": 1
+       },
+       "earliest_ends": {
+        "detected": false,
+        "timing_error_s": null,
+        "late": false,
+        "duplicates": 0
+       }
+      },
+      {
+       "segment": "G031",
+       "side": "right",
+       "end_source": "timed",
+       "recorded_ends": {
+        "detected": true,
+        "timing_error_s": 1.738,
+        "late": true,
+        "duplicates": 1
+       },
+       "earliest_ends": {
+        "detected": false,
+        "timing_error_s": null,
+        "late": false,
+        "duplicates": 0
+       }
+      },
+      {
+       "segment": "G087",
+       "side": "right",
+       "end_source": "timed",
+       "recorded_ends": {
+        "detected": true,
+        "timing_error_s": 1.593,
+        "late": true,
+        "duplicates": 1
+       },
+       "earliest_ends": {
+        "detected": false,
+        "timing_error_s": null,
+        "late": false,
+        "duplicates": 0
+       }
+      }
+     ],
+     "detected_recorded_ends": 3,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 6
+    }
+   }
+  },
+  "L08-20261127T210802Z": {
+   "scorable_minutes": 3.01,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 6,
+     "detected": 6,
+     "late": 6,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 1,
+      "detected": 1,
+      "late": 1,
+      "timing_errors_s": [
+       4.003
+      ],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 5,
+      "detected": 5,
+      "late": 5,
+      "timing_errors_s": [
+       4.001,
+       4.052,
+       3.903,
+       4.002,
+       3.901
+      ],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 6,
+     "detected": 6,
+     "late": 6,
+     "duplicates": 30,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 1,
+      "detected": 1,
+      "late": 1,
+      "timing_errors_s": [
+       1.153
+      ],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 5,
+      "detected": 5,
+      "late": 5,
+      "timing_errors_s": [
+       1.152,
+       1.203,
+       1.053,
+       1.15,
+       1.052
+      ],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 6,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 6,
+     "detected_earliest_ends": 6,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 6,
+     "detected_earliest_ends": 6,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    }
+   }
+  },
+  "L09-20261127T211145Z": {
+   "scorable_minutes": 3.12,
+   "left": {
+    "rule_8": {
+     "confirmed": 4,
+     "detected": 4,
+     "late": 4,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 1,
+      "detected": 1,
+      "late": 1,
+      "timing_errors_s": [
+       1.653
+      ],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 3,
+      "detected": 3,
+      "late": 3,
+      "timing_errors_s": [
+       1.751,
+       1.703,
+       1.629
+      ],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 4,
+     "detected": 4,
+     "late": 4,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 1,
+      "detected": 1,
+      "late": 1,
+      "timing_errors_s": [
+       1.305
+      ],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 3,
+      "detected": 3,
+      "late": 3,
+      "timing_errors_s": [
+       1.401,
+       1.354,
+       1.328
+      ],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 7,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 2,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 5,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 7,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 2,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 5,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 4,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 4,
+     "detected_earliest_ends": 4,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 4,
+     "detected_earliest_ends": 4,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    }
+   }
+  },
+  "L10-20261127T211529Z": {
+   "scorable_minutes": 3.05,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 3,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 3,
+     "detected": 3,
+     "late": 3,
+     "duplicates": 6,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 3,
+      "late": 3,
+      "timing_errors_s": [
+       1.912,
+       1.997,
+       2.4
+      ],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [
+      {
+       "t": 1795814184.278192,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G070",
+         "s_after_start": 1.91,
+         "s_before_recorded_end": 2.4
+        }
+       ]
+      },
+      {
+       "t": 1795814184.7790117,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G070",
+         "s_after_start": 2.41,
+         "s_before_recorded_end": 1.9
+        }
+       ]
+      },
+      {
+       "t": 1795814185.278154,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G070",
+         "s_after_start": 2.91,
+         "s_before_recorded_end": 1.4
+        }
+       ]
+      },
+      {
+       "t": 1795814244.6130047,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G113",
+         "s_after_start": 2.0,
+         "s_before_recorded_end": 2.56
+        }
+       ]
+      },
+      {
+       "t": 1795814245.1140544,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G113",
+         "s_after_start": 2.5,
+         "s_before_recorded_end": 2.06
+        }
+       ]
+      },
+      {
+       "t": 1795814245.6147816,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G113",
+         "s_after_start": 3.0,
+         "s_before_recorded_end": 1.56
+        }
+       ]
+      },
+      {
+       "t": 1795814305.0163093,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G124",
+         "s_after_start": 2.4,
+         "s_before_recorded_end": 2.46
+        }
+       ]
+      },
+      {
+       "t": 1795814305.5170972,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G124",
+         "s_after_start": 2.9,
+         "s_before_recorded_end": 1.96
+        }
+       ]
+      },
+      {
+       "t": 1795814306.0180914,
+       "side": "right",
+       "recorded_ends": "matched",
+       "earliest_ends": "false alert",
+       "crossings": [
+        {
+         "segment": "G124",
+         "s_after_start": 3.4,
+         "s_before_recorded_end": 1.46
+        }
+       ]
+      }
+     ],
+     "flagged_crossings": [
+      {
+       "segment": "G070",
+       "side": "right",
+       "end_source": "timed",
+       "recorded_ends": {
+        "detected": true,
+        "timing_error_s": 1.912,
+        "late": true,
+        "duplicates": 2
+       },
+       "earliest_ends": {
+        "detected": false,
+        "timing_error_s": null,
+        "late": false,
+        "duplicates": 0
+       }
+      },
+      {
+       "segment": "G113",
+       "side": "right",
+       "end_source": "timed",
+       "recorded_ends": {
+        "detected": true,
+        "timing_error_s": 1.997,
+        "late": true,
+        "duplicates": 2
+       },
+       "earliest_ends": {
+        "detected": false,
+        "timing_error_s": null,
+        "late": false,
+        "duplicates": 0
+       }
+      },
+      {
+       "segment": "G124",
+       "side": "right",
+       "end_source": "timed",
+       "recorded_ends": {
+        "detected": true,
+        "timing_error_s": 2.4,
+        "late": true,
+        "duplicates": 2
+       },
+       "earliest_ends": {
+        "detected": false,
+        "timing_error_s": null,
+        "late": false,
+        "duplicates": 0
+       }
+      }
+     ],
+     "detected_recorded_ends": 3,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 9
+    }
+   }
+  },
+  "L11-20261127T211855Z": {
+   "scorable_minutes": 3.06,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 3,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 3,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 3,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    }
+   }
+  },
+  "L12-20261127T212223Z": {
+   "scorable_minutes": 3.09,
+   "left": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "right": {
+    "rule_8": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    },
+    "height_roll": {
+     "confirmed": 0,
+     "detected": 0,
+     "late": 0,
+     "duplicates": 0,
+     "false_alerts": 0,
+     "false_alerts_per_min": 0.0,
+     "excluded_alerts": 0,
+     "verified": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     },
+     "carried": {
+      "confirmed": 0,
+      "detected": 0,
+      "late": 0,
+      "timing_errors_s": [],
+      "false_alerts": 0
+     }
+    }
+   },
+   "not_crossing_claims": [],
+   "resets": 0,
+   "end_time_flags": {
+    "rule_8": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    },
+    "height_roll": {
+     "flagged_alerts": [],
+     "flagged_crossings": [],
+     "detected_recorded_ends": 0,
+     "detected_earliest_ends": 0,
+     "false_alerts_recorded_ends": 0,
+     "false_alerts_earliest_ends": 0
+    }
+   }
+  }
+ },
+ "excluded_launches": {},
+ "problems": [
+  "G001: still past through G059 when the attempt ended (reset); ended at the reset",
+  "G010: still past through G104 when the attempt ended (reset); ended at the reset",
+  "G015: still past when the attempt ended (reset); ended at the reset",
+  "G036: still past when the attempt ended (reset); ended at the reset",
+  "G037: still past through G100 when the attempt ended (reset); ended at the reset",
+  "G048: still past when the attempt ended (reset); ended at the reset",
+  "G061: still past when the attempt ended (reset); ended at the reset",
+  "G086: still past through G085 when the attempt ended (reset); ended at the reset",
+  "G094: still past when the attempt ended (reset); ended at the reset",
+  "G126: still past when the attempt ended (reset); ended at the reset"
+ ],
+ "alignment_rules": "Launch start: the leave-rest rule (video departure vs the first telemetry frame with speed above 0.0005, the car still through the runner's settle before D moves) must be within 0.25 s. If it fails or cannot be measured, the whole launch is excluded from every total and rate; its segments are still labeled blind (the labeler never knows), it is listed with the reason, no replacement launch is run, and results say N of 12 launches analysed. Post-reset attempts: their timing cannot be independently verified (the video before a restart shows the reset, so there is no still baseline); they keep the launch-start alignment of the same recording. Every crossing and alert is tagged alignment_basis = 'verified' (first attempt) or 'carried' (after a reset). Totals include both; detection and timing are also reported for 'verified' only, and timing errors are always shown split by basis.",
+ "return_timing": "Mark timed each return when all four tyres were fully back in the lane. So a timed end_s is the latest time by which he knows the crossing had ended, not the first frame with no tyre past the outer edge (the written rule). The true end lies somewhere between the moment the crossing was certainly on (the start, or the late end of a start range) and the recorded end_s. His original times are kept as recorded and used for the official result; no earlier time is guessed.",
+ "end_flag_rule": "The official result uses the recorded ends. The same sealed matching is then run a second time with every timed return moved to its earliest possible time (the late end of its start range; the start itself when the start is sure). Ends at a reset or at a clip end are not timed returns and stay as they are. An alert is flagged when its outcome differs between the two runs (it counts as a detection or duplicate with the recorded ends, but would be a false or excluded alert with the earliest ends). A crossing is flagged when its detection, timing error, late flag or duplicate count differs. The flags are reported next to the official counts; they never change them.",
+ "launches_analysed": "12 of 12",
+ "totals": {
+  "rule_8": {
+   "left": {
+    "all": {
+     "detected": 4,
+     "confirmed": 5,
+     "launch_resampled_95": [
+      0.0,
+      1.0
+     ]
+    },
+    "verified": {
+     "detected": 1,
+     "confirmed": 2,
+     "launch_resampled_95": [
+      0.0,
+      1.0
+     ]
+    }
+   },
+   "right": {
+    "all": {
+     "detected": 6,
+     "confirmed": 28,
+     "launch_resampled_95": [
+      0.0,
+      0.6
+     ]
+    },
+    "verified": {
+     "detected": 1,
+     "confirmed": 18,
+     "launch_resampled_95": [
+      0.0,
+      0.25
+     ]
+    }
+   }
+  },
+  "height_roll": {
+   "left": {
+    "all": {
+     "detected": 4,
+     "confirmed": 5,
+     "launch_resampled_95": [
+      0.0,
+      1.0
+     ]
+    },
+    "verified": {
+     "detected": 1,
+     "confirmed": 2,
+     "launch_resampled_95": [
+      0.0,
+      1.0
+     ]
+    }
+   },
+   "right": {
+    "all": {
+     "detected": 15,
+     "confirmed": 28,
+     "launch_resampled_95": [
+      0.143,
+      0.933
+     ]
+    },
+    "verified": {
+     "detected": 10,
+     "confirmed": 18,
+     "launch_resampled_95": [
+      0.15,
+      0.909
+     ]
+    }
+   }
+  }
+ },
+ "end_time_sensitivity": {
+  "rule_8": {
+   "flagged_alerts": 0,
+   "flagged_crossings": 0,
+   "detected_recorded_ends": 10,
+   "detected_earliest_ends": 10,
+   "false_alerts_recorded_ends": 0,
+   "false_alerts_earliest_ends": 0
+  },
+  "height_roll": {
+   "flagged_alerts": 30,
+   "flagged_crossings": 9,
+   "detected_recorded_ends": 19,
+   "detected_earliest_ends": 10,
+   "false_alerts_recorded_ends": 0,
+   "false_alerts_earliest_ends": 30
+  }
+ },
+ "scored_utc": "2026-11-28T03:24:53.642+00:00"
+}

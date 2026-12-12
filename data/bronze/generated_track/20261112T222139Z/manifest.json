@@ -1,0 +1,65 @@
+{
+ "stage": "bronze",
+ "session_id": "20261112T222139Z",
+ "track": "generated_track",
+ "env_id": "donkey-generated-track-v0",
+ "track_role": "train",
+ "input_source": "human_gamepad",
+ "controller": "Controller (Xbox One For Windows)",
+ "note": "",
+ "sim": {
+  "version": "v25.10.06",
+  "zip_sha256": "75bad63a38aa6467b35d99ac4fe0590858b35c2a454ab0a13ffb008e092180a5",
+  "exe_sha256": "e23fe4bfb402233a949be9fadfb54dda82529ce6f3e3ae4f51962d1aef01ce3b",
+  "img_enc_requested": "PNG",
+  "settings_note": "sim menu settings (randomLight etc.) are not readable over the API; defaults assumed unless the note says otherwise"
+ },
+ "controls": {
+  "steer_deadzone": 0.05,
+  "max_throttle": 0.5,
+  "max_reverse": 0.3,
+  "invert_steering": false
+ },
+ "label_pairing": "each row = the newest frame at the moment the command was read, plus that command; human reaction delay is NOT corrected here (Silver can shift labels using t_frame_recv / t_control_sent)",
+ "git": {
+  "commit": null,
+  "dirty": true
+ },
+ "code_sha256": {
+  "hijacksim/bronze/record.py": "41681faa4f5ecbd99833b11e1cf851f2c13762e3e5728bb3437e7635438ab88a",
+  "hijacksim/bronze/inputs.py": "a89a40f519063e4eeec206997ffc8bd89912a926869dd04af012ef01617ae068",
+  "hijacksim/bronze/session.py": "a0c3e1e95120bb7dc3b0fcd7a020028ba9af30ae32ce9750a224f897541fe39e",
+  "hijacksim/sim.py": "3005b1e023ee74d71be58f44493f8f8981925e557fd17ddc3cee587d8dbe79f8",
+  "configs/record.toml": "664a08b493e502194e4968684a2a3b82b919b8e667fe1818d9f3c5364cf1b9d0",
+  "configs/track_roles.toml": "2c98fb18cffad8005c94b21cc97b7075d43540fb9649c3cb240159bef5b65c83"
+ },
+ "packages": {
+  "gym-donkeycar": "1.3.1",
+  "gymnasium": "1.4.0",
+  "numpy": "2.4.6",
+  "pillow": "13.0.0",
+  "pygame": "2.6.1"
+ },
+ "python": "3.11.9",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "started_utc": "2026-11-12T22:21:40.138+00:00",
+ "status": "failed",
+ "stop_reason": "error",
+ "error": "Exception: Could not connect to server. Is it running? If you specified 'remote', then you must start it manually.",
+ "stats": {
+  "ticks": 0,
+  "telemetry_msgs_at_end": 0,
+  "stale_ticks": 0,
+  "resets": 0,
+  "recording_segments": 0,
+  "max_lap_count_seen": 0
+ },
+ "ended_utc": "2026-11-12T22:21:43.299+00:00",
+ "duration_s": 3.161,
+ "frames_saved": 0,
+ "frame_bytes_total": 0,
+ "frame_formats": {},
+ "telemetry_rows": 0,
+ "telemetry_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "telemetry_bytes": 0
+}

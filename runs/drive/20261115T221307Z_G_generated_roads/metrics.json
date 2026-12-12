@@ -1,0 +1,56 @@
+{
+ "frames": 10044,
+ "minutes": 8.37,
+ "seconds_wall": 504.6,
+ "stopped_because": "laps_done",
+ "laps": 2,
+ "clean_laps": 2,
+ "lap_seconds": [
+  251.09,
+  252.3
+ ],
+ "clean_lap_seconds_median": 251.695,
+ "interventions": 0,
+ "interventions_by_cause": {},
+ "interventions_per_10_min": 0.0,
+ "hit_events": 0,
+ "cte_mean": -0.3596359624549866,
+ "cte_std": 0.3432749096846605,
+ "mean_abs_dev_from_my_usual_line": 0.313755003453034,
+ "share_frames_beyond_offroad_limit": 0.0,
+ "share_frames_outside_my_band": 0.0,
+ "speed_median": 0.9877899289131165,
+ "mean_abs_steer_change": 0.00569221693174664,
+ "spawn": {
+  "pos_x": 6.25202417373657,
+  "pos_z": 6.2450156211853,
+  "cte": 0.000213233317481354,
+  "node": 0,
+  "offset_from_my_nearest_start": 6.6757202095146795e-06
+ },
+ "cte_untrusted_frames": 46,
+ "stale_ticks": 1,
+ "latency_ms_p50": 1.8180999904870987,
+ "latency_ms_p99": 2.795585012063384,
+ "human": {
+  "silver_run": "20261114T020541Z",
+  "frames": 29757,
+  "speed_median": 0.982102990150452,
+  "cte_median": -0.189578250050545,
+  "cte_std": 0.3211432863600165,
+  "my_band": [
+   -1.7590410912036882,
+   1.3386586701869922
+  ],
+  "mean_abs_dev_from_usual_line": 0.249722710113319,
+  "lap_seconds_median": 243.8566198348999,
+  "mean_abs_steer_change": 0.015810174386467122
+ },
+ "model": "G",
+ "label": "G",
+ "track": "generated_roads",
+ "cnn_run": "20261115T182647Z_G_s2",
+ "tag": "",
+ "group": "20261115T221307Z",
+ "config_sha256": "4751f502eb549646cb76601c5414a8dad23f0c45ee0329999cdd7cd5124b4f1b"
+}

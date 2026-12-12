@@ -1,0 +1,16 @@
+{
+ "stage": "test_attack",
+ "run_id": "20261120T180309Z_attack",
+ "status": "complete",
+ "exploratory": false,
+ "created_utc": "2026-11-20T18:03:09+00:00",
+ "git_commit": "fbd3ed5e28dc0c1a8053c5de6fa174dae0fec6cb",
+ "sheet_sha256": "8f2f0aa307faee9901f702e588129891b880830d9cce82f60c4b7c17d3796322",
+ "previous_runs_of_this_step": [],
+ "python": "3.11.9",
+ "torch": "2.14.1+cu130",
+ "technical_failures": 8,
+ "outputs": {
+  "metrics.json": "bf1a290e51203e22fbc391d4a4e0cb5e506fe24f899710477d36610e05c036d4"
+ }
+}

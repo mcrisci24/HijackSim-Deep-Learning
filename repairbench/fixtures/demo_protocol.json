@@ -1,0 +1,15 @@
+{
+ "schema": "repairbench.protocol/1",
+ "protocol_id": "fixture.toy-rover.left-bend.protocol",
+ "version": "1",
+ "incident_id": "fixture.toy-rover.left-bend",
+ "created_utc": "filled in by the demo",
+ "provenance": "fixture",
+ "hashes": {"incident_public_sha256": "filled in by the demo"},
+ "decision_makers": {"repairbench": "default rule v1", "ordinary": "named heuristic v1", "human": "none"},
+ "budgets": {"per_decision_maker_ceiling": {"operator_minutes": 45, "gpu_minutes": 30, "sim_launches": 20, "sim_minutes": 45}},
+ "diagnostics": {"recurrence_check": {"parameters": {"launches": 8, "segment_nodes": [20, 26], "pass_node": 27}, "scored": "first attempt per fresh launch"}},
+ "evaluation": {"status": "not part of the fixture"},
+ "analysis": {"unit": "launch", "target_margin": 0.30, "max_regression": 0.10, "decision_margin": 0.20},
+ "disclosures": ["FIXTURE: synthetic data for format checks only."]
+}

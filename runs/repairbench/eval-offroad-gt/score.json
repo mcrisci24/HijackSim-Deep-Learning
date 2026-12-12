@@ -1,0 +1,45 @@
+{
+ "development_current": {
+  "departures": 6,
+  "missed": [
+   "MDJT",
+   "ZAFC",
+   "JVMD",
+   "YPZU"
+  ],
+  "time_to_flag_s": [
+   1.4999628067016602,
+   1.5008351802825928
+  ],
+  "median_time_to_flag_s": 1.5003989934921265,
+  "ordinary_clips": 11,
+  "false_alarms": [],
+  "unclear": 0
+ },
+ "change_warranted": true,
+ "alternative": {
+  "limit": null,
+  "on_surface_max_cte": 4.27084255218506,
+  "first_off_min_cte": 2.09996771812439,
+  "why": "no development departure, or on/off overlap in |cte|: a cte limit can't separate them"
+ },
+ "evaluation_current": {
+  "departures": 5,
+  "missed": [
+   "FVMV",
+   "CDDU",
+   "NZJV"
+  ],
+  "time_to_flag_s": [
+   1.499929428100586,
+   1.5016059875488281
+  ],
+  "median_time_to_flag_s": 1.500767707824707,
+  "ordinary_clips": 15,
+  "false_alarms": [],
+  "unclear": 0
+ },
+ "evaluation_alternative": null,
+ "decision": "collect specific missing evidence",
+ "why": "the evaluation clips show missed or slow flags, but no alternative was defined on development clips (not warranted there, or no |cte| limit separates on from off)"
+}

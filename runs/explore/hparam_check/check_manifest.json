@@ -1,0 +1,111 @@
+{
+ "what": "exploratory after-the-fact check of learning rate and dropout on model B; validation laps only; run after the frozen test; changes no frozen model",
+ "written_utc": "2026-11-30T17:12:56+00:00",
+ "gold_run": "data/gold/20261114T020630Z",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "used": {
+  "lr": 0.001,
+  "dropout": 0.3
+ },
+ "learning_rates": [
+  0.0001,
+  0.0003,
+  0.001,
+  0.003,
+  0.01
+ ],
+ "dropouts": [
+  0.0,
+  0.1,
+  0.3,
+  0.5
+ ],
+ "runs_complete": 24,
+ "runs_expected": 24,
+ "metric": "val_mae at the kept epoch (B's own validation laps, the number that picks epoch and seed)",
+ "rerun_vs_original_B": {
+  "0": {
+   "original": 0.07683858275413513,
+   "rerun": 0.07683858275413513
+  },
+  "1": {
+   "original": 0.07588829845190048,
+   "rerun": 0.07588829845190048
+  },
+  "2": {
+   "original": 0.07632375508546829,
+   "rerun": 0.07632375508546829
+  }
+ },
+ "consistency": {
+  "gold": [
+   "20261114T020630Z",
+   "3d43940217aa1454a9b95135832d4d641859a56fdc5587d8c3c92e38be4a7bdd",
+   "050dddc5ad27fd00ffbac9807e815f3d4c4e9245899952ca85174b448064a536"
+  ],
+  "code_sha256": {
+   "hijacksim/model/net.py": "aee603c3e53e8c48483dbf1297a410dbe8ccb10ef7ede1c6e7af6c851a0ba818",
+   "hijacksim/model/data.py": "21ee835b1810121b4278f1ac1b73363465a880ffd898b135f4cdaaa94ef16310",
+   "hijacksim/model/train.py": "9958b7a5f568c0f1dee5fce7a7fa8230a2ff1771254b82b331657c6c3d54bf8a",
+   "hijacksim/attack/defence.py": "be9eff0a46b5a5114e8fb77eb5a72509955f8e4e33e40fed534de3a562c74380",
+   "hijacksim/attack/render.py": "d2fa000a6b16eba3371abad5f0efd296226c90bf3595255dd2d1353214f315fb"
+  },
+  "recipe_except_lr_dropout": "identical",
+  "frames": {
+   "train": 120176,
+   "val": 26603,
+   "train_by_track": {
+    "circuit_launch": 23215,
+    "generated_roads": 25260,
+    "generated_track": 21117,
+    "mountain_track": 25688,
+    "warehouse": 24896
+   },
+   "val_by_track": {
+    "circuit_launch": 5309,
+    "generated_roads": 5397,
+    "generated_track": 4717,
+    "mountain_track": 5867,
+    "warehouse": 5313
+   }
+  },
+  "channel_mean_std": [
+   [
+    0.4978799819946289,
+    0.48639431595802307,
+    0.4185095727443695
+   ],
+   [
+    0.18487368524074554,
+    0.1678195595741272,
+    0.13732236623764038
+   ]
+  ],
+  "n_params": 386619,
+  "input_hw": [
+   80,
+   160
+  ],
+  "arch": "pilotnet",
+  "early_stop": {
+   "patience": 6,
+   "cap": 40,
+   "runs_at_cap": 0
+  },
+  "original_B_recipe_matches": true,
+  "original_B_code_matches": false,
+  "original_B_frames_match": true,
+  "result": "all 24 runs match on everything except learning rate, dropout and seed"
+ },
+ "code_sha256_now": {
+  "hijacksim/model/net.py": "aee603c3e53e8c48483dbf1297a410dbe8ccb10ef7ede1c6e7af6c851a0ba818",
+  "hijacksim/model/data.py": "21ee835b1810121b4278f1ac1b73363465a880ffd898b135f4cdaaa94ef16310",
+  "hijacksim/model/train.py": "9958b7a5f568c0f1dee5fce7a7fa8230a2ff1771254b82b331657c6c3d54bf8a",
+  "tools/hparam_check.py": "cdc97032fbf9943282dcd3b868e1824e49a433f7c318e447ffa21c976774656c"
+ },
+ "scope": "one factor at a time around the fixed settings; not a joint search; B only; offline only, not driven"
+}

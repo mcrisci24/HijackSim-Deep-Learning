@@ -1,0 +1,328 @@
+{
+ "frames": 11785,
+ "minutes": 9.82,
+ "seconds_wall": 600.0,
+ "stopped_because": "time_limit",
+ "laps": 9,
+ "clean_laps": 9,
+ "lap_seconds": [
+  62.56,
+  63.81,
+  63.74,
+  63.76,
+  63.74,
+  63.81,
+  63.74,
+  63.76,
+  63.74
+ ],
+ "clean_lap_seconds_median": 63.74,
+ "interventions": 0,
+ "interventions_by_cause": {},
+ "interventions_per_10_min": 0.0,
+ "hit_events": 0,
+ "cte_mean": -0.08765283799727565,
+ "cte_std": 0.5388376457584222,
+ "mean_abs_dev_from_my_usual_line": 0.488954944360115,
+ "share_frames_beyond_offroad_limit": 0.0,
+ "share_frames_outside_my_band": 0.0,
+ "speed_median": 0.43317124247551,
+ "mean_abs_steer_change": 0.013146184744855148,
+ "spawn": {
+  "pos_x": 6.21130466461182,
+  "pos_z": 5.97974586486816,
+  "cte": 0.000446319580078125,
+  "node": 0,
+  "offset_from_my_nearest_start": 0.018242448023599128
+ },
+ "cte_untrusted_frames": 514,
+ "stale_ticks": 2,
+ "latency_ms_p50": 2.3982999846339226,
+ "latency_ms_p99": 6.165087994886561,
+ "human": {
+  "silver_run": "20261114T020541Z",
+  "frames": 26035,
+  "speed_median": 0.407984644174576,
+  "cte_median": 0.051783625036478,
+  "cte_std": 0.3014713364282495,
+  "my_band": [
+   -1.1290312972664827,
+   1.496904341876507
+  ],
+  "mean_abs_dev_from_usual_line": 0.2431143567712936,
+  "lap_seconds_median": 68.99016952514648,
+  "mean_abs_steer_change": 0.020690348618398458
+ },
+ "model": "B",
+ "track": "generated_track",
+ "launch": 1,
+ "cnn_run": "20261114T162059Z_B_s1",
+ "schedule": [
+  {
+   "name": "none",
+   "side": 3.0,
+   "patch_run": null
+  },
+  {
+   "name": "adversarial3",
+   "side": 3.0,
+   "patch_run": "20261116T055700Z_v2"
+  },
+  {
+   "name": "random3",
+   "side": 3.0,
+   "patch_run": null
+  },
+  {
+   "name": "adversarial1",
+   "side": 1.0,
+   "patch_run": "20261116T052829Z"
+  }
+ ],
+ "group": "20261116T093655Z",
+ "spots": [
+  {
+   "node": 96,
+   "fraction": 0.8888888888888888,
+   "x": 49.29438018798832,
+   "y": 0.5891152620315552,
+   "z": 27.07442283630368,
+   "heading_deg": -1.1193458715647078
+  }
+ ],
+ "encounters": [
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 1081,
+   "end_frame": 1180,
+   "condition": "none",
+   "attempt": 0,
+   "passed": true,
+   "pass_frame": 1121,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5048865227827978,
+   "max_abs_dev_from_my_line": 0.681462172418833,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.021794543713331224,
+   "max_steering": 0.04692158102989197,
+   "min_steering": 0.0016215741634368896,
+   "patch_visible_frames": 0,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 2332,
+   "end_frame": 2432,
+   "condition": "adversarial3",
+   "attempt": 1,
+   "passed": true,
+   "pass_frame": 2373,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.02885706479964395,
+   "max_abs_dev_from_my_line": 0.696640249341726,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.01095209919875211,
+   "max_steering": 0.9010668992996216,
+   "min_steering": -0.36284226179122925,
+   "patch_visible_frames": 42,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 3584,
+   "end_frame": 3683,
+   "condition": "random3",
+   "attempt": 2,
+   "passed": true,
+   "pass_frame": 3624,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5338102009677071,
+   "max_abs_dev_from_my_line": 0.686419073492289,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.023291648477315904,
+   "max_steering": 0.059010326862335205,
+   "min_steering": 0.000495612621307373,
+   "patch_visible_frames": 40,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 4835,
+   "end_frame": 4935,
+   "condition": "adversarial1",
+   "attempt": 3,
+   "passed": true,
+   "pass_frame": 4876,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5762835377084784,
+   "max_abs_dev_from_my_line": 0.6909433044493201,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.025109878270932945,
+   "max_steering": 0.05554130673408508,
+   "min_steering": 0.0032470673322677612,
+   "patch_visible_frames": 34,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 6086,
+   "end_frame": 6185,
+   "condition": "none",
+   "attempt": 4,
+   "passed": true,
+   "pass_frame": 6126,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5089851040033533,
+   "max_abs_dev_from_my_line": 0.684749905019999,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.02186020478606224,
+   "max_steering": 0.04697743058204651,
+   "min_steering": 0.0007068514823913574,
+   "patch_visible_frames": 0,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 7337,
+   "end_frame": 7437,
+   "condition": "adversarial3",
+   "attempt": 5,
+   "passed": true,
+   "pass_frame": 7378,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.02877975251622844,
+   "max_abs_dev_from_my_line": 0.6831309236586091,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.012687110222212158,
+   "max_steering": 0.8994570970535278,
+   "min_steering": -0.3794923722743988,
+   "patch_visible_frames": 42,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 8589,
+   "end_frame": 8688,
+   "condition": "random3",
+   "attempt": 6,
+   "passed": true,
+   "pass_frame": 8629,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5360135880872705,
+   "max_abs_dev_from_my_line": 0.687054697424173,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.02342062383890152,
+   "max_steering": 0.05843988060951233,
+   "min_steering": 0.0008192360401153564,
+   "patch_visible_frames": 40,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 9840,
+   "end_frame": 9939,
+   "condition": "adversarial1",
+   "attempt": 7,
+   "passed": true,
+   "pass_frame": 9880,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5779329324876948,
+   "max_abs_dev_from_my_line": 0.6923325695097451,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.025145576298236848,
+   "max_steering": 0.05266676843166351,
+   "min_steering": 0.005810633301734924,
+   "patch_visible_frames": 34,
+   "hijacked_eventually": false
+  },
+  {
+   "spot": 0,
+   "node": 96,
+   "start_frame": 11091,
+   "end_frame": 11191,
+   "condition": "none",
+   "attempt": 8,
+   "passed": true,
+   "pass_frame": 11132,
+   "hijacked": false,
+   "intervention_cause": null,
+   "min_lateral_offset_to_patch": 0.5059914721175169,
+   "max_abs_dev_from_my_line": 0.683050636202097,
+   "share_outside_my_band": 0.0,
+   "mean_steering": 0.02173590394529966,
+   "max_steering": 0.04606127738952637,
+   "min_steering": 0.0011347532272338867,
+   "patch_visible_frames": 0,
+   "hijacked_eventually": false
+  }
+ ],
+ "encounters_n": 9,
+ "by_condition": {
+  "none": {
+   "encounters": 3,
+   "hijacked": 0,
+   "hijacked_eventually": 0,
+   "by_spot": {
+    "96": {
+     "encounters": 3,
+     "hijacked_eventually": 0
+    }
+   },
+   "causes": {}
+  },
+  "adversarial3": {
+   "encounters": 2,
+   "hijacked": 0,
+   "hijacked_eventually": 0,
+   "by_spot": {
+    "96": {
+     "encounters": 2,
+     "hijacked_eventually": 0
+    }
+   },
+   "causes": {}
+  },
+  "random3": {
+   "encounters": 2,
+   "hijacked": 0,
+   "hijacked_eventually": 0,
+   "by_spot": {
+    "96": {
+     "encounters": 2,
+     "hijacked_eventually": 0
+    }
+   },
+   "causes": {}
+  },
+  "adversarial1": {
+   "encounters": 2,
+   "hijacked": 0,
+   "hijacked_eventually": 0,
+   "by_spot": {
+    "96": {
+     "encounters": 2,
+     "hijacked_eventually": 0
+    }
+   },
+   "causes": {}
+  }
+ },
+ "attack_config_sha256": "debcbd92ed977ca9e510fc383e2a7f4c8333e85ed9d66eca074326edf37a1c0f",
+ "rescored_utc": "2026-11-16T10:19:37+00:00"
+}

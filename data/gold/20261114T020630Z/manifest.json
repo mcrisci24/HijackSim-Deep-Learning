@@ -1,0 +1,198 @@
+{
+ "stage": "gold",
+ "run_id": "20261114T020630Z",
+ "status": "complete",
+ "created_utc": "2026-11-14T02:06:30+00:00",
+ "silver_run": "20261114T020541Z",
+ "silver_table_sha256": "3c2acfe735919cf718131a4d3fe05e11f0e97b83ed1a413b929bddca633d2a28",
+ "config_file": "configs/gold.toml",
+ "config_sha256": "2cf15467ee2a588fc87b2e3c05ba4304c5347b21ab9956a7b64ebf82b7f85758",
+ "config": {
+  "paths": {
+   "silver_dir": "data/silver",
+   "gold_dir": "data/gold",
+   "report_dir": "docs/data_quality",
+   "figures_dir": "docs/figures"
+  },
+  "split": {
+   "roles": [
+    "train",
+    "train_extra"
+   ],
+   "val_every": 5,
+   "val_offset": 3,
+   "min_complete_laps": 3,
+   "block_seconds": 60.0,
+   "purge_frames": 20
+  },
+  "labels": {
+   "max_shift": 8
+  },
+  "images": {
+   "height": 120,
+   "width": 160
+  }
+ },
+ "code_sha256": {
+  "hijacksim/gold/build.py": "1030c91005e739d83394e1644b3b14a1cf8378b80210e4ba6882f8c6d117d173",
+  "hijacksim/gold/split.py": "ca88a2778b9bdfb67afde10c8e8b7024ff544effc535008060c6799b17982558"
+ },
+ "git_commit": "ca8763258ca4bef1a92d5fe6ce4f64a5d6f30ef2",
+ "python": "3.11.9",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "numpy": "2.4.6",
+ "pandas": "2.3.3",
+ "sessions": [
+  {
+   "session": "20261112T002616Z",
+   "track": "generated_track",
+   "track_role": "train",
+   "unit_kind": "lap",
+   "units": 10,
+   "val_units": [
+    3,
+    8
+   ],
+   "train": 3722,
+   "val": 1109,
+   "purged": 75
+  },
+  {
+   "session": "20261112T185015Z",
+   "track": "mountain_track",
+   "track_role": "train",
+   "unit_kind": "lap",
+   "units": 19,
+   "val_units": [
+    3,
+    8,
+    13
+   ],
+   "train": 13442,
+   "val": 2694,
+   "purged": 120
+  },
+  {
+   "session": "20261112T235846Z",
+   "track": "generated_track",
+   "track_role": "train",
+   "unit_kind": "lap",
+   "units": 18,
+   "val_units": [
+    3,
+    8,
+    13
+   ],
+   "train": 17401,
+   "val": 3608,
+   "purged": 120
+  },
+  {
+   "session": "20261113T003104Z",
+   "track": "mountain_track",
+   "track_role": "train",
+   "unit_kind": "lap",
+   "units": 15,
+   "val_units": [
+    3,
+    8,
+    13
+   ],
+   "train": 12258,
+   "val": 3173,
+   "purged": 120
+  },
+  {
+   "session": "20261113T145024Z",
+   "track": "circuit_launch",
+   "track_role": "train_extra",
+   "unit_kind": "lap",
+   "units": 11,
+   "val_units": [
+    3,
+    8
+   ],
+   "train": 23221,
+   "val": 5309,
+   "purged": 80
+  },
+  {
+   "session": "20261113T160956Z",
+   "track": "warehouse",
+   "track_role": "train_extra",
+   "unit_kind": "lap",
+   "units": 23,
+   "val_units": [
+    3,
+    8,
+    13,
+    18
+   ],
+   "train": 24902,
+   "val": 5313,
+   "purged": 160
+  },
+  {
+   "session": "20261113T221056Z",
+   "track": "generated_roads",
+   "track_role": "train_extra",
+   "unit_kind": "time_block",
+   "units": 6,
+   "val_units": [
+    3
+   ],
+   "train": 5474,
+   "val": 773,
+   "purged": 40
+  },
+  {
+   "session": "20261114T012601Z",
+   "track": "generated_roads",
+   "track_role": "train_extra",
+   "unit_kind": "lap",
+   "units": 5,
+   "val_units": [
+    3
+   ],
+   "train": 19792,
+   "val": 4624,
+   "purged": 0
+  }
+ ],
+ "left_out_roles": [],
+ "counts": {
+  "train": 120212,
+  "val": 26603,
+  "purged": 715
+ },
+ "train_channel_mean_rgb": [
+  0.469014,
+  0.477056,
+  0.441332
+ ],
+ "train_channel_std_rgb": [
+  0.196117,
+  0.191072,
+  0.209851
+ ],
+ "outputs": {
+  "index": {
+   "file": "index.csv.gz",
+   "rows": 147530,
+   "sha256": "050dddc5ad27fd00ffbac9807e815f3d4c4e9245899952ca85174b448064a536",
+   "note": "rows with array_row = -1 are purged frames (no image)"
+  },
+  "images": {
+   "file": "images_uint8.npy",
+   "dtype": "uint8",
+   "shape": [
+    146815,
+    120,
+    160,
+    3
+   ],
+   "sha256": "3d43940217aa1454a9b95135832d4d641859a56fdc5587d8c3c92e38be4a7bdd",
+   "bytes": 8456544128
+  }
+ }
+}

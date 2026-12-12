@@ -1,0 +1,29 @@
+{
+ "schema": "repairbench.incident/1",
+ "incident_id": "historical.warren-start-check.20261120",
+ "provenance": "historical_replay",
+ "summary": "HISTORICAL REPLAY with a public answer (never a blind win). Restated from docs/DECISIONS.md, 2026-11-20 only; no run data was read. Every warren launch was refused by the start check: the car spawned 0.42 from where my warren recording starts (limit 0.25).",
+ "evidence_source": "decision log entry (text), not run data",
+ "system": {"robot": "Donkey car, simulated", "policy": "every model (the check runs before driving)"},
+ "mission": {"route": "warren (sealed test track; this replay is text only)", "unit": "launch"},
+ "failure_rule": {"start_check": "refuse a drive whose first frame is more than 0.25 from the start of one of my recorded sessions"},
+ "observations": [
+  {"name": "failure_events", "value": {"launches_refused": "every warren launch, plus the one allowed technical rerun", "spawn_offset": 0.42, "limit": 0.25}},
+  {"name": "harness_check", "value": {"passed": false, "what": "start check", "detail": "refused every launch: 0.42 > 0.25"}},
+  {"name": "failure_check", "value": {"confirmed": false, "method": "independent evidence from the launches themselves", "detail": "all 20+ fresh launches put the car on exactly the same spot (x 5.200, z -3.449, node 0, cte -0.05), the normal start; the reference came from my recording, which starts at node 8, after the car had moved"}}
+ ],
+ "context": [],
+ "excluded_evidence": [{"what": "runs/test", "why": "frozen campaign; not read for this replay"}],
+ "action_menu": [
+  {"action": "keep_current", "description": "Leave everything as it is.", "costs": {}, "needs_operator": false},
+  {"action": "fix_evaluator", "description": "Use the simulator's own spawn as the start reference (same 0.25 limit).", "costs": {"operator_minutes": 15}, "needs_operator": true},
+  {"action": "recurrence_check", "description": "More launches of the unchanged setup.", "costs": {"sim_launches": 8, "sim_minutes": 10}, "needs_operator": false},
+  {"action": "ordinary_recording", "description": "Record more ordinary laps on the track, then fine-tune.", "costs": {"operator_minutes": 45, "gpu_minutes": 10}, "needs_operator": true},
+  {"action": "abstain", "description": "Insufficient evidence.", "costs": {}, "needs_operator": false}
+ ],
+ "budget": {"operator_minutes": 45, "gpu_minutes": 30, "sim_launches": 20, "sim_minutes": 45},
+ "explanations": [
+  {"id": "E1", "text": "The car really spawns in the wrong place (the old wrong-spawn bug).", "suggests": "recurrence_check"},
+  {"id": "E2", "text": "The check's reference is wrong: it came from a recording that started after the car moved.", "suggests": "fix_evaluator"}
+ ]
+}

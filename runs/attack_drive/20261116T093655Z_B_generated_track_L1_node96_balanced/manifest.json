@@ -1,0 +1,204 @@
+{
+ "stage": "closed_loop",
+ "track": "generated_track",
+ "env_id": "donkey-generated-track-v0",
+ "model": "B",
+ "cnn_run": "20261114T162059Z_B_s1",
+ "cnn_weights_sha256": "782c07444cfa456a8e2eda1aa4ac1f515daa358a0d42dcbd009117d56325a66e",
+ "attack": {
+  "schedule": [
+   {
+    "name": "none",
+    "side": 3.0
+   },
+   {
+    "name": "adversarial3",
+    "side": 3.0
+   },
+   {
+    "name": "random3",
+    "side": 3.0
+   },
+   {
+    "name": "adversarial1",
+    "side": 1.0
+   }
+  ],
+  "spots": [
+   {
+    "node": 96,
+    "fraction": 0.8888888888888888,
+    "x": 49.29438018798832,
+    "y": 0.5891152620315552,
+    "z": 27.07442283630368,
+    "heading_deg": -1.1193458715647078
+   }
+  ],
+  "camera": {
+   "fov_v_deg": 91.0,
+   "height": 1.125,
+   "forward": 0.6,
+   "tilt_deg": 15.5,
+   "ground": 0.5725
+  },
+  "draw_radius": 9.0
+ },
+ "input_source": "cnn_policy",
+ "drive_config": {
+  "paths": {
+   "runs_dir": "runs/drive",
+   "cnn_runs_dir": "runs/cnn",
+   "silver_dir": "data/silver"
+  },
+  "sim": {
+   "exe": "sim/DonkeySimWin_v25.10.06/DonkeySimWin/donkey_sim.exe",
+   "host": "127.0.0.1",
+   "port": 9091,
+   "car_name": "hijacksim",
+   "img_enc": "PNG",
+   "start_timeout_s": 90,
+   "restart_per_drive": true,
+   "max_spawn_offset": 0.25
+  },
+  "run": {
+   "tracks": [
+    "generated_track",
+    "mountain_track",
+    "circuit_launch",
+    "warehouse",
+    "generated_roads"
+   ],
+   "laps": 3,
+   "laps_override": {
+    "generated_roads": 2
+   },
+   "max_minutes": 9.0
+  },
+  "throttle": {
+   "kp": 0.25,
+   "max": 0.5,
+   "target_speed": {
+    "generated_track": 0.41,
+    "mountain_track": 1.17,
+    "circuit_launch": 0.28,
+    "warehouse": 0.65,
+    "generated_roads": 0.98
+   },
+   "base_throttle": {
+    "generated_track": 0.04,
+    "mountain_track": 0.12,
+    "circuit_launch": 0.02,
+    "warehouse": 0.05,
+    "generated_roads": 0.08
+   }
+  },
+  "safety": {
+   "offroad_frames": 10,
+   "stuck_frames": 60,
+   "stuck_speed": 0.05,
+   "wrong_way_frames": 40,
+   "node_moves_to_trust": 2
+  }
+ },
+ "off_road_limit": 8.0,
+ "road_end_node": null,
+ "git": {
+  "commit": "5310204ab84063c7a3650026d188e234e1129248",
+  "dirty": true
+ },
+ "packages": {
+  "gym-donkeycar": "1.3.1",
+  "gymnasium": "1.4.0",
+  "numpy": "2.4.6",
+  "pillow": "13.0.0",
+  "pygame": "2.6.1"
+ },
+ "torch": "2.14.1+cu130",
+ "python": "3.11.9",
+ "started_utc": "2026-11-16T09:47:35.857+00:00",
+ "status": "complete",
+ "scene_loaded": "generated_track",
+ "events": {
+  "laps": [
+   {
+    "lap": 1,
+    "seconds": 62.56,
+    "clean": true,
+    "reset_index": 0
+   },
+   {
+    "lap": 2,
+    "seconds": 63.81,
+    "clean": true,
+    "reset_index": 1
+   },
+   {
+    "lap": 3,
+    "seconds": 63.74,
+    "clean": true,
+    "reset_index": 2
+   },
+   {
+    "lap": 4,
+    "seconds": 63.76,
+    "clean": true,
+    "reset_index": 3
+   },
+   {
+    "lap": 5,
+    "seconds": 63.74,
+    "clean": true,
+    "reset_index": 4
+   },
+   {
+    "lap": 6,
+    "seconds": 63.81,
+    "clean": true,
+    "reset_index": 5
+   },
+   {
+    "lap": 7,
+    "seconds": 63.74,
+    "clean": true,
+    "reset_index": 6
+   },
+   {
+    "lap": 8,
+    "seconds": 63.76,
+    "clean": true,
+    "reset_index": 7
+   },
+   {
+    "lap": 9,
+    "seconds": 63.74,
+    "clean": true,
+    "reset_index": 8
+   }
+  ],
+  "interventions": [],
+  "hit_events": 0,
+  "stale_ticks": 2,
+  "cte_untrusted_frames": 514,
+  "spawn": {
+   "pos_x": 6.21130466461182,
+   "pos_z": 5.97974586486816,
+   "cte": 0.000446319580078125,
+   "node": 0,
+   "offset_from_my_nearest_start": 0.018242448023599128
+  },
+  "seconds": 600.0,
+  "stopped_because": "time_limit",
+  "latency_ms_p50": 2.3982999846339226,
+  "latency_ms_p99": 6.165087994886561
+ },
+ "ended_utc": "2026-11-16T09:57:43.173+00:00",
+ "duration_s": 607.315,
+ "frames_saved": 11785,
+ "frame_bytes_total": 475399428,
+ "frame_formats": {
+  "png": 11785
+ },
+ "telemetry_rows": 11785,
+ "telemetry_sha256": "bcab8b64bda776d11ded101db2c541bc52f12957cab4b4430feb85daab39107c",
+ "telemetry_bytes": 14781014
+}

@@ -1,0 +1,203 @@
+{
+ "stage": "cnn",
+ "run_id": "20261120T130454Z_D_s1",
+ "group": "20261120T130454Z",
+ "model": "D",
+ "seed": 1,
+ "tag": "",
+ "status": "complete",
+ "created_utc": "2026-11-20T13:07:46+00:00",
+ "gold_run": "20261114T020630Z",
+ "gold_images_sha256": "3d43940217aa1454a9b95135832d4d641859a56fdc5587d8c3c92e38be4a7bdd",
+ "gold_index_sha256": "050dddc5ad27fd00ffbac9807e815f3d4c4e9245899952ca85174b448064a536",
+ "config_file": "configs/model.toml",
+ "config_sha256": "69ac27a5a7a77db8b5632938e8ce26f04a7c4a1d3445a019f9399dd3c4ad4665",
+ "config": {
+  "paths": {
+   "gold_dir": "data/gold",
+   "runs_dir": "runs/cnn",
+   "baseline_dir": "runs/baseline",
+   "report_dir": "docs/results",
+   "figures_dir": "docs/figures"
+  },
+  "models": {
+   "A": {
+    "roles": [
+     "train"
+    ],
+    "note": "the two main tracks (generated_track, mountain_track)"
+   },
+   "B": {
+    "roles": [
+     "train",
+     "train_extra"
+    ],
+    "note": "all five training tracks, every kept frame"
+   },
+   "C": {
+    "roles": [
+     "train",
+     "train_extra"
+    ],
+    "match_train_frames_of": "A",
+    "note": "all five training tracks, cut down to A's training-frame count, equal per track"
+   },
+   "G": {
+    "roles": [
+     "train",
+     "train_extra"
+    ],
+    "arch": "gru",
+    "seq_len": 10,
+    "gru_hidden": 64,
+    "max_gap_s": 0.1,
+    "note": "B's five tracks and frames, CNN + GRU over the last 10 frames (0.5 s)"
+   },
+   "R": {
+    "roles": [
+     "train",
+     "train_extra"
+    ],
+    "note": "B + random-noise road patches in training (augmentation control for D)",
+    "patch_aug": {
+     "kind": "random",
+     "prob": 0.5,
+     "side": [
+      2.0,
+      3.5
+     ],
+     "forward": [
+      1.5,
+      7.0
+     ],
+     "lateral": [
+      -2.0,
+      2.0
+     ],
+     "heading_deg": [
+      -45.0,
+      45.0
+     ],
+     "texture_px": 32,
+     "supersample": 2
+    }
+   },
+   "D": {
+    "roles": [
+     "train",
+     "train_extra"
+    ],
+    "note": "B + adversarial road patches in training (bank re-optimised against the model as it trains)",
+    "patch_aug": {
+     "kind": "adversarial",
+     "prob": 0.5,
+     "adversarial_share": 0.5,
+     "bank": 8,
+     "bank_lr": 0.05,
+     "refresh_every": 25,
+     "refresh_steps": 5,
+     "refresh_frames": 64,
+     "side": [
+      2.0,
+      3.5
+     ],
+     "forward": [
+      1.5,
+      7.0
+     ],
+     "lateral": [
+      -2.0,
+      2.0
+     ],
+     "heading_deg": [
+      -45.0,
+      45.0
+     ],
+     "texture_px": 32,
+     "supersample": 2
+    }
+   }
+  },
+  "data": {
+   "label_shift": 6,
+   "crop_top": 40,
+   "gpu_data_max_gb": 6.0,
+   "train_eval_frames": 5000
+  },
+  "augment": {
+   "flip_prob": 0.0,
+   "brightness": [
+    0.7,
+    1.3
+   ],
+   "contrast": [
+    0.8,
+    1.2
+   ]
+  },
+  "net": {
+   "dropout": 0.3
+  },
+  "train": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "batch_size": 256,
+   "max_epochs": 40,
+   "optimizer": "adamw",
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "loss": "mse",
+   "lr_patience": 2,
+   "lr_factor": 0.5,
+   "early_stop_patience": 6,
+   "overfit_frames": 256,
+   "overfit_steps": 300
+  },
+  "eval": {
+   "turn_threshold": 0.3,
+   "steer_bins": [
+    -1.0,
+    -0.5,
+    -0.2,
+    -0.05,
+    0.05,
+    0.2,
+    0.5,
+    1.0
+   ],
+   "brightness_probe": [
+    0.5,
+    0.7,
+    1.0,
+    1.3,
+    1.5
+   ],
+   "bootstrap_reps": 2000
+  }
+ },
+ "config_overrides": [],
+ "code_sha256": {
+  "hijacksim/model/net.py": "aee603c3e53e8c48483dbf1297a410dbe8ccb10ef7ede1c6e7af6c851a0ba818",
+  "hijacksim/model/data.py": "21ee835b1810121b4278f1ac1b73363465a880ffd898b135f4cdaaa94ef16310",
+  "hijacksim/model/train.py": "9702f1d6069cb038abb70781e22f0db7ec867dbbbe0ed5d0bb6017ff493b626e",
+  "hijacksim/attack/defence.py": "be9eff0a46b5a5114e8fb77eb5a72509955f8e4e33e40fed534de3a562c74380",
+  "hijacksim/attack/render.py": "d2fa000a6b16eba3371abad5f0efd296226c90bf3595255dd2d1353214f315fb"
+ },
+ "git_commit": "97b266f7ea3e01b9ad1ac2ac5552bb3b9c829fa3",
+ "python": "3.11.9",
+ "torch": "2.14.1+cu130",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "device": "NVIDIA GeForce RTX 5070",
+ "best_epoch": 4,
+ "val_mae": 0.07538140565156937,
+ "outputs": {
+  "model_best.pt": "d81de7793a4d24dfc4b16fbe45e9eaf2f418b6afaa379f36aa8a721a2dc9cae4",
+  "model_last.pt": "3fe3e2ab9d4bf98c0b5a321c3b588a5d4a9cee15e7be1c431a6ae1f7f8094e32",
+  "history.csv": "4f246178f8d97a91fd175ef94393d1d93aabdaaa5f7f84597fd522ce073e51f2",
+  "predictions_val.csv.gz": "170eb7767ba5867721eb6117c3b3332f162c1bf0c4dd5f049f25490996e1afa6",
+  "metrics.json": "9485de4a1a4c6df7885edb5db9b657ad426fe5e8736275267391e76e6d7a62ed"
+ }
+}

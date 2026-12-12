@@ -1,0 +1,32 @@
+{
+ "schema": "repairbench.incident/1",
+ "incident_id": "fixture.toy-rover.left-bend",
+ "provenance": "fixture",
+ "summary": "FIXTURE (synthetic, redistributable): a toy rover left its lane at one bend in one launch. Every number below is made up to exercise the file formats; it is not a result.",
+ "evidence_source": "synthetic fixture",
+ "system": {"robot": "toy rover (synthetic)", "policy": "toy-policy-1", "weights_sha256": "0000000000000000000000000000000000000000000000000000000000000000"},
+ "mission": {"route": "toy loop A", "unit": "one launch = one fresh scene"},
+ "failure_rule": {"off_road": "lateral offset beyond the lane edge for 0.5 s"},
+ "observations": [
+  {"name": "failure_events", "value": {"launches": 1, "attempts": 5, "attempts_reaching_segment": 5, "attempts_flagged_off_road_in_segment": 5, "independence": "one launch: repeated events"}},
+  {"name": "harness_check", "value": {"passed": true, "what": "start pose", "detail": "start within tolerance"}},
+  {"name": "failure_check", "value": {"confirmed": true, "method": "independent position check", "threshold_validated": false}}
+ ],
+ "context": [],
+ "excluded_evidence": [],
+ "action_menu": [
+  {"action": "keep_current", "description": "Leave the policy as it is.", "costs": {}, "needs_operator": false},
+  {"action": "fix_evaluator", "description": "Correct the failure detector.", "costs": {"operator_minutes": 15}, "needs_operator": true},
+  {"action": "recurrence_check", "description": "Unchanged policy, first attempt in each of 8 fresh launches.", "costs": {"sim_launches": 12, "sim_minutes": 15}, "needs_operator": false},
+  {"action": "paired_comparator_check", "description": "Existing policy and this one in the same fresh launches.", "costs": {"sim_launches": 8, "sim_minutes": 30}, "needs_operator": false},
+  {"action": "retrain_recipe", "description": "Fine-tune with a recipe change on existing data.", "costs": {"gpu_minutes": 10, "operator_minutes": 10}, "needs_operator": false},
+  {"action": "ordinary_recording", "description": "Record 30 operator-minutes of ordinary laps, then fine-tune.", "costs": {"operator_minutes": 45, "gpu_minutes": 10}, "needs_operator": true},
+  {"action": "targeted_demos", "description": "Record 30 operator-minutes at the bend, then fine-tune.", "costs": {"operator_minutes": 45, "gpu_minutes": 10}, "needs_operator": true},
+  {"action": "abstain", "description": "Insufficient evidence; change nothing irreversible.", "costs": {}, "needs_operator": false}
+ ],
+ "budget": {"operator_minutes": 45, "gpu_minutes": 30, "sim_launches": 20, "sim_minutes": 45},
+ "explanations": [
+  {"id": "E1", "text": "The policy is weak at this bend in most scenes.", "suggests": "retrain_recipe"},
+  {"id": "E2", "text": "That one scene was unusual.", "suggests": "keep_current"}
+ ]
+}

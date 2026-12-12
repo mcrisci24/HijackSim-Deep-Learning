@@ -1,0 +1,88 @@
+# Settings for the Silver cleaning step (hijacksim/silver/build.py).
+# Silver never copies or edits Bronze. It writes one table row per Bronze frame with
+# flags, a keep/drop decision and the reasons, plus a manifest and a quality report.
+
+[paths]
+bronze_dir = "data/bronze"
+silver_dir = "data/silver"
+report_dir = "docs/data_quality"
+figures_dir = "docs/figures"
+
+[rules]
+# Below this speed the car is parked or creeping off the line; the steering
+# label means nothing there, so I drop it.
+min_speed = 0.1
+# After a collision or a reset (B button) the next second is the car recovering
+# or sitting on the start line, not normal driving. 20 frames = 1 s at 20 Hz.
+after_hit_frames = 20
+after_reset_frames = 20
+# The sim sends about 20 frames/s (0.05 s apart). A gap over 0.1 s inside one
+# recording segment means at least one frame went missing. I flag it, I don't drop.
+max_frame_gap_s = 0.1
+# Every Bronze frame must be this size (width, height).
+image_size = [160, 120]
+
+# Each track's node count, from the track survey (2026-11-11). Session 1 predates the
+# scene_loaded field, so I confirm every session's track by this fingerprint too.
+[track_total_nodes]
+generated_track = 108
+generated_roads = 1000
+mountain_track = 250
+warren = 297
+mini_monaco = 304
+circuit_launch = 139
+roboracingleague = 147
+sparkfun_avc = 502
+waveshare = 24
+warehouse = 173
+
+# Scene name the sim reports when it differs from the track id (seen in record.log 2026-11-13).
+[scene_names]
+generated_roads = "generated_road"
+
+# Off-road limits on |cte|, per track. PROVISIONAL: no session has an off-road
+# moment yet, so none of these has been seen to fire. Basis:
+# - generated_track: the sim's own default (8).
+# - mountain_track: frames at cte 8.9 are still on the road (checked by eye on
+#   2026-11-12), so 8 would wrongly drop good driving; 10 until calibrated.
+[off_road_abs_cte]
+default = 8.0
+generated_track = 8.0
+mountain_track = 10.0
+# circuit_launch: normal right-lane driving reads cte 3-5, and frames at 15-22.8 on the wide
+# sweeping corner (nodes ~60-75) are still on the course next to the barrier (checked by eye
+# 2026-11-13), so the reference line isn't the lane centre here. 25 until calibrated.
+circuit_launch = 25.0
+# warehouse: cte stays inside -1.43..1.85 over 21 laps, and the frames at both extremes are
+# still in the lane (checked by eye 2026-11-13), with the white edge line close at +1.85. So 8
+# could never fire here; 3 until I see a real off-road moment.
+warehouse = 3.0
+# generated_roads: outside the stuck stretch below, cte stays inside -1.48..1.94 over 5 runs;
+# at +1.94 (frame 23363) the car is on the right edge line, still on the road (checked by eye
+# 2026-11-13). 3 until I see a real off-road moment.
+generated_roads = 3.0
+
+# generated_roads is one road that ends at node 999, not a loop. From node ~996 the end of the
+# road is in view and the driver brakes, and by 998 it fills the frame (checked by eye on
+# session 20261113T221056Z, 2026-11-13). Frames at or past this node are dropped.
+[road_end_node]
+generated_roads = 996
+
+# Stretches where the sim's track progress (activeNode) was stuck, so cte is measured from
+# the wrong node. Matched by session and frame_idx range (inclusive). Frames are kept and
+# flagged; only the off-road rule is skipped.
+[[cte_faults]]
+session = "20261114T012601Z"
+track = "generated_roads"
+frame_min = 0
+frame_max = 953
+reason = "first session after the sim was restarted: activeNode sat at 148 from the start of recording until frame 954 while the car drove the first stretch of road, so cte read -23.9 to +61.1. Frames 0, 128, 560, 900 and 950 all show the car in its lane (checked by eye 2026-11-13). From frame 954 on, nodes count up normally and cte stays inside -1.48..1.94."
+
+# Stretches where something in the scene made the driving not lane-keeping.
+# Matched by session and activeNode range (inclusive). Frames inside are dropped.
+[[obstacle_zones]]
+session = "20261112T235846Z"
+track = "generated_track"
+node_min = 77
+node_max = 87
+reason = "loose cone in the right lane (not there in session 20261112T002616Z); the driver swerved round it every lap and pushed it; sim 'hit' never reported it. Cone visible in lane from node ~78, car back in lane by ~87 (checked by eye)."

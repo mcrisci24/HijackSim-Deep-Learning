@@ -1,0 +1,38 @@
+# I keep raw frames, image arrays and bulky run outputs out of git (see "Data and large artifacts" in README.md).
+# What is in this folder is what I want versioned: code, configs, tests, manifests, small result tables,
+# the selected checkpoints, the report and the presentation.
+
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.idea/
+
+# Recorded and processed data: frames and image arrays stay external; manifests and small tables are versioned
+data/bronze/**/frames/
+data/bronze/**/*.png
+data/bronze/**/*.jsonl
+data/gold/**/*.npy
+data/bronze_smoke/
+data/.cache/
+
+# Simulator binaries and the downloaded zip (download link and sha256 in README.md)
+sim/
+
+# Bulky run outputs written by new runs (telemetry, camera frames, logs, non-selected weights)
+runs/**/telemetry.jsonl
+runs/**/frames/
+runs/**/*.log
+runs/**/model_last.pt
+runs/**/*.npz
+runs/*_superseded/
+runs/logs/
+
+# Presentation videos rendered from the data
+media/
+
+# Microsoft Office lock files
+~$*

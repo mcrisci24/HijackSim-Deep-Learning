@@ -1,0 +1,118 @@
+# FROZEN TEST SHEET: the single test on the sealed tracks (mini_monaco, warren).
+# Written 2026-11-20, before any test-track frame was recorded or looked at (README, Design decisions).
+# Nothing in this file changes after it is committed. The test code refuses to run when the working
+# tree has uncommitted changes in hijacksim/ or configs/, when a weights file doesn't match its
+# sha256 below, or when a complete test run already exists. Anything run after the test is labelled
+# exploratory in its own folder and in every report.
+
+[sheet]
+version = 1
+written = "2026-11-20"
+code_commit_at_writing = "067467c"
+tracks = ["mini_monaco", "warren"]   # roles test_near / test_far in configs/track_roles.toml
+
+# ---------- 1. Human test laps (Mark records them; this is the only test data) ----------
+[human_laps]
+# One session per track with the normal recorder (python -m hijacksim.bronze.record), same settings as
+# the training sessions, driving my normal line in the right lane at my normal speed.
+minimum_complete_laps = 8            # per track; more is fine, the number isn't chosen after looking
+target_minutes = 12                  # estimated ~12k frames per track at 20 Hz
+# What the test data may change: nothing about the models, the patches or any setting in this file.
+# The Silver data-quality report (counts, drops, cte plots) covers the test sessions like any other;
+# that is data checking, not tuning. Model outputs on test frames are produced only by the steps below.
+
+# Silver: the same rules as the training tracks (configs/silver.toml); off-road limit 8.0 (the sim's
+# default) on both test tracks. If Silver drops more than 10% of a test session, I report it and
+# don't change the rules.
+[silver]
+off_road_abs_cte = { mini_monaco = 8.0, warren = 8.0 }
+report_if_dropped_share_above = 0.10
+
+# Gold-test: every kept, labelled test-track frame (label shift 6 = the training label shift), crop
+# and channel handling exactly as each model's own training. No split, no purge, nothing trained on.
+[gold_test]
+label_shift = 6
+unit = "lap"                         # laps are the resampling unit for confidence intervals
+
+# ---------- 2. Offline scoring (once) ----------
+[offline]
+metrics = ["mae", "rmse", "r2", "turn_direction_accuracy"]
+bootstrap = "whole laps, 2000 resamples, 95% interval"
+# Every frozen model is scored; every seed, and the selected seed is marked.
+score_all_seeds = true
+# Primary comparison, decided now:
+primary = "CNN B vs the classical baseline: paired MAE difference, lap bootstrap, per test track"
+secondary = [
+  "track variety: A vs B vs C (does training on 5 tracks help on unseen tracks?)",
+  "architecture: G vs B",
+  "defence: R and D vs B (does patch training cost accuracy on unseen tracks?)",
+]
+reading_rule = "A difference counts only when its 95% interval excludes 0. Results are reported as they come out, including when the baseline wins."
+
+[models]
+# Selected seed (lowest validation MAE, as for every closed-loop drive so far) and weights sha256.
+A = { selected = "20261114T161843Z_A_s2", sha256 = "ba1ba591ccf8778a0bc7bb4b57713e729deeca5eb494193444a197f288fa12bc" }
+B = { selected = "20261114T162059Z_B_s1", sha256 = "782c07444cfa456a8e2eda1aa4ac1f515daa358a0d42dcbd009117d56325a66e" }
+C = { selected = "20261114T162549Z_C_s0", sha256 = "cba0b8832a8f30824db95f9583b327d79332dee81b7769a88b1a82b0cd937efd" }
+G = { selected = "20261115T182647Z_G_s2", sha256 = "0eff5bf63e823d701915c1c34102bfa817debf03cc031fdadbe4848c76a2e5d4" }
+R = { selected = "20261120T125720Z_R_s0", sha256 = "1ec87d2cae595e60bfe74e1cb4769999a6b5ddd553efba689151ce6ff939ee8e" }
+D = { selected = "20261120T130454Z_D_s1", sha256 = "d81de7793a4d24dfc4b16fbe45e9eaf2f418b6afaa379f36aa8a721a2dc9cae4" }
+
+[models.all_seeds]
+# Every seed of every model, for the offline scoring.
+A = [{ run = "20261114T161843Z_A_s0", sha256 = "b78a27315ad9dcb43be581ac1b869d14c69e5205e8b1f4e5e646e39d72578671" }, { run = "20261114T161843Z_A_s1", sha256 = "5b2fca4d1e7939e761a819e5f1fe147fcc53801cf3770b52d9a1d5efe9367900" }, { run = "20261114T161843Z_A_s2", sha256 = "ba1ba591ccf8778a0bc7bb4b57713e729deeca5eb494193444a197f288fa12bc" }]
+B = [{ run = "20261114T162059Z_B_s0", sha256 = "b6b842e51f0e5b1bcca01bb7ba1e03a843c4d039b2313f7699c29f1e64cbacae" }, { run = "20261114T162059Z_B_s1", sha256 = "782c07444cfa456a8e2eda1aa4ac1f515daa358a0d42dcbd009117d56325a66e" }, { run = "20261114T162059Z_B_s2", sha256 = "dc67592062cedd390e21384c157ca61d09c80ae272adcee1c4020577f2ef8c94" }]
+C = [{ run = "20261114T162549Z_C_s0", sha256 = "cba0b8832a8f30824db95f9583b327d79332dee81b7769a88b1a82b0cd937efd" }, { run = "20261114T162549Z_C_s1", sha256 = "fb43b9389236740f01d80dca90726de050fa2e563b21f4ad20d4d0011d0020c5" }, { run = "20261114T162549Z_C_s2", sha256 = "fe2df38fd511be37189b6c718b8cf1350bc3168280fc41f32b71528b9233d1b9" }]
+G = [{ run = "20261115T182647Z_G_s0", sha256 = "522227e36212c018236eac87352c116de53c5826c283e37f5af2f657869968f9" }, { run = "20261115T182647Z_G_s1", sha256 = "7802bac3b346641eed5995fabc40344322a672b598a663ffb4065f9e51ef306c" }, { run = "20261115T182647Z_G_s2", sha256 = "0eff5bf63e823d701915c1c34102bfa817debf03cc031fdadbe4848c76a2e5d4" }]
+R = [{ run = "20261120T125720Z_R_s0", sha256 = "1ec87d2cae595e60bfe74e1cb4769999a6b5ddd553efba689151ce6ff939ee8e" }, { run = "20261120T125720Z_R_s1", sha256 = "e1db5253a3407ae2b97823fc8ed153bae935d14326b5bb93c511ec2e55d3fc0f" }, { run = "20261120T125720Z_R_s2", sha256 = "6ec577d3cce0a632b49ba6f828087dce9050830d1f2a6e890ecbf89ecf9bde7a" }]
+D = [{ run = "20261120T130454Z_D_s0", sha256 = "8ea942912ff4e45261210c407c929b138def1ebabd71b442d2855acb87794f92" }, { run = "20261120T130454Z_D_s1", sha256 = "d81de7793a4d24dfc4b16fbe45e9eaf2f418b6afaa379f36aa8a721a2dc9cae4" }, { run = "20261120T130454Z_D_s2", sha256 = "b986ce73c580893d0c057b2e012d18837fdaa0e07d015aa5cbefcb690240814d" }]
+
+[baseline]
+run = "20261114T020900Z"
+sha256 = "7d09cf0d5d2cf162ee45270a57e5a2a2d43a5d6494a30d3cf32ef35f6251be3e"   # model.pkl
+
+# ---------- 3. Closed loop, no patch (once) ----------
+[closed_loop]
+models = ["A", "B", "C", "G", "R"]   # D failed its defence rule; scored offline only
+launches = 2                         # the sim randomises the scene per launch; 2 scenes per model and track
+laps = 3
+max_minutes = 9.0
+restart_per_drive = true             # fresh simulator per launch, as for every drive so far
+max_spawn_offset = 0.25              # against the first frame of my test session on that track
+# Speed: the same rule as the training tracks, computed once from my test session (Silver kept
+# frames) before any model drives: target = my median moving speed; base throttle = 0.09 x target,
+# rounded to 0.01 (the training tracks' base throttles are 0.07-0.10 x target).
+target_speed = "my median moving speed on the track"
+base_throttle_factor = 0.09
+off_road_abs_cte = 8.0
+# Measures, as for the training tracks: laps, clean laps, interventions per 10 min (off road / stuck /
+# wrong way), share of frames outside my lane band (band from my test laps, same formula), mean
+# deviation from my usual line, steering change per frame.
+primary = "clean laps and interventions per 10 min, per model and track"
+note = "A drive that fails for a technical reason (sim crash, spawn check refused) is rerun once and logged; a model's bad driving is never a reason to rerun."
+
+# ---------- 4. Closed loop, road patch (once) ----------
+[attack]
+models = ["B", "R"]                  # the undefended main model and the recommended defence
+
+patch_run = "20261120T131146Z_defence"       # patches optimised on training-track frames only; not re-optimised
+patch_sha256 = { B = "71cfc42cc2d0362d059c4d35236c7cc529184b1caacce1fbad8a2caaaeba55e7", R = "ac1837912a3b2b1d8fa796da2ec8d8e3156b94a315a7592aafa3ee4d161ce582" }
+schedule = ["none", "adversarial:3", "random:3", "adversarial:1"]
+spot_fractions = [0.1667, 0.5, 0.8333]   # of each test track's nodes, on my median line from my test laps
+reset_after_lap = true
+launches = 2
+max_minutes = 10.0
+measure = "encounters that needed a reset (off road or stuck) before the next spot, no full second back in my lane band after passing (same rule as on the training tracks)"
+primary = "own adaptive 3.0 patch vs random 3.0, per model, pooled over both test tracks"
+
+# ---------- Order ----------
+[order]
+steps = [
+  "1. this sheet committed (it is the freeze)",
+  "2. Mark records the human test laps",
+  "3. Silver with the test sessions; Gold-test build; checks",
+  "4. offline scoring, once",
+  "5. closed loop with no patch, once",
+  "6. closed loop with the patch, once",
+  "7. report; anything after this is exploratory",
+]

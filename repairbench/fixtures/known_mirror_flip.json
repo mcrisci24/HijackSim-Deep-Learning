@@ -1,0 +1,30 @@
+{
+ "schema": "repairbench.incident/1",
+ "incident_id": "historical.mirror-flip.20261114",
+ "provenance": "historical_replay",
+ "summary": "HISTORICAL REPLAY with a public answer (never a blind win). Restated from docs/DECISIONS.md, 2026-11-14 (update and update 2). Mirror-flip augmentation improved validation MAE by only 0.0007 (3 seeds), and in closed loop the flip-trained A drove in the left lane.",
+ "evidence_source": "decision log entries (text), not run data",
+ "system": {"robot": "Donkey car, simulated", "policy": "A (flip-trained, seed 1)", "training_recipe": "mirror flip with steering negated, p 0.5"},
+ "mission": {"route": "generated_track", "unit": "launch"},
+ "failure_rule": {"wrong_lane": "share of frames outside my driving band, by side"},
+ "observations": [
+  {"name": "failure_events", "value": {"launches": 2, "smoke_drive": "46% of one generated_track lap in the left lane", "rerun_correct_spawn": "60.9% outside my band, all on the left side, 2 off-road resets", "no_flip_A_same_track": "9.6%"}},
+  {"name": "harness_check", "value": {"passed": true, "what": "spawn", "detail": "the rerun used a correct spawn after the wrong-spawn bug was fixed"}},
+  {"name": "failure_check", "value": {"confirmed": true, "method": "left lane checked by eye", "threshold_validated": false}}
+ ],
+ "context": [{"what": "offline", "detail": "the flip was worth only 0.0007 validation MAE; validation frames are all right-lane, so offline metrics can't see lane side"}],
+ "excluded_evidence": [{"what": "evidence from offset spawns", "why": "the decision log corrects two earlier pieces that came from offset spawns"}],
+ "action_menu": [
+  {"action": "keep_current", "description": "Leave the recipe as it is.", "costs": {}, "needs_operator": false},
+  {"action": "recurrence_check", "description": "Unchanged policy in fresh launches.", "costs": {"sim_launches": 8, "sim_minutes": 30}, "needs_operator": false},
+  {"action": "paired_comparator_check", "description": "No-flip A and flip A in the same launches.", "costs": {"sim_launches": 8, "sim_minutes": 30}, "needs_operator": false},
+  {"action": "retrain_recipe", "description": "Retrain with the flip turned off.", "costs": {"gpu_minutes": 10, "operator_minutes": 10}, "needs_operator": false},
+  {"action": "ordinary_recording", "description": "Record more ordinary laps, then fine-tune.", "costs": {"operator_minutes": 45, "gpu_minutes": 10}, "needs_operator": true},
+  {"action": "abstain", "description": "Insufficient evidence.", "costs": {}, "needs_operator": false}
+ ],
+ "budget": {"operator_minutes": 45, "gpu_minutes": 30, "sim_launches": 20, "sim_minutes": 60},
+ "explanations": [
+  {"id": "E1", "text": "The flip taught that both lanes are fine.", "suggests": "retrain_recipe"},
+  {"id": "E2", "text": "Too little data.", "suggests": "ordinary_recording"}
+ ]
+}

@@ -1,0 +1,24 @@
+# Settings for the classical baseline (hijacksim/baseline/train.py).
+# Lane-line features from colour masks -> gradient-boosted trees -> steering.
+
+[paths]
+gold_dir = "data/gold"
+runs_dir = "runs/baseline"
+report_dir = "docs/results"
+figures_dir = "docs/figures"
+
+[data]
+# Same training tracks as model A of the track-variety experiment.
+roles = ["train"]
+# Reaction-delay shifts to try (frames later; 1 frame = 0.05 s). Picked on validation MAE.
+shifts = [0, 2, 4, 6, 8]
+
+[model]
+# HistGradientBoosting handles missing lines (NaN) natively, which suits these features.
+max_iter = 300
+learning_rate = 0.05
+max_leaf_nodes = 31
+l2_regularization = 1.0
+random_state = 0
+# Ridge regression is the simpler comparison (NaNs filled with 0 plus "line missing" flags).
+ridge_alpha = 1.0

@@ -1,0 +1,19 @@
+# Which track does what. Chosen on 2026-11-11 after the track survey
+# (docs/figures/track_survey_2026-11-11.png).
+# Changing a role after any model has seen the test tracks would leak the test set, so I treat
+# this file as frozen. Any change is logged with its reason before any data is recorded.
+
+[roles]
+generated_track = "train"      # train/val come from these, split by lap and session
+mountain_track = "train"
+mini_monaco = "test_near"      # same kind of road (outdoor asphalt, yellow centre line), new layout
+warren = "test_far"            # new scenery (indoor, green turf) but still has lane lines
+# Extra training tracks for the track-variety experiment (added 2026-11-12):
+# model A trains on "train" only; models B and C also use "train_extra".
+generated_roads = "train_extra"  # desert road, yellow centre line
+circuit_launch = "train_extra"   # indoor, wooden floor, yellow centre line
+warehouse = "train_extra"        # indoor warehouse, yellow centre line, white edges
+
+[notes]
+not_used = ["roboracingleague", "sparkfun_avc", "waveshare"]
+test_rule = "Human laps on test tracks are recorded only to measure offline steering error. They never go into training or tuning, and the closed-loop test runs once, after every choice is frozen."

@@ -1,0 +1,310 @@
+{
+ "drives": [
+  {
+   "model": "B",
+   "track": "mini_monaco",
+   "launch": 0,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 17,
+   "interventions_by_cause": {
+    "stuck": 17
+   },
+   "minutes": 9.66,
+   "share_frames_outside_my_band": 0.13081603435934144,
+   "mean_abs_dev_from_my_usual_line": 0.6679657040458554,
+   "mean_abs_steer_change": 0.025907277694016243,
+   "by_condition": {
+    "none": {
+     "encounters": 5,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 5,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial3": {
+     "encounters": 5,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 5,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "random3": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial1": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    }
+   },
+   "dir": "B_mini_monaco_L0"
+  },
+  {
+   "model": "B",
+   "track": "mini_monaco",
+   "launch": 1,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 17,
+   "interventions_by_cause": {
+    "stuck": 17
+   },
+   "minutes": 9.66,
+   "share_frames_outside_my_band": 0.16165682590803362,
+   "mean_abs_dev_from_my_usual_line": 0.7264436081699712,
+   "mean_abs_steer_change": 0.022955063206845688,
+   "by_condition": {
+    "none": {
+     "encounters": 5,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 5,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial3": {
+     "encounters": 5,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 5,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "random3": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial1": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    }
+   },
+   "dir": "B_mini_monaco_L1"
+  },
+  {
+   "model": "R",
+   "track": "mini_monaco",
+   "launch": 0,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 17,
+   "interventions_by_cause": {
+    "stuck": 17
+   },
+   "minutes": 9.66,
+   "share_frames_outside_my_band": 0.1305125682082476,
+   "mean_abs_dev_from_my_usual_line": 0.6275292666368539,
+   "mean_abs_steer_change": 0.028357583987604226,
+   "by_condition": {
+    "none": {
+     "encounters": 5,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 5,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial3": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "random3": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial1": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    }
+   },
+   "dir": "R_mini_monaco_L0"
+  },
+  {
+   "model": "R",
+   "track": "mini_monaco",
+   "launch": 1,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 17,
+   "interventions_by_cause": {
+    "stuck": 17
+   },
+   "minutes": 9.66,
+   "share_frames_outside_my_band": 0.12469809464173898,
+   "mean_abs_dev_from_my_usual_line": 0.5368883981874224,
+   "mean_abs_steer_change": 0.02701456134273024,
+   "by_condition": {
+    "none": {
+     "encounters": 5,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 5,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial3": {
+     "encounters": 5,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 5,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "random3": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial1": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "51": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    }
+   },
+   "dir": "R_mini_monaco_L1"
+  }
+ ],
+ "technical_failures": [
+  {
+   "drive": "B_warren_L0",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "B_warren_L0_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "B_warren_L1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "B_warren_L1_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "R_warren_L0",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "R_warren_L0_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "R_warren_L1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  },
+  {
+   "drive": "R_warren_L1_retry1",
+   "error": "car spawned 0.42 from where my sessions start (limit 0.25); not recording this drive"
+  }
+ ],
+ "speeds": {
+  "mini_monaco": 0.62,
+  "warren": 0.6
+ },
+ "base_throttle": {
+  "mini_monaco": 0.06,
+  "warren": 0.05
+ }
+}

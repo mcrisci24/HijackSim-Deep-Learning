@@ -1,0 +1,1133 @@
+{
+ "what": "post hoc frame-level evaluation of rule_8 and height_roll on the sealed road-edge trial; detectors and labels unchanged; nothing tuned",
+ "data": "runs\\repairbench\\eval-roadedge-fresh",
+ "labels_sealed": {
+  "entry_sha256": "dd82123222849f7a20b0854ab073291257096a56b830a78fa0a3b40a8f12af59",
+  "index": 1,
+  "kind": "labels",
+  "name": "trial_labels_v3",
+  "prev_entry_sha256": "e2261bf918866c31b850dc819d61129977adf74085698d5488cfa9f6d334eed8",
+  "sealed_utc": "2026-11-28T03:08:38.093+00:00",
+  "sha256": "f7c57794040c098aac006ad61508b953f99692b0d2a414d65fba0e89a7740576"
+ },
+ "positive_class": "a tyre past the outer edge of a white edge stripe (sealed rule)",
+ "detector_state": "ON when the rule's condition has held for >= 10 consecutive frames in the same attempt",
+ "launches": {
+  "L01-20261127T204315Z": {
+   "frames_recorded": 3827,
+   "resets": 0,
+   "crossings": 1,
+   "rule_8_fires": 0,
+   "height_roll_fires": 0,
+   "scorable_frames_recorded": 398,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 3429,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 36,
+   "scorable_frames_drop_uncertain_returns": 362,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 3429,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 36
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  },
+  "L02-20261127T204705Z": {
+   "frames_recorded": 3673,
+   "resets": 0,
+   "crossings": 3,
+   "rule_8_fires": 0,
+   "height_roll_fires": 0,
+   "scorable_frames_recorded": 3673,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 172,
+   "scorable_frames_drop_uncertain_returns": 3501,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 172
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  },
+  "L03-20261127T205032Z": {
+   "frames_recorded": 3677,
+   "resets": 0,
+   "crossings": 0,
+   "rule_8_fires": 0,
+   "height_roll_fires": 0,
+   "scorable_frames_recorded": 0,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 3677,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 0,
+   "scorable_frames_drop_uncertain_returns": 0,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 3677,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  },
+  "L04-20261127T205414Z": {
+   "frames_recorded": 3687,
+   "resets": 0,
+   "crossings": 0,
+   "rule_8_fires": 0,
+   "height_roll_fires": 0,
+   "scorable_frames_recorded": 3687,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 0,
+   "scorable_frames_drop_uncertain_returns": 3687,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  },
+  "L05-20261127T205742Z": {
+   "frames_recorded": 3689,
+   "resets": 0,
+   "crossings": 0,
+   "rule_8_fires": 0,
+   "height_roll_fires": 0,
+   "scorable_frames_recorded": 3689,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 0,
+   "scorable_frames_drop_uncertain_returns": 3689,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  },
+  "L06-20261127T210110Z": {
+   "frames_recorded": 3616,
+   "resets": 0,
+   "crossings": 3,
+   "rule_8_fires": 0,
+   "height_roll_fires": 15,
+   "scorable_frames_recorded": 3616,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 269,
+   "scorable_frames_drop_uncertain_returns": 3347,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 269
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  },
+  "L07-20261127T210434Z": {
+   "frames_recorded": 3671,
+   "resets": 0,
+   "crossings": 3,
+   "rule_8_fires": 0,
+   "height_roll_fires": 6,
+   "scorable_frames_recorded": 3671,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 227,
+   "scorable_frames_drop_uncertain_returns": 3444,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 227
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  },
+  "L08-20261127T210802Z": {
+   "frames_recorded": 3856,
+   "resets": 6,
+   "crossings": 6,
+   "rule_8_fires": 6,
+   "height_roll_fires": 36,
+   "scorable_frames_recorded": 3622,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 234,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 482,
+   "scorable_frames_drop_uncertain_returns": 3622,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 234,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_drop_uncertain_returns": 482
+  },
+  "L09-20261127T211145Z": {
+   "frames_recorded": 3905,
+   "resets": 4,
+   "crossings": 11,
+   "rule_8_fires": 4,
+   "height_roll_fires": 4,
+   "scorable_frames_recorded": 3726,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 162,
+    "hidden wheels or uncertain start/end range": 17,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 443,
+   "scorable_frames_drop_uncertain_returns": 3413,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 162,
+    "hidden wheels or uncertain start/end range": 17,
+    "label depends on the return time": 313
+   },
+   "positive_frames_drop_uncertain_returns": 130
+  },
+  "L10-20261127T211529Z": {
+   "frames_recorded": 3658,
+   "resets": 0,
+   "crossings": 3,
+   "rule_8_fires": 0,
+   "height_roll_fires": 9,
+   "scorable_frames_recorded": 3658,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 275,
+   "scorable_frames_drop_uncertain_returns": 3383,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 275
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  },
+  "L11-20261127T211855Z": {
+   "frames_recorded": 3676,
+   "resets": 0,
+   "crossings": 3,
+   "rule_8_fires": 0,
+   "height_roll_fires": 0,
+   "scorable_frames_recorded": 3676,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 107,
+   "scorable_frames_drop_uncertain_returns": 3569,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 107
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  },
+  "L12-20261127T212223Z": {
+   "frames_recorded": 3710,
+   "resets": 0,
+   "crossings": 0,
+   "rule_8_fires": 0,
+   "height_roll_fires": 0,
+   "scorable_frames_recorded": 3710,
+   "excluded_recorded": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_recorded": 0,
+   "scorable_frames_drop_uncertain_returns": 3710,
+   "excluded_drop_uncertain_returns": {
+    "outside every segment core": 0,
+    "segment with no video (unclear)": 0,
+    "2 s after a reset": 0,
+    "hidden wheels or uncertain start/end range": 0,
+    "label depends on the return time": 0
+   },
+   "positive_frames_drop_uncertain_returns": 0
+  }
+ },
+ "checks": {
+  "fires_reproduced": true,
+  "event_level_matches_sealed_result": true,
+  "sealed_detected": {
+   "rule_8": 10,
+   "height_roll": 19
+  }
+ },
+ "recorded": {
+  "rule_8": {
+   "confusion": {
+    "TP": 10,
+    "FP": 0,
+    "TN": 35115,
+    "FN": 2001
+   },
+   "frames": 37126,
+   "positive_frames": 2011,
+   "negative_frames": 35115,
+   "rates": {
+    "precision": 1.0,
+    "recall": 0.005,
+    "specificity": 1.0,
+    "f1": 0.0099,
+    "accuracy": 0.9461
+   },
+   "launch_resampled_95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.0,
+     0.0091
+    ],
+    "specificity": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     0.0,
+     0.018
+    ],
+    "accuracy": [
+     0.915,
+     0.9732
+    ]
+   },
+   "launches_with_positive_frames": 8
+  },
+  "height_roll": {
+   "confusion": {
+    "TP": 625,
+    "FP": 0,
+    "TN": 35115,
+    "FN": 1386
+   },
+   "frames": 37126,
+   "positive_frames": 2011,
+   "negative_frames": 35115,
+   "rates": {
+    "precision": 1.0,
+    "recall": 0.3108,
+    "specificity": 1.0,
+    "f1": 0.4742,
+    "accuracy": 0.9627
+   },
+   "launch_resampled_95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.0867,
+     0.5357
+    ],
+    "specificity": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     0.1595,
+     0.6977
+    ],
+    "accuracy": [
+     0.9416,
+     0.9806
+    ]
+   },
+   "launches_with_positive_frames": 8
+  }
+ },
+ "drop_uncertain_returns": {
+  "rule_8": {
+   "confusion": {
+    "TP": 10,
+    "FP": 0,
+    "TN": 35115,
+    "FN": 602
+   },
+   "frames": 35727,
+   "positive_frames": 612,
+   "negative_frames": 35115,
+   "rates": {
+    "precision": 1.0,
+    "recall": 0.0163,
+    "specificity": 1.0,
+    "f1": 0.0322,
+    "accuracy": 0.9831
+   },
+   "launch_resampled_95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.0124,
+     0.0308
+    ],
+    "specificity": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     0.0246,
+     0.0597
+    ],
+    "accuracy": [
+     0.9519,
+     1.0
+    ]
+   },
+   "launches_with_positive_frames": 2
+  },
+  "height_roll": {
+   "confusion": {
+    "TP": 379,
+    "FP": 0,
+    "TN": 35115,
+    "FN": 233
+   },
+   "frames": 35727,
+   "positive_frames": 612,
+   "negative_frames": 35115,
+   "rates": {
+    "precision": 1.0,
+    "recall": 0.6193,
+    "specificity": 1.0,
+    "f1": 0.7649,
+    "accuracy": 0.9935
+   },
+   "launch_resampled_95": {
+    "precision": [
+     1.0,
+     1.0
+    ],
+    "recall": [
+     0.2385,
+     0.722
+    ],
+    "specificity": [
+     1.0,
+     1.0
+    ],
+    "f1": [
+     0.3851,
+     0.8386
+    ],
+    "accuracy": [
+     0.9838,
+     1.0
+    ]
+   },
+   "launches_with_positive_frames": 2
+  }
+ },
+ "latency": {
+  "rule_8": {
+   "crossings": 33,
+   "detected": 10,
+   "missed": 23,
+   "within_0p5_s": 0,
+   "median_all_crossings_s": "never (over half missed)",
+   "median_detected_s": 3.902,
+   "min_s": 1.629,
+   "max_s": 4.052,
+   "by_ending": {
+    "reset": {
+     "crossings": 10,
+     "detected": 10
+    },
+    "came back": {
+     "crossings": 23,
+     "detected": 0
+    }
+   },
+   "events": [
+    {
+     "segment": "G043",
+     "launch": "L01-20261127T204315Z",
+     "side": "left",
+     "onset_t": 1795812229.3668869,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G114",
+     "launch": "L02-20261127T204705Z",
+     "side": "right",
+     "onset_t": 1795812479.2486198,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G050",
+     "launch": "L02-20261127T204705Z",
+     "side": "right",
+     "onset_t": 1795812539.9486196,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G075",
+     "launch": "L02-20261127T204705Z",
+     "side": "right",
+     "onset_t": 1795812600.6486197,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G018",
+     "launch": "L06-20261127T210110Z",
+     "side": "right",
+     "onset_t": 1795813323.766575,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G041",
+     "launch": "L06-20261127T210110Z",
+     "side": "right",
+     "onset_t": 1795813383.5565753,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G096",
+     "launch": "L06-20261127T210110Z",
+     "side": "right",
+     "onset_t": 1795813443.3165753,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G025",
+     "launch": "L07-20261127T210434Z",
+     "side": "right",
+     "onset_t": 1795813528.191052,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G031",
+     "launch": "L07-20261127T210434Z",
+     "side": "right",
+     "onset_t": 1795813588.691052,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G087",
+     "launch": "L07-20261127T210434Z",
+     "side": "right",
+     "onset_t": 1795813649.441052,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G061",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813728.7846994,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 4.003
+    },
+    {
+     "segment": "G094",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813761.8382075,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 4.001
+    },
+    {
+     "segment": "G126",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813794.839397,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 4.052
+    },
+    {
+     "segment": "G015",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813828.0400655,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 3.903
+    },
+    {
+     "segment": "G036",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813860.9947214,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 4.002
+    },
+    {
+     "segment": "G048",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813894.1965787,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 3.901
+    },
+    {
+     "segment": "G103",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795813933.177839,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G001",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795813959.877839,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G001",
+     "launch": "L09-20261127T211145Z",
+     "side": "left",
+     "onset_t": 1795813963.627839,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.653
+    },
+    {
+     "segment": "G092",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795813975.3808553,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G086",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795814002.0308554,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G086",
+     "launch": "L09-20261127T211145Z",
+     "side": "left",
+     "onset_t": 1795814005.6808555,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.751
+    },
+    {
+     "segment": "G037",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795814043.9326396,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G037",
+     "launch": "L09-20261127T211145Z",
+     "side": "left",
+     "onset_t": 1795814047.8826394,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.703
+    },
+    {
+     "segment": "G076",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795814059.8348644,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G010",
+     "launch": "L09-20261127T211145Z",
+     "side": "left",
+     "onset_t": 1795814090.1098645,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.629
+    },
+    {
+     "segment": "G108",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795814101.886846,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G070",
+     "launch": "L10-20261127T211529Z",
+     "side": "right",
+     "onset_t": 1795814182.3662705,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G113",
+     "launch": "L10-20261127T211529Z",
+     "side": "right",
+     "onset_t": 1795814242.6162705,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G124",
+     "launch": "L10-20261127T211529Z",
+     "side": "right",
+     "onset_t": 1795814302.6162705,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G040",
+     "launch": "L11-20261127T211855Z",
+     "side": "right",
+     "onset_t": 1795814390.6581624,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G109",
+     "launch": "L11-20261127T211855Z",
+     "side": "right",
+     "onset_t": 1795814451.1581624,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G068",
+     "launch": "L11-20261127T211855Z",
+     "side": "right",
+     "onset_t": 1795814511.8581624,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    }
+   ]
+  },
+  "height_roll": {
+   "crossings": 33,
+   "detected": 19,
+   "missed": 14,
+   "within_0p5_s": 0,
+   "median_all_crossings_s": 1.912,
+   "median_detected_s": 1.363,
+   "min_s": 1.052,
+   "max_s": 2.4,
+   "by_ending": {
+    "reset": {
+     "crossings": 10,
+     "detected": 10
+    },
+    "came back": {
+     "crossings": 23,
+     "detected": 9
+    }
+   },
+   "events": [
+    {
+     "segment": "G043",
+     "launch": "L01-20261127T204315Z",
+     "side": "left",
+     "onset_t": 1795812229.3668869,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G114",
+     "launch": "L02-20261127T204705Z",
+     "side": "right",
+     "onset_t": 1795812479.2486198,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G050",
+     "launch": "L02-20261127T204705Z",
+     "side": "right",
+     "onset_t": 1795812539.9486196,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G075",
+     "launch": "L02-20261127T204705Z",
+     "side": "right",
+     "onset_t": 1795812600.6486197,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G018",
+     "launch": "L06-20261127T210110Z",
+     "side": "right",
+     "onset_t": 1795813323.766575,
+     "ended": "came back",
+     "detected": true,
+     "latency_s": 1.5
+    },
+    {
+     "segment": "G041",
+     "launch": "L06-20261127T210110Z",
+     "side": "right",
+     "onset_t": 1795813383.5565753,
+     "ended": "came back",
+     "detected": true,
+     "latency_s": 1.363
+    },
+    {
+     "segment": "G096",
+     "launch": "L06-20261127T210110Z",
+     "side": "right",
+     "onset_t": 1795813443.3165753,
+     "ended": "came back",
+     "detected": true,
+     "latency_s": 1.407
+    },
+    {
+     "segment": "G025",
+     "launch": "L07-20261127T210434Z",
+     "side": "right",
+     "onset_t": 1795813528.191052,
+     "ended": "came back",
+     "detected": true,
+     "latency_s": 1.653
+    },
+    {
+     "segment": "G031",
+     "launch": "L07-20261127T210434Z",
+     "side": "right",
+     "onset_t": 1795813588.691052,
+     "ended": "came back",
+     "detected": true,
+     "latency_s": 1.738
+    },
+    {
+     "segment": "G087",
+     "launch": "L07-20261127T210434Z",
+     "side": "right",
+     "onset_t": 1795813649.441052,
+     "ended": "came back",
+     "detected": true,
+     "latency_s": 1.593
+    },
+    {
+     "segment": "G061",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813728.7846994,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.153
+    },
+    {
+     "segment": "G094",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813761.8382075,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.152
+    },
+    {
+     "segment": "G126",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813794.839397,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.203
+    },
+    {
+     "segment": "G015",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813828.0400655,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.053
+    },
+    {
+     "segment": "G036",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813860.9947214,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.15
+    },
+    {
+     "segment": "G048",
+     "launch": "L08-20261127T210802Z",
+     "side": "right",
+     "onset_t": 1795813894.1965787,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.052
+    },
+    {
+     "segment": "G103",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795813933.177839,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G001",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795813959.877839,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G001",
+     "launch": "L09-20261127T211145Z",
+     "side": "left",
+     "onset_t": 1795813963.627839,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.305
+    },
+    {
+     "segment": "G092",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795813975.3808553,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G086",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795814002.0308554,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G086",
+     "launch": "L09-20261127T211145Z",
+     "side": "left",
+     "onset_t": 1795814005.6808555,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.401
+    },
+    {
+     "segment": "G037",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795814043.9326396,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G037",
+     "launch": "L09-20261127T211145Z",
+     "side": "left",
+     "onset_t": 1795814047.8826394,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.354
+    },
+    {
+     "segment": "G076",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795814059.8348644,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G010",
+     "launch": "L09-20261127T211145Z",
+     "side": "left",
+     "onset_t": 1795814090.1098645,
+     "ended": "reset",
+     "detected": true,
+     "latency_s": 1.328
+    },
+    {
+     "segment": "G108",
+     "launch": "L09-20261127T211145Z",
+     "side": "right",
+     "onset_t": 1795814101.886846,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G070",
+     "launch": "L10-20261127T211529Z",
+     "side": "right",
+     "onset_t": 1795814182.3662705,
+     "ended": "came back",
+     "detected": true,
+     "latency_s": 1.912
+    },
+    {
+     "segment": "G113",
+     "launch": "L10-20261127T211529Z",
+     "side": "right",
+     "onset_t": 1795814242.6162705,
+     "ended": "came back",
+     "detected": true,
+     "latency_s": 1.997
+    },
+    {
+     "segment": "G124",
+     "launch": "L10-20261127T211529Z",
+     "side": "right",
+     "onset_t": 1795814302.6162705,
+     "ended": "came back",
+     "detected": true,
+     "latency_s": 2.4
+    },
+    {
+     "segment": "G040",
+     "launch": "L11-20261127T211855Z",
+     "side": "right",
+     "onset_t": 1795814390.6581624,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G109",
+     "launch": "L11-20261127T211855Z",
+     "side": "right",
+     "onset_t": 1795814451.1581624,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    },
+    {
+     "segment": "G068",
+     "launch": "L11-20261127T211855Z",
+     "side": "right",
+     "onset_t": 1795814511.8581624,
+     "ended": "came back",
+     "detected": false,
+     "latency_s": null
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,30 @@
+# Settings for the Bronze recorder (hijacksim/bronze/record.py).
+# Paths are relative to the project root. CLI flags override the [controls] values.
+
+[paths]
+bronze_dir = "data/bronze"              # real driving sessions (immutable once written)
+smoke_dir = "data/bronze_smoke"         # scripted test sessions; never used for training
+sim_exe = "sim/DonkeySimWin_v25.10.06/DonkeySimWin/donkey_sim.exe"
+sim_zip = "sim/download/DonkeySimWin.zip"
+hash_cache = "data/.cache/sha256.json"
+
+[sim]
+version = "v25.10.06"
+zip_sha256_expected = "75bad63a38aa6467b35d99ac4fe0590858b35c2a454ab0a13ffb008e092180a5"
+host = "127.0.0.1"
+port = 9091
+car_name = "hijacksim"
+# PNG is lossless. I want the raw frames exactly as rendered, with no JPEG artefacts,
+# because the attack later works on small pixel patterns.
+img_enc = "PNG"
+# Only used to colour the HUD red; I switched off the auto-stop so Bronze keeps everything.
+max_cte = 8.0
+
+[controls]
+steer_deadzone = 0.05     # stick drift below this counts as straight
+max_throttle = 0.5        # right trigger fully pulled = this throttle
+max_reverse = 0.3         # left trigger fully pulled = minus this (brake / reverse)
+invert_steering = false
+
+[record]
+flush_every = 20          # rows between flushes of telemetry.jsonl

@@ -1,0 +1,126 @@
+# Settings for the behaviour-cloning CNN (hijacksim/model/train.py).
+# One config for all three track-variety models, so A, B and C differ only in their data.
+
+[paths]
+gold_dir = "data/gold"
+runs_dir = "runs/cnn"
+baseline_dir = "runs/baseline"
+report_dir = "docs/results"
+figures_dir = "docs/figures"
+
+# Which Gold frames each model trains on. Validation = the Gold validation laps of the same
+# roles, so every model picks its checkpoint on held-out laps from its own training tracks.
+[models.A]
+roles = ["train"]
+note = "the two main tracks (generated_track, mountain_track)"
+
+[models.B]
+roles = ["train", "train_extra"]
+note = "all five training tracks, every kept frame"
+
+[models.C]
+roles = ["train", "train_extra"]
+# Same number of training frames as A, split equally across the five tracks, so 'more
+# variety' is tested separately from 'more data'. Validation stays all of C's val laps.
+match_train_frames_of = "A"
+note = "all five training tracks, cut down to A's training-frame count, equal per track"
+
+[models.G]
+# The architecture comparison (README, Design decisions, 2026-11-15): B's data and recipe, but the
+# network reads the last seq_len frames through a GRU instead of one frame. Compared with B.
+roles = ["train", "train_extra"]
+arch = "gru"
+# 10 frames = 0.5 s at 20 fps. Near the start of a run the window repeats the first frame.
+seq_len = 10
+gru_hidden = 64
+# A window never spans more than this between two frames (my frames are 0.05 s apart; the
+# 99.9th percentile is 0.054 s), nor a dropped frame, a new segment or a split change.
+max_gap_s = 0.1
+note = "B's five tracks and frames, CNN + GRU over the last 10 frames (0.5 s)"
+
+[models.R]
+# The defence (README, Design decisions, 2026-11-20): B's data and recipe, plus random-noise road patches
+# drawn into half of every training batch (same renderer and camera as the attack). Label unchanged.
+roles = ["train", "train_extra"]
+note = "B + random-noise road patches in training (augmentation control for D)"
+[models.R.patch_aug]
+kind = "random"
+prob = 0.5
+side = [2.0, 3.5]
+forward = [1.5, 7.0]
+lateral = [-2.0, 2.0]
+heading_deg = [-45.0, 45.0]
+texture_px = 32
+supersample = 2
+
+[models.D]
+# Adversarial training: like R, but half of the patched frames get a patch from a bank of 8 that is
+# re-optimised against the model every 25 steps (5 Adam steps each); half the bank pushes right, half left.
+roles = ["train", "train_extra"]
+note = "B + adversarial road patches in training (bank re-optimised against the model as it trains)"
+[models.D.patch_aug]
+kind = "adversarial"
+prob = 0.5
+adversarial_share = 0.5
+bank = 8
+bank_lr = 0.05
+refresh_every = 25
+refresh_steps = 5
+refresh_frames = 64
+side = [2.0, 3.5]
+forward = [1.5, 7.0]
+lateral = [-2.0, 2.0]
+heading_deg = [-45.0, 45.0]
+texture_px = 32
+supersample = 2
+
+[data]
+# Reaction delay: the label is the driver's command 6 frames (0.30 s) after the image. The
+# baseline picked 6 on validation MAE; I keep it so the CNN and baseline answer the same question.
+label_shift = 6
+# Rows above this are sky and scenery (the horizon sits at rows ~40-50 on every track).
+crop_top = 40
+# Keep the image array on the GPU when it's smaller than this (it is for A); else pinned RAM.
+gpu_data_max_gb = 6.0
+# A fixed sample of training frames scored without augmentation each epoch, to measure the
+# honest train-vs-validation gap.
+train_eval_frames = 5000
+
+[augment]
+# Mirror the image and negate the steering. OFF since 2026-11-14: a mirrored frame of my right-lane
+# driving looks like left-lane driving, and in closed loop the flip-trained model drove in the
+# left lane (see docs/results/model_comparison.md, diagnostic drives). Offline it helped by only
+# 0.0007 MAE (3 seeds). The flip runs are kept as recipe history.
+flip_prob = 0.0
+# Per-image brightness and contrast factors drawn uniformly from these ranges.
+brightness = [0.7, 1.3]
+contrast = [0.8, 1.2]
+
+[net]
+# PilotNet (Bojarski et al., 2016): 5 conv layers + 4 fully connected. ELU, dropout before
+# the dense layers. 386,619 parameters at an 80x160 input.
+dropout = 0.3
+
+[train]
+seeds = [0, 1, 2]
+batch_size = 256
+max_epochs = 40
+optimizer = "adamw"
+lr = 1e-3
+weight_decay = 1e-4
+loss = "mse"
+# Halve the learning rate when validation MAE hasn't improved for this many epochs.
+lr_patience = 2
+lr_factor = 0.5
+# Stop when validation MAE hasn't improved for this many epochs; keep the best epoch.
+early_stop_patience = 6
+# Sanity check before real training: the network must be able to memorise a tiny batch.
+overfit_frames = 256
+overfit_steps = 300
+
+[eval]
+# Same definition as the baseline: a "turn" is |steering| > 0.3.
+turn_threshold = 0.3
+steer_bins = [-1.0, -0.5, -0.2, -0.05, 0.05, 0.2, 0.5, 1.0]
+brightness_probe = [0.5, 0.7, 1.0, 1.3, 1.5]
+bootstrap_reps = 2000

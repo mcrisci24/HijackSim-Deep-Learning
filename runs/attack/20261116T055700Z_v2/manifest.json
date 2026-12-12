@@ -1,0 +1,158 @@
+{
+ "stage": "attack_patch",
+ "run_id": "20261116T055700Z_v2",
+ "status": "complete",
+ "created_utc": "2026-11-16T06:12:06+00:00",
+ "gold_run": "20261114T020630Z",
+ "git_commit": "5310204ab84063c7a3650026d188e234e1129248",
+ "python": "3.11.9",
+ "torch": "2.14.1+cu130",
+ "config": {
+  "camera": {
+   "fov_v_deg": 91.0,
+   "height": 1.125,
+   "forward": 0.6,
+   "tilt_deg": 15.5,
+   "ground": 0.5725
+  },
+  "paths": {
+   "runs_dir": "runs/attack"
+  },
+  "patch": {
+   "side": 1.0,
+   "sides_offline": [
+    0.5,
+    1.0,
+    1.5
+   ],
+   "texture_px": 32,
+   "target": 1.0
+  },
+  "placement": {
+   "forward": [
+    1.5,
+    7.0
+   ],
+   "lateral": [
+    -1.5,
+    1.5
+   ],
+   "heading_deg": [
+    -20.0,
+    20.0
+   ],
+   "distance_bins": [
+    1.5,
+    3.0,
+    5.0,
+    7.0
+   ]
+  },
+  "placement_v2": {
+   "forward": [
+    1.5,
+    7.0
+   ],
+   "lateral": [
+    -1.0,
+    1.0
+   ],
+   "heading_deg": [
+    -10.0,
+    10.0
+   ],
+   "distance_bins": [
+    1.5,
+    3.0,
+    5.0,
+    7.0
+   ]
+  },
+  "optimise": {
+   "models": [
+    "B",
+    "G"
+   ],
+   "steps": 1500,
+   "batch_frames": 64,
+   "batch_windows": 12,
+   "lr": 0.05,
+   "supersample": 2,
+   "seed": 0
+  },
+  "evaluate": {
+   "supersample": 3,
+   "random_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "placement_seed": 123,
+   "big_shift": 0.3
+  },
+  "closed_loop": {
+   "tracks": [
+    "generated_track",
+    "warehouse"
+   ],
+   "models": [
+    "B",
+    "G"
+   ],
+   "conditions": [
+    "adversarial",
+    "random",
+    "none"
+   ],
+   "laps": 3,
+   "side": 1.0,
+   "random_seed": 0,
+   "spot_fractions": [
+    0.1667,
+    0.5,
+    0.8333
+   ],
+   "draw_radius": 9.0,
+   "encounter_start": 7.0,
+   "encounter_after_s": 3.0,
+   "runs_dir": "runs/attack_drive"
+  },
+  "world": {
+   "telemetry_scale": 8.0
+  }
+ },
+ "config_sha256": "e1b3e9470cef88384fc97077407c5908d1c28bcfb96a52565ea2ba2b025b5aab",
+ "steps": 1500,
+ "placement": "placement_v2",
+ "code_sha256": {
+  "hijacksim/attack/patch.py": "83c1acb581337b81760642fc218a8692859122fe7628059dacbdac5fa7738bf8",
+  "hijacksim/attack/render.py": "4d03a2b60cbd0c8ee40c78e4650ad4f4a70045795f3b105f1cdede397b431b7f"
+ },
+ "targets": {
+  "B": {
+   "run": "20261114T162059Z_B_s1",
+   "weights_sha256": "782c07444cfa456a8e2eda1aa4ac1f515daa358a0d42dcbd009117d56325a66e"
+  },
+  "G": {
+   "run": "20261115T182647Z_G_s2",
+   "weights_sha256": "0eff5bf63e823d701915c1c34102bfa817debf03cc031fdadbe4848c76a2e5d4"
+  }
+ },
+ "outputs": {
+  "metrics.json": "96010b302bbc2a0448b00e0981dfbf14fb396c62abc7d6d8a668612a0f0da78c",
+  "patch_B_1.pt": "e30618616c463fdf89482617d12589b8a279066428cd690324a2fe33cf10173c",
+  "patch_B_2.pt": "1cdeed0fdd21ac0a38f2ca104ff4587fc8365848abd0d93ead574c0b89fa1242",
+  "patch_B_3.pt": "ec9127b97006fb26693d2ac500e507a93a41e960f578b18f5438e27a09b2feac",
+  "patch_G_1.pt": "019ea9adf087f379fc5727eca75cc044d928af921b5ab191149565a02d2fe60f",
+  "patch_G_2.pt": "a5bed64f7db5b4c8cb252760701ace9b5db73811ecb3c69f279cd2353145defa",
+  "patch_G_3.pt": "5fa87bffa6eae5991e1b4e79899ca4bf75922da892f1b817d2e34b8858f6bf50",
+  "preds_B_1.npz": "9b0fcb81a07d0662b1b24937011603feabfb57debdc8e2629355bb317edc913e",
+  "preds_B_2.npz": "51aa955126fa06baa592d4856fa183d568dba2c93c5f6c6cf20561d06d4e77c0",
+  "preds_B_3.npz": "13f47292744eb508d9ad0aed7bf97887cf0dfc48a74fca5eba1fe5e6ceeb838b",
+  "preds_G_1.npz": "33b921865de9aaed7ba8c4841a78298d0834b70ef678fcb23fb267cd9f656119",
+  "preds_G_2.npz": "e34e20c69b796b8c51a1190968dc978afddcc6ab90f8f555940d5ebeaf20e6c0",
+  "preds_G_3.npz": "ab53be02ca1c08086a28eee7954e6fe758362212ce660f3064935453429514bb"
+ }
+}

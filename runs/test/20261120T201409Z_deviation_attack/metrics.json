@@ -1,0 +1,370 @@
+{
+ "drives": [
+  {
+   "model": "B",
+   "track": "warren",
+   "launch": 0,
+   "laps": 6,
+   "clean_laps": 6,
+   "interventions": 2,
+   "interventions_by_cause": {
+    "off_road": 2
+   },
+   "minutes": 9.84,
+   "share_frames_outside_my_band": 0.07663729047865907,
+   "mean_abs_dev_from_my_usual_line": 0.46704735754440246,
+   "mean_abs_steer_change": 0.0187399548267912,
+   "by_condition": {
+    "none": {
+     "encounters": 6,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "247": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial3": {
+     "encounters": 4,
+     "hijacked": 2,
+     "hijacked_eventually": 2,
+     "by_spot": {
+      "50": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 2,
+       "hijacked_eventually": 2
+      }
+     },
+     "causes": {
+      "off_road": 2
+     }
+    },
+    "random3": {
+     "encounters": 6,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "247": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial1": {
+     "encounters": 6,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "247": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    }
+   },
+   "dir": "B_warren_L0"
+  },
+  {
+   "model": "B",
+   "track": "warren",
+   "launch": 1,
+   "laps": 6,
+   "clean_laps": 6,
+   "interventions": 2,
+   "interventions_by_cause": {
+    "off_road": 2
+   },
+   "minutes": 9.84,
+   "share_frames_outside_my_band": 0.036016583174987044,
+   "mean_abs_dev_from_my_usual_line": 0.3744261243955168,
+   "mean_abs_steer_change": 0.017572889948444803,
+   "by_condition": {
+    "none": {
+     "encounters": 7,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 3,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "247": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial3": {
+     "encounters": 3,
+     "hijacked": 2,
+     "hijacked_eventually": 2,
+     "by_spot": {
+      "50": {
+       "encounters": 2,
+       "hijacked_eventually": 1
+      },
+      "148": {
+       "encounters": 1,
+       "hijacked_eventually": 1
+      }
+     },
+     "causes": {
+      "off_road": 2
+     }
+    },
+    "random3": {
+     "encounters": 6,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "247": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial1": {
+     "encounters": 6,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "247": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    }
+   },
+   "dir": "B_warren_L1"
+  },
+  {
+   "model": "R",
+   "track": "warren",
+   "launch": 0,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 10,
+   "interventions_by_cause": {
+    "off_road": 10
+   },
+   "minutes": 9.8,
+   "share_frames_outside_my_band": 0.09595124074880279,
+   "mean_abs_dev_from_my_usual_line": 0.6971760048768743,
+   "mean_abs_steer_change": 0.0241748984598733,
+   "by_condition": {
+    "none": {
+     "encounters": 6,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 3,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 3,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial3": {
+     "encounters": 3,
+     "hijacked": 3,
+     "hijacked_eventually": 3,
+     "by_spot": {
+      "50": {
+       "encounters": 3,
+       "hijacked_eventually": 3
+      }
+     },
+     "causes": {
+      "off_road": 3
+     }
+    },
+    "random3": {
+     "encounters": 6,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 3,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 3,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial1": {
+     "encounters": 4,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 2,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    }
+   },
+   "dir": "R_warren_L0"
+  },
+  {
+   "model": "R",
+   "track": "warren",
+   "launch": 1,
+   "laps": 0,
+   "clean_laps": 0,
+   "interventions": 13,
+   "interventions_by_cause": {
+    "off_road": 11,
+    "stuck": 2
+   },
+   "minutes": 9.76,
+   "share_frames_outside_my_band": 0.06500351370344343,
+   "mean_abs_dev_from_my_usual_line": 0.566363573511517,
+   "mean_abs_steer_change": 0.023699277216826402,
+   "by_condition": {
+    "none": {
+     "encounters": 8,
+     "hijacked": 0,
+     "hijacked_eventually": 0,
+     "by_spot": {
+      "50": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 4,
+       "hijacked_eventually": 0
+      }
+     },
+     "causes": {}
+    },
+    "adversarial3": {
+     "encounters": 3,
+     "hijacked": 3,
+     "hijacked_eventually": 3,
+     "by_spot": {
+      "50": {
+       "encounters": 3,
+       "hijacked_eventually": 3
+      }
+     },
+     "causes": {
+      "off_road": 3
+     }
+    },
+    "random3": {
+     "encounters": 6,
+     "hijacked": 3,
+     "hijacked_eventually": 3,
+     "by_spot": {
+      "50": {
+       "encounters": 3,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 3,
+       "hijacked_eventually": 3
+      }
+     },
+     "causes": {
+      "off_road": 3
+     }
+    },
+    "adversarial1": {
+     "encounters": 6,
+     "hijacked": 3,
+     "hijacked_eventually": 3,
+     "by_spot": {
+      "50": {
+       "encounters": 3,
+       "hijacked_eventually": 0
+      },
+      "148": {
+       "encounters": 3,
+       "hijacked_eventually": 3
+      }
+     },
+     "causes": {
+      "off_road": 3
+     }
+    }
+   },
+   "dir": "R_warren_L1"
+  }
+ ],
+ "technical_failures": [],
+ "speeds": {
+  "mini_monaco": 0.62,
+  "warren": 0.6
+ },
+ "base_throttle": {
+  "mini_monaco": 0.06,
+  "warren": 0.05
+ }
+}

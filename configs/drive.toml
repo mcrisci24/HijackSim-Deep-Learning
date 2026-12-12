@@ -1,0 +1,52 @@
+# Settings for closed-loop driving (hijacksim/drive/closed_loop.py): a trained CNN steers the
+# car in the simulator by itself. Training tracks only; the test tracks have their own single
+# frozen run later.
+
+[paths]
+runs_dir = "runs/drive"
+cnn_runs_dir = "runs/cnn"
+silver_dir = "data/silver"
+
+[sim]
+exe = "sim/DonkeySimWin_v25.10.06/DonkeySimWin/donkey_sim.exe"
+host = "127.0.0.1"
+port = 9091
+car_name = "hijacksim"
+img_enc = "PNG"          # same encoding as the training frames
+start_timeout_s = 90
+# Restart donkey_sim.exe before every drive. Found 2026-11-14: only the first connection after the
+# sim starts puts the car where my own sessions started. Every later connection (even after
+# exit_scene + close) spawns the car 0.5-0.9 m to the side, as if the old car still held the spawn
+# slot. On warehouse and generated_roads that is already past the off-road limit, so every drive
+# there was reset within 3 s and never drove (runs/drive_superseded/20261114T162945Z_*).
+restart_per_drive = true
+# Refuse a drive whose first frame is further than this (sim units) from the nearest start of one
+# of my recorded sessions on that track, instead of recording minutes of a wrong start.
+max_spawn_offset = 0.25
+
+[run]
+# Allowed tracks. Test tracks are refused in code as well.
+tracks = ["generated_track", "mountain_track", "circuit_launch", "warehouse", "generated_roads"]
+laps = 3
+# generated_roads is one long road (about 4 min per run), so fewer runs there.
+laps_override = { generated_roads = 2 }
+max_minutes = 9.0
+
+[throttle]
+# The CNN only steers. Speed is held near my own median moving speed on each track (Silver,
+# kept frames) with a simple proportional controller, so the model drives at the speed it saw.
+kp = 0.25
+max = 0.5
+target_speed = { generated_track = 0.41, mountain_track = 1.17, circuit_launch = 0.28, warehouse = 0.65, generated_roads = 0.98 }
+base_throttle = { generated_track = 0.04, mountain_track = 0.12, circuit_launch = 0.02, warehouse = 0.05, generated_roads = 0.08 }
+
+[safety]
+# An intervention = the run would have needed a human. I reset the car to the start and count it.
+# Off-road uses the same per-track |cte| limits as Silver (configs/silver.toml).
+offroad_frames = 10        # 0.5 s beyond the limit
+stuck_frames = 60          # 3 s below stuck_speed
+stuck_speed = 0.05
+wrong_way_frames = 40      # 2 s of net backwards progress
+# cte is only trusted once activeNode has moved this many times since the last reset (the sim's
+# progress counter can stick after a restart; see [[cte_faults]] in configs/silver.toml).
+node_moves_to_trust = 2
