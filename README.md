@@ -282,15 +282,43 @@ Included in this repository:
 | Gold split index (frame, lap, split, label) | `data/gold/20261114T020630Z/index.csv.gz` | 12.7 MB |
 | Every run's manifest, metrics and training history | `runs/**/manifest.json`, `metrics.json`, `history.csv` | small |
 
-Kept outside the repository (too large for git; held by the author and available on request; each run's
-`manifest.json` records its inputs, and the weights' SHA-256 are in `configs/test_sheet.toml`):
+Kept outside the repository (too large for git; each run's `manifest.json` records its inputs, and the weights'
+SHA-256 are in `configs/test_sheet.toml`):
 
-| Artifact | Size on disk | Needed for |
-|---|---|---|
-| Bronze camera frames and telemetry (`data/bronze/`) | 6.9 GB | rebuilding Silver and Gold |
-| Gold image array (`data/gold/20261114T020630Z/images_uint8.npy`) | 8.5 GB | retraining and offline scoring |
+| Artifact | Size on disk | Needed for | Access |
+|---|---|---|---|
+| Bronze camera frames and telemetry (`data/bronze/`) | 6.9 GB | rebuilding Silver and Gold | download below |
+| Gold image array (`data/gold/20261114T020630Z/images_uint8.npy`) | 8.5 GB | retraining and offline scoring | rebuild from Bronze (below), or available on request |
 | All run outputs (`runs/`: other seeds' weights, telemetry, camera frames, logs) | 76 GB | re-scoring other seeds, re-running the post hoc analyses |
 | Videos (`media/`) | 1.7 GB | presentation clips (already embedded in the presentation) |
+
+The run outputs and videos are available on request.
+
+### Downloading the Bronze dataset
+
+The complete raw dataset (my recorded driving on all seven tracks: camera frames, telemetry, steering and session
+manifests; 193,874 files, 6.96 GB) is shared as `HijackSim_Bronze.zip`:
+
+**[HijackSim_Bronze.zip on Google Drive](https://drive.google.com/drive/folders/1H7jbh3yYOwiYwEh3eB9cElZEwKPFvx2C?usp=drive_link)**
+
+Paths inside the zip start at `data/`. Extract it at the repository root so the files land in `data/bronze/<track>/<session>/`:
+
+```powershell
+Expand-Archive -Path HijackSim_Bronze.zip -DestinationPath .
+```
+
+### Rebuilding Silver and Gold from Bronze
+
+The precomputed Gold image array (8.5 GB) is available on request. To rebuild it, run the existing pipeline from the
+repository root after extracting Bronze:
+
+```bash
+uv run python -m hijacksim.silver.build   # clean every Bronze session, write data/silver/<run>/ and the Silver report
+uv run python -m hijacksim.gold.build     # split by lap, shift labels, pack images, run leakage checks, write the Gold report
+```
+
+Each build writes a new timestamped run folder and its data-quality report in `docs/data_quality/`; compare its frame
+counts with the included reports for Silver `20261114T020541Z` and Gold `20261114T020630Z`.
 
 Without the external data you can still: run the tests, drive the selected checkpoints in the simulator, re-run the
 attack drives with the included patches, and recompute validation metrics from the included predictions and Gold index.
